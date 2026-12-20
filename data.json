@@ -375,12 +375,22 @@
   ],
   "news": [
     {
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "紐時揭黃仁勳白宮閉門會議內幕！一席話讓官員震驚",
+      "body": "〔財經頻道／綜合報導〕輝達執行長黃仁勳積極遊說美國政府放寬晶片出口管制，早在拜登政府時期就已展現強硬作風。《紐約時報》披露，黃仁勳曾在白宮閉門視訊會議中，痛批時任國家安全顧問蘇利文（Jake S...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5678537",
+      "time": "12/20 16:23"
+    },
+    {
       "tag": "CNBC",
       "group": "美國",
       "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
       "body": "Israeli police said protesters hurled stones, lit fireworks, and started a fire on the road, injuring six police officers.",
       "src": "https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html",
-      "time": "12/20 15:59"
+      "time": "12/20 15:59",
+      "title_zh": "隨著特拉維夫的抗議活動再次演變為暴力衝突，納坦雅胡呼籲推翻艾森科特 (Eisenkot) 的政府。",
+      "body_zh": "以色列警方表示，抗議者投擲石塊、燃放煙火並在路上點燃火堆，導致六名警員受傷。"
     },
     {
       "tag": "自由財經",
@@ -458,8 +468,8 @@
       "tag": "自由財經",
       "group": "台灣",
       "title": "外派15年苦拚養家！他衝出年收243萬 退休前被妻問「1句話」崩潰了",
-      "body": "〔財經頻道／綜合報導〕不少人努力工作一輩子，希望趁退休前累積足夠財富。然而，日本一名58歲男性長年在外地工作，與妻子分隔兩地長達15年，期間累積約4000萬日圓（約新台幣809萬元）資產，年收入...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5678461",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ORDh0TzMyR0xZQmUtSjRuczllSDF0S3RLOEpKWl80UzFWb201SjloQXdyM25kdEhWMzBZZVVRbTRQRGtRdnVwNFNTX2NXYmFlSUJDNjItMnZ4U2RlUEk40gFkQVVfeXFMTVVIRHhPR2ZCdGpyRUk1YzFpdkVzTGtVdzQ3Z1ZJbmkxSVVTaVhGMm92WGQtWlYta2lyX2trdnQ4Q3FYUEhrOXk2dlhjY3VBS2dGbG9sQnZBaXBMYmxhTGMzeVRKZQ?oc=5",
       "time": "12/20 14:05"
     },
     {
@@ -540,7 +550,9 @@
       "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
       "body": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
       "src": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-      "time": "12/20 07:00"
+      "time": "12/20 07:00",
+      "title_zh": "我兒子將從一樁訴訟中獲得 30 萬美元的和解金。我們該如何保護這筆款項免受國稅局的徵稅？",
+      "body_zh": "「他目前租房住，負債 3 萬美元，這對他這個年紀的人來說並不罕見。」"
     },
     {
       "tag": "MarketWatch",
@@ -548,7 +560,9 @@
       "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
       "body": "“He’s promised to pay me back in full by the end of March.”",
       "src": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "time": "12/20 06:00"
+      "time": "12/20 06:00",
+      "title_zh": "「我老婆認為我給他錢是很愚蠢的行為」：我哥哥需要 2,000 美元來買聖誕禮物給他的孩子。我該答應嗎？",
+      "body_zh": "「他答應在 3 月底前全額還清。」"
     },
     {
       "tag": "MarketWatch",
@@ -556,7 +570,9 @@
       "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
       "body": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
       "src": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "time": "12/20 06:00"
+      "time": "12/20 06:00",
+      "title_zh": "我哥哥身無分文。我父母正以折扣價將他們價值 85 萬美元的房子賣給他。我反對這件事，這樣算自私嗎？",
+      "body_zh": "「我父親有糖尿病，我母親有關節炎，他們倆都沒有長期照護保險。」"
     },
     {
       "tag": "CNBC",
@@ -564,7 +580,9 @@
       "title": "Vance pitches populist message to divided young conservatives as 2028 race heats up",
       "body": "Vance once again criticized the Republican establishment for cozying up to big business at the expense of everyday Americans.",
       "src": "https://www.cnbc.com/2026/12/19/vance-young-conservatives.html",
-      "time": "12/20 05:56"
+      "time": "12/20 05:56",
+      "title_zh": "隨著 2028 年大選的競爭加劇，范斯向意見分歧的年輕保守派人士傳達民粹主義訊息。",
+      "body_zh": "范斯再次批評共和黨的既得利益集團為了討好大企業而犧牲一般美國人的利益。"
     },
     {
       "tag": "紐約時報商業",
@@ -572,7 +590,9 @@
       "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
       "body": "The Marvel movie was on pace to collect $380 million in North America. “Dune: Part Three” was headed for a blockbuster $80 million debut of its own.",
       "src": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
-      "time": "12/20 05:38"
+      "time": "12/20 05:38",
+      "title_zh": "儘管評價不佳，《復仇者聯盟：末日之戰》仍有望締造票房紀錄",
+      "body_zh": "這部漫威電影在北美地區的票房收入有望達到 3.8 億美元。《沙丘：第三部》也將迎來 8,000 萬美元的票房佳績。"
     },
     {
       "tag": "MarketWatch",
@@ -580,7 +600,9 @@
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "body": "“I’m referring to banks and other institutions being cyber attacked.”",
       "src": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "time": "12/20 05:30"
+      "time": "12/20 05:30",
+      "title_zh": "「這讓我夜不能寐」：惡意人工智慧代理程式是否可能清空我的銀行帳戶和畢生積蓄？",
+      "body_zh": "「我指的是銀行和其他機構遭到網路攻擊。」"
     },
     {
       "tag": "MarketWatch",
@@ -588,7 +610,9 @@
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
       "body": "“I cannot get my head around spending.”",
       "src": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "time": "12/20 04:15"
+      "time": "12/20 04:15",
+      "title_zh": "我 45 歲退休時擁有 500 萬美元，且沒有任何債務。為什麼我只能說服自己花大錢搭乘商務艙？",
+      "body_zh": "「我無法理解花錢這件事。」"
     },
     {
       "tag": "MarketWatch",
@@ -596,7 +620,9 @@
       "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
       "body": "‘I left the jewelry box at my father’s house for personal reasons’",
       "src": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-      "time": "12/20 04:00"
+      "time": "12/20 04:00",
+      "title_zh": "10 年前，我已故的母親答應要把她價值 2 萬美元的珠寶收藏送給我。現在我妹妹想要我拿出證據證明那些珠寶是我的。",
+      "body_zh": "「我因為個人原因，把珠寶盒留在我父親家。」"
     },
     {
       "tag": "MarketWatch",
@@ -604,7 +630,9 @@
       "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
       "body": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
       "src": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-      "time": "12/20 03:31"
+      "time": "12/20 03:31",
+      "title_zh": "根據美國銀行 (BofA) 的說法，為什麼網路安全類股是幾乎在任何情況下都能獲勝的「反 AI 交易」",
+      "body_zh": "一位分析師表示：「無論人工智慧支出是加速、持平還是放緩，需求都會持續存在，因為強大的模型仍掌握在攻擊者手中。」"
     },
     {
       "tag": "紐約時報商業",
@@ -612,7 +640,9 @@
       "title": "Holiday Catalogs Don’t Have Prices. Why?",
       "body": "Retailers like Amazon and Target are printing QR codes rather than prices, making it difficult for shoppers to know whether they are getting a bargain.",
       "src": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
-      "time": "12/20 03:20"
+      "time": "12/20 03:20",
+      "title_zh": "節日目錄上沒有標價。為什麼？",
+      "body_zh": "亞馬遜 (Amazon) 和塔吉特 (Target) 等零售商選擇印製 QR 碼而非價格，這讓消費者難以判斷自己是否買到划算的商品。"
     },
     {
       "tag": "MarketWatch",
@@ -620,7 +650,9 @@
       "title": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
       "body": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here’s why we’re returning to retro devices and analog everything.",
       "src": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
-      "time": "12/19 23:13"
+      "time": "12/19 23:13",
+      "title_zh": "有線耳機和數位相機再次成為願望清單上的熱門商品。為什麼「復古科技」的復興才剛剛開始。",
+      "body_zh": "78% 的 Z 世代購物者希望在今年佳節收到懷舊、無螢幕的禮物。以下是我們回歸復古裝置與所有類比產品的原因。"
     },
     {
       "tag": "CNBC",
@@ -628,7 +660,9 @@
       "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
       "body": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
       "src": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
-      "time": "12/19 22:30"
+      "time": "12/19 22:30",
+      "title_zh": "國會可以透過「Secure 3.0」再次嘗試改善美國退休儲蓄體系。以下是可能討論的內容",
+      "body_zh": "國會在下一屆會議中可能會重新審視退休儲蓄問題，並提出關於計畫參與、自動 IRA、轉入及緊急儲蓄等方面的提案。"
     },
     {
       "tag": "CNBC",
@@ -636,7 +670,9 @@
       "title": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
       "body": "\"Stabilization in an a abnormal and resilient market\" is the takeaway from the market this week, said Joe Terranova.",
       "src": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html",
-      "time": "12/19 22:17"
+      "time": "12/19 22:17",
+      "title_zh": "表現穩健的標準普爾 500 指數今年即將創下前所未有的紀錄",
+      "body_zh": "Joe Terranova 表示：「在一個異常且具韌性的市場中實現穩定」是本週市場的重點。"
     },
     {
       "tag": "中央社財經",
@@ -652,7 +688,9 @@
       "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
       "body": "The effects of the climate pattern will continue rippling through the economy well into the new year.",
       "src": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
-      "time": "12/19 21:00"
+      "time": "12/19 21:00",
+      "title_zh": "破紀錄的聖嬰現象來了，它正在擾亂全球市場",
+      "body_zh": "氣候模式的影響將持續波及經濟，一直延續到新年。"
     },
     {
       "tag": "CNBC",
@@ -660,7 +698,9 @@
       "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
       "body": "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.",
       "src": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
-      "time": "12/19 21:00"
+      "time": "12/19 21:00",
+      "title_zh": "CNBC 調查發現，民主黨人在多快推動「全民健保」等關鍵議題上存在分歧",
+      "body_zh": "CNBC 最近的一項調查顯示，認同美國民主社會主義黨的選民與其他民主黨選民之間存在政策分歧。"
     },
     {
       "tag": "Yahoo股市",
@@ -676,7 +716,9 @@
       "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
       "body": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
       "src": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
-      "time": "12/19 20:00"
+      "time": "12/19 20:00",
+      "title_zh": "《復仇者聯盟：末日之戰》凸顯執行長喬許·達馬羅 (Josh D'Amaro) 的「一個迪士尼」(One Disney) 策略",
+      "body_zh": "華爾街分析師表示，迪士尼的飛輪效應與更高的參與度將推動與熱門系列作品相關的營收，但最終內容仍是驅動引擎。"
     },
     {
       "tag": "紐約時報商業",
@@ -684,7 +726,9 @@
       "title": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
       "body": "Screenings were selling out for the simultaneous release of two blockbusters, “Avengers: Doomsday” and “Dune: Part Three.”",
       "src": "https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html",
-      "time": "12/19 18:02"
+      "time": "12/19 18:02",
+      "title_zh": "「沙丘日」吸引漫威與《沙丘》粉絲，導致電影場次一票難求",
+      "body_zh": "兩部鉅片《復仇者聯盟：末日之戰》和《沙丘：第三部》將同步上映，電影場次已售罄。"
     },
     {
       "tag": "紐約時報商業",
@@ -692,7 +736,9 @@
       "title": "How Chinese 3-D Printers Helped Propel a Utah Couple’s Toy Company",
       "body": "The figurines, called Wigglitz, were named collectible of the year. The company that makes them leads a long-awaited rise in low-cost 3-D print farms in the Un…",
       "src": "https://www.nytimes.com/2026/12/19/business/toys-3-d-printers-wigglitz.html",
-      "time": "12/19 18:01"
+      "time": "12/19 18:01",
+      "title_zh": "中國的 3D 列印機如何協助猶他州一對夫妻的玩具公司蓬勃發展",
+      "body_zh": "這些名為 Wigglitz 的公仔被評為年度收藏品。製造這些公仔的公司引領了低成本 3D 列印工廠在美國境內期待已久的崛起……"
     },
     {
       "tag": "紐約時報商業",
@@ -700,7 +746,9 @@
       "title": "Victoria’s Secret Is Moving Forward by Looking Back. Are Shoppers Buying It?",
       "body": "Under Hillary Super, the lingerie brand is attempting a gymnastic feat: returning to its roots while disavowing them.",
       "src": "https://www.nytimes.com/2026/12/19/business/victorias-secret-hillary-super-business-model.html",
-      "time": "12/19 18:00"
+      "time": "12/19 18:00",
+      "title_zh": "Victoria’s Secret 透過回顧過去來向前邁進。消費者會買單嗎？",
+      "body_zh": "在 Hillary Super 的領導下，這個內衣品牌正嘗試一項高難度的動作：在回歸本源的同時，又否認本源。"
     },
     {
       "tag": "三立新聞",
@@ -716,7 +764,9 @@
       "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
       "body": "In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by “exception” in the oversight of…",
       "src": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
-      "time": "12/19 11:21"
+      "time": "12/19 11:21",
+      "title_zh": "美國聯邦航空總署 (FAA) 官員私下推動人工智慧 (AI) 接管部分空中交通職責",
+      "body_zh": "在最近與航空交通主管的一次會議上，一位聯邦航空總署 (FAA) 的高級官員描述了一項計畫，該計畫旨在僅在「例外」情況下使用人工管制員來監督……"
     },
     {
       "tag": "中央社 CNA",
@@ -732,7 +782,9 @@
       "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
       "body": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved …",
       "src": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
-      "time": "12/19 07:48"
+      "time": "12/19 07:48",
+      "title_zh": "美國將數十家公司列入貿易黑名單",
+      "body_zh": "川普政府因未管制人工智慧 (AI) 出口而飽受批評，因此對 47 個目標實施了限制。其中包含與 Megaspeed 有關聯的公司，這是一家涉入……的公司。"
     },
     {
       "tag": "CNBC",
@@ -740,7 +792,9 @@
       "title": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound",
       "body": "The major averages benefited massively from a three-day recovery in the stock market late in the week.",
       "src": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
-      "time": "12/19 05:39"
+      "time": "12/19 05:39",
+      "title_zh": "道瓊指數上漲 600 點，那斯達克指數上漲近 2%，結束連續三天的反彈行情",
+      "body_zh": "主要平均指數在本週後期受惠於股市連續三天的反彈，漲幅顯著。"
     },
     {
       "tag": "CNBC",
@@ -748,7 +802,9 @@
       "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
       "body": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
       "src": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-      "time": "12/19 05:26"
+      "time": "12/19 05:26",
+      "title_zh": "巧克力、啤酒和汽車零件曾是「鏽帶」這塊區域的經濟動力。現在輪到美光斥資 1,000 億美元押注 AI 晶片",
+      "body_zh": "經過數十年的衰退後，紐約的「鏽帶」如今成為人工智慧發展的中心。但美光能帶動復甦嗎？"
     },
     {
       "tag": "BBC Business",
@@ -756,7 +812,9 @@
       "title": "We have never seen this many cyber-attacks. This is why they're happening",
       "body": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
       "src": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "time": "12/19 00:25"
+      "time": "12/19 00:25",
+      "title_zh": "我們從未見過這麼多的網路攻擊。這就是網路攻擊發生的原因",
+      "body_zh": "過去兩個月來，駭客攻擊事件激增，服務供應商與知名品牌都受到影響。"
     },
     {
       "tag": "BBC Business",
@@ -764,7 +822,9 @@
       "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
       "body": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
       "src": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-      "time": "12/18 20:20"
+      "time": "12/18 20:20",
+      "title_zh": "監管機構表示，建築公司卡特爾向學校和醫院收取過高費用",
+      "body_zh": "競爭與市場管理局發現，建築業存在一個操縱公共工程投標的非法卡特爾。"
     },
     {
       "tag": "BBC Business",
@@ -772,7 +832,9 @@
       "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
       "body": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
       "src": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-      "time": "12/18 18:28"
+      "time": "12/18 18:28",
+      "title_zh": "《俠盜獵車手 6》的龐大需求帶動商店銷售額成長",
+      "body_zh": "黑色星期五的折扣也帶動了需求，11 月的銷售量較上月成長 0.3%。"
     },
     {
       "tag": "BBC Business",
@@ -780,7 +842,9 @@
       "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
       "body": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
       "src": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "time": "12/18 16:12"
+      "time": "12/18 16:12",
+      "title_zh": "日本再次升息，以 1989 年以來最多的升息次數結束本年度",
+      "body_zh": "這是日本央行今年第三次調高借貸成本，以因應通貨膨脹的控制問題。"
     },
     {
       "tag": "BBC Business",
@@ -788,7 +852,9 @@
       "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
       "body": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
       "src": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-      "time": "12/18 15:48"
+      "time": "12/18 15:48",
+      "title_zh": "伊莉莎白·霍姆斯 (Elizabeth Holmes) 試圖推翻詐欺罪的判決，聲稱證據遭到隱瞞",
+      "body_zh": "涉案前 Theranos 執行長律師聲稱，檢察官「隱瞞」了「對霍姆斯辯護至關重要」的證據。"
     },
     {
       "tag": "BBC Business",
@@ -796,7 +862,9 @@
       "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
       "body": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
       "src": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-      "time": "12/18 08:42"
+      "time": "12/18 08:42",
+      "title_zh": "復仇者聯盟能否為英國電影業創造更多就業機會？",
+      "body_zh": "人們希望今年的大片製作能為年輕人帶來更多電影業的就業機會。"
     },
     {
       "tag": "BBC Business",
@@ -804,7 +872,9 @@
       "title": "Amazon versus Walmart – the race for faster delivery",
       "body": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
       "src": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-      "time": "12/18 08:02"
+      "time": "12/18 08:02",
+      "title_zh": "亞馬遜與沃爾瑪：誰能更快送達的競爭",
+      "body_zh": "兩大零售巨頭正斥資數十億美元以加快配送速度。誰將勝出？"
     },
     {
       "tag": "BBC Business",
@@ -812,7 +882,9 @@
       "title": "Why some cyclists run red lights - and what could stop them",
       "body": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
       "src": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-      "time": "12/18 08:01"
+      "time": "12/18 08:01",
+      "title_zh": "為什麼有些腳踏車騎士會闖紅燈，以及有什麼方法可以阻止他們",
+      "body_zh": "證據告訴我們如何以最佳方式應對這一問題，包括行為科學可能發揮的作用。"
     }
   ],
   "technical": [
@@ -3460,7 +3532,7 @@
     "https://living.taronews.tw/2026/12/18/1212873/",
     "https://www.cna.com.tw/news/afe/202612180287.aspx"
   ],
-  "newsUpdated": "2026-12-20 16:06（台北時間）",
+  "newsUpdated": "2026-12-20 16:28（台北時間）",
   "quotes": {
     "000001.SS": {
       "p": 3619.74,
@@ -6293,7 +6365,7 @@
       "p": 705.0,
       "c": 0.37,
       "w": 1.73,
-      "v": 232991,
+      "v": 232946,
       "av": 141222,
       "hi": 716.0,
       "lo": 454.6,
@@ -6447,7 +6519,7 @@
       "p": 85.09,
       "c": 0.7,
       "w": -2.54,
-      "v": 8508133,
+      "v": 8507337,
       "av": 3266334,
       "hi": 89.0,
       "lo": 70.29,
@@ -6469,7 +6541,7 @@
       "p": 130.04,
       "c": 0.56,
       "w": -1.14,
-      "v": 7544962,
+      "v": 7544678,
       "av": 2976517,
       "hi": 137.0,
       "lo": 107.68,
@@ -6755,7 +6827,7 @@
       "p": 37.23,
       "c": 0.41,
       "w": -0.16,
-      "v": 19140868,
+      "v": 19138405,
       "av": 5471660,
       "hi": 45.04,
       "lo": 28.25,
@@ -6854,7 +6926,7 @@
       "p": 673.0,
       "c": 1.26,
       "w": 3.16,
-      "v": 629159,
+      "v": 628307,
       "av": 301113,
       "hi": 676.0,
       "lo": 521.0,
@@ -6997,7 +7069,7 @@
       "p": 410.8,
       "c": 1.08,
       "w": 1.63,
-      "v": 83228,
+      "v": 83197,
       "av": 35138,
       "hi": 427.6,
       "lo": 301.2,
@@ -7005,5 +7077,5 @@
       "t": 1797611422
     }
   },
-  "pricesUpdated": "2026-12-20 16:06（台北時間）"
+  "pricesUpdated": "2026-12-20 16:28（台北時間）"
 }
