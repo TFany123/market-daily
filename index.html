@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日金融市場</title>
+<meta name="claude:search" content="繁體中文的每日金融市場網站，分成總覽、大盤、產業前十、物價匯率、各國政策、財經新聞、技術分析七個分頁。讀者可切換亮暗模式、依產業瀏覽台美股前十大公司、依類別篩選新聞。版面像財經報紙，白底黑字配黃色重點色塊。">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="金融市場">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#ffd84a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<script>try{const t=localStorage.getItem('mkt-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--mute:light-dark(#5b6570,#9aa5b1);
+--line:light-dark(#e4e7eb,#26303a);--card:light-dark(#f5f6f8,#171e25);--hi:#ffd84a;--hiInk:#101418;
+--up:light-dark(#d1242f,#ff6b6b);--dn:light-dark(#1a7f37,#3ddc84);--slate:light-dark(#3d4a57,#b9c3cd)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC","Manrope",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:"Manrope","Noto Sans TC",sans-serif}
+h1{font-size:clamp(28px,4.6vw,44px);line-height:1.12;margin:0 0 12px;font-weight:800}
+h2{font-size:clamp(24px,3.4vw,32px);line-height:1.15;margin:0 0 4px;font-weight:800}
+h3{font-size:17px;margin:0 0 6px;line-height:1.35}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(16px,3vw,32px)}
+header.top{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px}
+.brand{font:800 18px "Manrope","Noto Sans TC"}
+.brand small{font-weight:500;color:var(--mute);font-size:13px;margin-left:8px}
+nav.scroll{overflow-x:auto;display:flex;gap:2px;scrollbar-width:none;margin:0 calc(-1*clamp(16px,3vw,32px));padding:0 clamp(16px,3vw,32px)}
+nav.scroll::-webkit-scrollbar{display:none}
+nav.scroll a{flex:none;text-decoration:none;padding:12px 14px;font-size:15px;color:var(--slate);border-bottom:3px solid transparent;min-height:44px}
+nav.scroll a:hover{color:var(--ink)}
+nav.scroll a[aria-current=page]{color:var(--ink);font-weight:700;border-bottom-color:var(--hi)}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #2f7de1;outline-offset:2px}
+#theme,#install{flex:none;min-width:44px;min-height:40px;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:0 12px;font-size:14px}
+.page{display:none;padding:32px 0 56px}
+.page.on{display:block}
+.ph{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px 24px;margin-bottom:24px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.ph p{margin:0;color:var(--mute);font-size:15px;max-width:60ch}
+.sub{font-size:13px;color:var(--mute)}
+.blk{margin-top:36px}
+.blk>h3{font-size:19px;margin-bottom:14px}
+/* overview */
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:start}
+.hero p.sum{font-size:17px;margin:0 0 22px;max-width:62ch}
+.slab{background:var(--hi);color:var(--hiInk);border-radius:14px;padding:20px 22px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 16px}
+.k b{display:block;font:800 clamp(20px,2.4vw,26px)/1.15 "Manrope"}
+.k span{font-size:13px;display:block}
+.k i{font-style:normal;font-weight:700;font-size:14px}
+.slab i.up{color:#a1121c}.slab i.dn{color:#0f5f28}
+.up{color:var(--up)}.dn{color:var(--dn)}
+i.up,i.dn{font-style:normal;font-weight:700}
+.row{display:grid;grid-template-columns:7.5em minmax(0,1fr) 4.4em;gap:10px;align-items:center;font-size:14px;padding:4px 0}
+.track{position:relative;height:14px;background:var(--card);border-radius:4px}
+.track::before{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--mute)}
+.fill{position:absolute;top:0;bottom:0;border-radius:3px}
+.fill.up{background:var(--up)}.fill.dn{background:var(--dn)}
+.row .v{text-align:right;font-weight:700;font-family:Manrope}
+.links{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.links a{display:block;text-decoration:none;background:var(--card);border-radius:12px;padding:14px 16px;min-height:44px}
+.links a b{display:block}.links a span{font-size:14px;color:var(--mute)}
+.links a:hover{outline:2px solid var(--hi)}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.card{background:var(--card);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:2px}
+.card .reg{font-size:13px;color:var(--mute)}
+.card .val{font:800 24px/1.2 Manrope;margin:2px 0}
+.card p{margin:4px 0 0;font-size:14px;color:var(--slate)}
+.card .foot{margin-top:auto;padding-top:8px}
+a.src{font-size:13px;color:var(--mute)}
+.region{margin-top:28px}
+.region h3{font-size:15px;color:var(--mute);font-weight:500;margin-bottom:10px;padding-bottom:6px;border-bottom:1px dashed var(--line)}
+/* tabs */
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.chips button{min-height:40px;padding:0 16px;border-radius:20px;border:1px solid var(--line);background:var(--bg);font-size:15px}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips.alt button[aria-pressed=true]{background:var(--hi);color:var(--hiInk);border-color:var(--hi)}
+.chips button small{opacity:.7;margin-left:4px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:500;background:var(--card)}
+td.rk{font:700 15px Manrope;color:var(--mute);width:2.5em}
+td.nm{width:8.5em}td.px{white-space:nowrap;width:7.5em}td.nm b{display:block}td.nm span{font-size:13px;color:var(--mute)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+.cpi .row{grid-template-columns:5em minmax(0,1fr) 3.6em}
+.cpi .track::before{display:none}
+.cpi .fill{left:0;background:var(--slate)}.cpi .fill.big{background:var(--hi)}
+.cpi .note{font-size:13px;color:var(--mute);margin:0 0 8px 5.6em}
+/* news list */
+.list{border-top:1px solid var(--line)}
+.ni{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.ni .meta{font-size:13px;color:var(--mute);line-height:1.5}
+.ni .meta b{display:block;font:700 15px Manrope;color:var(--ink)}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:10px;background:var(--card);color:var(--slate);margin-top:4px}
+.ni h3{font-size:17px;margin:0 0 4px}
+.ni p{margin:0 0 4px;font-size:15px;color:var(--slate)}
+/* analysis */
+.ta{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.ta .card h3{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.pill{font-size:12px;padding:2px 10px;border-radius:12px;background:var(--bg);border:1px solid var(--line);white-space:nowrap;font-weight:500}
+.lv{display:grid;grid-template-columns:3em 1fr;gap:2px 10px;font-size:14px;margin:6px 0}
+.lv dt{color:var(--mute)}.lv dd{margin:0;font-weight:500}
+.outlook{background:var(--ink);color:var(--bg);border-radius:14px;padding:22px 24px}
+.outlook h3{font-size:20px}
+.outlook ul{margin:8px 0 0;padding-left:1.2em}.outlook li{margin:6px 0}
+.cal{list-style:none;padding:0;margin:0}
+.cal li{display:grid;grid-template-columns:7em 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.cal b{font-family:Manrope}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--mute)}
+footer p{max-width:80ch;margin:0 0 6px}
+@media(max-width:860px){.hero,.two{grid-template-columns:minmax(0,1fr)}.slab{grid-template-columns:repeat(2,minmax(0,1fr))}.brand small{display:none}}
+@media(max-width:600px){.ni{grid-template-columns:minmax(0,1fr);gap:4px}.ni .meta b{display:inline;margin-right:6px}
+table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start;width:auto}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;white-space:normal;color:var(--mute);font-size:13px}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="bar">
+    <div class="brand">每日金融市場<small id="asof"></small></div>
+    <div style="display:flex;gap:8px"><button id="install" type="button" hidden>安裝成桌面 App</button><button id="theme" type="button" aria-label="切換亮暗模式">暗色</button></div>
+  </div>
+  <nav class="scroll" id="nav" aria-label="分頁">
+    <a href="#home">總覽</a><a href="#markets">大盤</a><a href="#stocks">產業前十</a><a href="#prices">物價與匯率</a><a href="#policy">各國政策</a><a href="#news">財經新聞</a><a href="#analysis">技術分析</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+<section class="page" id="p-home">
+  <div class="hero">
+    <div>
+      <div class="sub" id="homeDate"></div>
+      <h1 id="headline">載入中…</h1>
+      <p class="sum" id="summary"></p>
+      <div class="slab" id="keys"></div>
+    </div>
+    <div>
+      <h3>各國股市單日漲跌</h3>
+      <div id="bars"></div>
+      <p class="sub">台灣習慣：紅色為漲、綠色為跌。</p>
+    </div>
+  </div>
+  <div class="blk"><h3>今日頭條</h3><div class="list" id="homeNews"></div></div>
+  <div class="blk"><h3>其他分頁</h3><div class="links" id="homeLinks"></div></div>
+</section>
+
+<section class="page" id="p-markets">
+  <div class="ph"><div><h2>六大市場大盤</h2><p>台灣、日本、韓國、中國與香港、歐洲、美國主要指數收盤。</p></div><span class="sub" id="mkDate"></span></div>
+  <div id="idx"></div>
+</section>
+
+<section class="page" id="p-stocks">
+  <div class="ph"><div><h2>各產業前十大公司</h2><p>依市值概略排序。股價來自 Yahoo 財經，交易時段約延遲 15–20 分鐘，每小時更新。量比是今日成交量除以近 20 日均量。</p><span class="sub" id="pxDate"></span></div></div>
+  <div class="chips" id="mktTabs" role="group" aria-label="市場"></div>
+  <div class="chips alt" id="secTabs" role="group" aria-label="產業"></div>
+  <table class="stack" id="stk"><thead><tr><th>#</th><th>公司</th><th>股價</th><th>基本面</th><th>獲利與財報</th><th>量能分析</th></tr></thead><tbody></tbody></table>
+</section>
+
+<section class="page" id="p-prices">
+  <div class="ph"><div><h2>物價、黃金原油與匯率</h2><p id="sentiment"></p></div></div>
+  <div class="two">
+    <div class="cpi"><h3>各國 CPI 年增率</h3><div id="cpi"></div></div>
+    <div><h3>黃金、原油與殖利率</h3><div class="grid" id="cmd"></div></div>
+  </div>
+  <div class="blk"><h3>主要貨幣</h3><div class="grid" id="fx"></div></div>
+  <div class="blk"><h3>各國央行利率</h3>
+  <table id="rates"><thead><tr><th>央行</th><th>政策利率</th><th>最近動作</th><th></th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section class="page" id="p-policy">
+  <div class="ph"><div><h2>各國新政策</h2><p>台灣、美國、日本、韓國、歐洲、中國的貨幣、財政與產業政策。</p></div></div>
+  <div class="chips" id="polTabs" role="group" aria-label="國家"></div>
+  <div class="list" id="pol"></div>
+</section>
+
+<section class="page" id="p-news">
+  <div class="ph"><div><h2>今日財經新聞</h2><p>早上 7 點到晚上 9 點每小時自動抓取中央社、自由財經、CNN、CNBC、MarketWatch、BBC、日經亞洲等新聞網站的最新新聞，點標題下方連結看原文。</p></div><span class="sub" id="newsCount"></span></div>
+  <div class="chips" id="newsTabs" role="group" aria-label="類別"></div>
+  <div class="list" id="nws"></div>
+</section>
+
+<section class="page" id="p-analysis">
+  <div class="ph"><div><h2>技術分析與市場走向</h2><p>支撐壓力取自前一交易日高低點與報導中的關鍵價位，判讀為整理後的觀點。</p></div></div>
+  <div class="ta" id="ta"></div>
+  <div class="two blk">
+    <div class="outlook"><h3 id="stance"></h3><ul id="pts"></ul></div>
+    <div><h3>下週行事曆</h3><ul class="cal" id="cal"></ul></div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <p><b>免責聲明：</b>本網站內容僅供資訊參考，不構成任何投資建議或買賣邀約。市場有風險，投資前請自行判斷並諮詢專業顧問。</p>
+  <p>資料為各市場最近一個交易日收盤，每天早上自動更新，並非逐筆即時報價。<span id="upd"></span></p>
+</div></footer>
+
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const $=id=>document.getElementById(id);
+const fmt=(n,d)=>Number(n).toLocaleString('en-US',{minimumFractionDigits:d??2,maximumFractionDigits:d??2});
+const pct=n=>n==null?'':`<i class="${n>=0?'up':'dn'}">${n>=0?'▲':'▼'} ${Math.abs(n).toFixed(2)}%</i>`;
+const safe=u=>/^https:\/\//.test(u)?esc(u):'#';
+const src=u=>`<a class="src" href="${safe(u)}" target="_blank" rel="noopener">原文 ↗</a>`;
+const chips=(el,list,cur,key)=>{el.innerHTML=list.map(([v,l,n])=>`<button type="button" data-${key}="${esc(v)}" aria-pressed="${String(v)===String(cur)}">${esc(l)}${n!=null?`<small>${n}</small>`:''}</button>`).join('')};
+const onChip=(el,key,fn)=>el.addEventListener('click',e=>{const b=e.target.closest('button');if(b)fn(b.dataset[key])});
+
+const root=document.documentElement,tb=$('theme');
+const cur=()=>root.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+const label=()=>{tb.textContent=cur()==='dark'?'亮色':'暗色'};
+tb.addEventListener('click',()=>{root.dataset.theme=cur()==='dark'?'light':'dark';try{localStorage.setItem('mkt-theme',root.dataset.theme)}catch(e){}label()});
+label();
+
+const pages=['home','markets','stocks','prices','policy','news','analysis'];
+const route=()=>{const h=location.hash.slice(1);const p=pages.includes(h)?h:'home';
+  for(const x of pages)$('p-'+x).classList.toggle('on',x===p);
+  for(const a of $('nav').querySelectorAll('a'))a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+p),a.getAttribute('href')==='#'+p&&a.setAttribute('aria-current','page');
+  $('nav').querySelector('[aria-current]')?.scrollIntoView({block:'nearest',inline:'nearest'});
+  scrollTo(0,0)};
+addEventListener('hashchange',route);route();
+
+const newsItem=x=>`<article class="ni"><div class="meta"><b>${esc(x.time)}</b><span class="tag">${esc(x.tag)}</span></div><div><h3>${esc(x.title)}</h3><p>${esc(x.body)}</p>${src(x.src)}</div></article>`;
+
+function render(d){
+  $('asof').textContent=d.asOfLabel;
+  $('homeDate').textContent=`${d.asOfLabel}・更新於 ${d.updated}`;
+  $('mkDate').textContent=d.pricesUpdated?`報價更新於 ${d.pricesUpdated}`:d.asOfLabel;$('pxDate').textContent=d.pricesUpdated?`股價更新於 ${d.pricesUpdated}`:'';
+  $('headline').textContent=d.headline;
+  $('summary').textContent=d.summary;
+  $('upd').textContent=` 最後更新：${d.updated}。`;
+
+  const I=n=>d.indices.find(x=>x.name===n);
+  const keys=[['台股加權',I('加權指數')],['S&P 500',I('S&P 500')],['日經 225',I('日經 225')]].filter(x=>x[1]).map(([l,x])=>({l,v:fmt(x.value),c:x.chg}));
+  const g=d.commodities[0],b=d.commodities[1],tw=d.fx[0];
+  keys.push({l:'黃金 美元/盎司',v:fmt(g.value,0),c:g.chg},{l:'布蘭特原油',v:fmt(b.value),c:b.chg},{l:'美元 / 新台幣',v:fmt(tw.value,3),c:null});
+  $('keys').innerHTML=keys.map(k=>`<div class="k"><span>${esc(k.l)}</span><b>${esc(k.v)}</b>${pct(k.c)}</div>`).join('');
+  const mx=Math.max(...d.indices.map(x=>Math.abs(x.chg)),1);
+  $('bars').innerHTML=[...d.indices].sort((a,b)=>b.chg-a.chg).map(x=>{const w=Math.abs(x.chg)/mx*50,cl=x.chg>=0?'up':'dn';
+    return `<div class="row"><span>${esc(x.name)}</span><div class="track"><div class="fill ${cl}" style="${x.chg>=0?'left':'right'}:50%;width:${w}%"></div></div><span class="v ${cl}">${x.chg>=0?'+':''}${x.chg.toFixed(2)}%</span></div>`}).join('');
+  $('homeNews').innerHTML=d.news.slice(0,5).map(newsItem).join('');
+  const L=[['markets','大盤','14 個主要指數'],['stocks','產業前十','台美日韓歐中 300 檔個股'],['prices','物價與匯率','CPI、黃金、原油、匯率、利率'],['policy','各國政策',`${d.policy.length} 項政策重點`],['news','財經新聞',`${d.news.length} 則新聞`],['analysis','技術分析','支撐壓力與市場走向']];
+  $('homeLinks').innerHTML=L.map(([h,t,s])=>`<a href="#${h}"><b>${t}</b><span>${esc(s)}</span></a>`).join('');
+
+  const regs=[...new Set(d.indices.map(x=>x.region))];
+  $('idx').innerHTML=regs.map(r=>`<div class="region"><h3>${esc(r)}</h3><div class="grid">${d.indices.filter(x=>x.region===r).map(x=>`<div class="card"><h3>${esc(x.name)}</h3><div class="val num">${fmt(x.value)}</div>${pct(x.chg)}${x.note?`<p>${esc(x.note)}</p>`:''}<div class="foot">${src(x.src)}</div></div>`).join('')}</div></div>`).join('');
+
+  const mk={TW:'台股',US:'美股',JP:'日股',KR:'韓股',EU:'歐股',CN:'中國／香港'};const Q=d.quotes||{};
+  const nf=(n,c)=>n==null?'—':Number(n).toLocaleString('en-US',{maximumFractionDigits:n>=1000?0:2});
+  const px=r=>{const q=Q[r[5]];return q?`<b class="num">${esc(nf(q.p))}</b> <span class="sub">${esc(q.cur||'')}</span><br>${pct(q.c)}`:'—'};
+  const vol=r=>{const q=Q[r[5]];const a=[];if(q){if(q.v&&q.av){const x=q.v/q.av;a.push(`量比 ${x.toFixed(2)} 倍，${x>=1.5?'明顯放量':x<=0.7?'量縮':'量能持平'}`)}if(q.hi&&q.lo&&q.hi>q.lo){const pos=(q.p-q.lo)/(q.hi-q.lo)*100;a.push(`位於 52 週區間 ${pos.toFixed(0)}% 位置`)}if(q.w!=null)a.push(`近一週 ${q.w>=0?'+':''}${q.w.toFixed(1)}%`)}if(r[4])a.push(r[4]);return a.map(esc).join('；')||'—'};let m=Object.keys(d.stocks)[0],s=0;
+  const drawStk=()=>{
+    chips($('mktTabs'),Object.keys(d.stocks).map(k=>[k,mk[k]||k]),m,'m');
+    chips($('secTabs'),d.stocks[m].map((x,i)=>[i,x.sector]),s,'s');
+    $('stk').tBodies[0].innerHTML=d.stocks[m][s].items.map((r,i)=>`<tr><td class="rk">${i+1}</td><td class="nm"><b>${esc(r[0])}</b><span>${esc(r[1])}</span></td><td class="px">${px(r)}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td><td>${vol(r)}</td></tr>`).join('');
+  };
+  onChip($('mktTabs'),'m',v=>{m=v;s=0;drawStk()});
+  onChip($('secTabs'),'s',v=>{s=+v;drawStk()});
+  drawStk();
+
+  $('sentiment').textContent=`${d.sentiment.name}：${d.sentiment.text}。`;
+  const cm=Math.max(...d.cpi.map(x=>x.value));
+  $('cpi').innerHTML=d.cpi.map(x=>`<div class="row"><span>${esc(x.country)}</span><div class="track"><div class="fill ${x.value>=3?'big':''}" style="width:${x.value/cm*100}%"></div></div><span class="v">${esc(x.value)}%</span></div><div class="note">${esc(x.month)}，${esc(x.note)}　${src(x.src)}</div>`).join('');
+  $('cmd').innerHTML=d.commodities.map(x=>`<div class="card"><div class="reg">${esc(x.unit)}</div><h3>${esc(x.name)}</h3><div class="val num">${fmt(x.value)}</div>${pct(x.chg)}${x.week!=null?`<p>近一週 ${x.week>=0?'+':''}${esc(x.week)}%</p>`:''}${x.note?`<p>${esc(x.note)}</p>`:''}<div class="foot">${src(x.src)}</div></div>`).join('');
+  $('fx').innerHTML=d.fx.map(x=>`<div class="card"><h3>${esc(x.pair)}</h3><div class="val num">${esc(x.value)}</div>${pct(x.chg)}<p>${esc(x.note)}</p><div class="foot">${src(x.src)}</div></div>`).join('');
+  $('rates').tBodies[0].innerHTML=d.rates.map(x=>`<tr><td>${esc(x.bank)}</td><td><b class="num">${esc(x.rate)}</b></td><td>${esc(x.move)}</td><td>${src(x.src)}</td></tr>`).join('');
+
+  const pcs=[...new Set(d.policy.map(x=>x.country))];let pc='全部';
+  const drawPol=()=>{
+    chips($('polTabs'),[['全部','全部',d.policy.length],...pcs.map(c=>[c,c,d.policy.filter(x=>x.country===c).length])],pc,'c');
+    $('pol').innerHTML=d.policy.filter(x=>pc==='全部'||x.country===pc).map(x=>`<article class="ni"><div class="meta"><b>${esc(x.country)}</b></div><div><h3>${esc(x.title)}</h3><p>${esc(x.body)}</p>${src(x.src)}</div></article>`).join('');
+  };
+  onChip($('polTabs'),'c',v=>{pc=v;drawPol()});drawPol();
+
+  const gs=[...new Set(d.news.map(x=>x.group||x.tag))];let ng='全部';
+  const drawNews=()=>{
+    chips($('newsTabs'),[['全部','全部',d.news.length],...gs.map(c=>[c,c,d.news.filter(x=>(x.group||x.tag)===c).length])],ng,'g');
+    const list=d.news.filter(x=>ng==='全部'||(x.group||x.tag)===ng);
+    $('nws').innerHTML=list.map(newsItem).join('');
+    $('newsCount').textContent=`共 ${list.length} 則・新聞更新於 ${d.newsUpdated||d.updated}`;
+  };
+  onChip($('newsTabs'),'g',v=>{ng=v;drawNews()});drawNews();
+
+  $('ta').innerHTML=d.technical.map(x=>`<div class="card"><h3>${esc(x.name)}<span class="pill">${esc(x.trend)}</span></h3><dl class="lv"><dt>收盤</dt><dd class="num">${esc(x.last)}</dd><dt>支撐</dt><dd>${esc(x.support)}</dd><dt>壓力</dt><dd>${esc(x.resist)}</dd></dl><p>${esc(x.view)}</p></div>`).join('');
+  $('stance').textContent=`市場走向：${d.outlook.stance}`;
+  $('pts').innerHTML=d.outlook.points.map(p=>`<li>${esc(p)}</li>`).join('');
+  $('cal').innerHTML=d.outlook.calendar.map(c=>`<li><b>${esc(c.day)}</b><span>${esc(c.event)}</span></li>`).join('');
+
+  addEventListener('claude:export',e=>{const rows=[];for(const k in d.stocks)for(const sec of d.stocks[k])sec.items.forEach((r,i)=>rows.push({市場:mk[k]||k,產業:sec.sector,排名:i+1,公司:r[0],代號:r[1],股價:Q[r[5]]?.p??'',漲跌:Q[r[5]]?.c??'',基本面:r[2],獲利與財報:r[3],籌碼:r[4]}));e.detail.setRows('#stk',rows);e.detail.setRows('#nws',d.news.map(x=>({日期:x.time,類別:x.tag,標題:x.title,內容:x.body,連結:x.src})))});
+}
+
+(async()=>{try{const dk=await window.claude?.use?.('desktop');if(!dk?.install)return;const b=$('install'),st=await dk.install.state();if(st==='available'){b.hidden=false;b.onclick=()=>dk.install.request().catch(()=>{})}else if(st==='installed'&&dk.install.open){b.textContent='開啟桌面 App';b.hidden=false;b.onclick=()=>dk.install.open()}}catch(e){}})();
+fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(render).catch(err=>{$('headline').textContent='資料載入失敗，請重新整理頁面';console.error(err)});
+}
+</script>
+</body>
+</html>

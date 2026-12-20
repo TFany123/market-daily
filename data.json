@@ -1,0 +1,6761 @@
+{
+  "asOf": "2026-12-18",
+  "asOfLabel": "2026/12/18（五）各市場收盤",
+  "updated": "2026-12-20 13:55（台北時間）",
+  "headline": "全球央行同步升息，AI 晶片股反彈撐住股市",
+  "summary": "本週 Fed、歐洲央行、日銀與台灣央行先後升息，美債 10 年殖利率貼近 5%。週四起輝達領軍的晶片股大反彈，週五美股、歐股、日股齊揚；中東油輪遇襲則讓布蘭特原油一週大漲約 6%，金價連兩週走低。",
+  "indices": [
+    {
+      "region": "台灣",
+      "name": "加權指數",
+      "value": 38437.38,
+      "chg": 0.45,
+      "note": "盤中高 39,409、低 38,131，成交約 1.02 兆元",
+      "src": "https://living.taronews.tw/2026/12/18/1212873/",
+      "sym": "^TWII"
+    },
+    {
+      "region": "美國",
+      "name": "S&P 500",
+      "value": 7301.33,
+      "chg": 1.46,
+      "note": "週四 +2.8%，週五續漲",
+      "src": "https://www.bnnbloomberg.ca/markets/2026/12/18/global-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
+      "sym": "^GSPC"
+    },
+    {
+      "region": "美國",
+      "name": "那斯達克",
+      "value": 24888.18,
+      "chg": 1.92,
+      "note": "半導體帶動",
+      "src": "https://www.bnnbloomberg.ca/markets/2026/12/18/global-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
+      "sym": "^IXIC"
+    },
+    {
+      "region": "美國",
+      "name": "道瓊工業",
+      "value": 49574.63,
+      "chg": 1.23,
+      "note": "郵輪、餐飲股大漲",
+      "src": "https://www.bnnbloomberg.ca/markets/2026/12/18/global-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
+      "sym": "^DJI"
+    },
+    {
+      "region": "日本",
+      "name": "日經 225",
+      "value": 60482.35,
+      "chg": 1.2,
+      "note": "週漲 5.07%，日銀升息至 1.5%",
+      "src": "https://edgeconsultancykw.com/asia-market-wrap-18-december-2026/",
+      "sym": "^N225"
+    },
+    {
+      "region": "日本",
+      "name": "東證 TOPIX",
+      "value": 3844.38,
+      "chg": 0.74,
+      "note": "12/18 收盤（不隨每小時更新）",
+      "src": "https://edgeconsultancykw.com/asia-market-wrap-18-december-2026/"
+    },
+    {
+      "region": "韓國",
+      "name": "KOSPI",
+      "value": 5150.48,
+      "chg": -0.06,
+      "note": "外資持續賣超韓股",
+      "src": "https://edgeconsultancykw.com/asia-market-wrap-18-december-2026/",
+      "sym": "^KS11"
+    },
+    {
+      "region": "中國",
+      "name": "上證綜指",
+      "value": 3619.74,
+      "chg": 0.1,
+      "note": "",
+      "src": "https://edgeconsultancykw.com/asia-market-wrap-18-december-2026/",
+      "sym": "000001.SS"
+    },
+    {
+      "region": "中國",
+      "name": "深證成指",
+      "value": 10722.55,
+      "chg": -0.84,
+      "note": "",
+      "src": "https://edgeconsultancykw.com/asia-market-wrap-18-december-2026/",
+      "sym": "399001.SZ"
+    },
+    {
+      "region": "香港",
+      "name": "恒生指數",
+      "value": 22006.64,
+      "chg": 0.61,
+      "note": "週線仍收黑",
+      "src": "https://edgeconsultancykw.com/asia-market-wrap-18-december-2026/",
+      "sym": "^HSI"
+    },
+    {
+      "region": "歐洲",
+      "name": "STOXX 600",
+      "value": 643.73,
+      "chg": 1.13,
+      "note": "科技類股 +1.9% 領漲",
+      "src": "https://edgeconsultancykw.com/europe-market-wrap-18-december-2026/",
+      "sym": "^STOXX"
+    },
+    {
+      "region": "歐洲",
+      "name": "德國 DAX",
+      "value": 25464.88,
+      "chg": 1.15,
+      "note": "",
+      "src": "https://edgeconsultancykw.com/europe-market-wrap-18-december-2026/",
+      "sym": "^GDAXI"
+    },
+    {
+      "region": "歐洲",
+      "name": "英國 FTSE 100",
+      "value": 10684.84,
+      "chg": 0.84,
+      "note": "",
+      "src": "https://edgeconsultancykw.com/europe-market-wrap-18-december-2026/",
+      "sym": "^FTSE"
+    },
+    {
+      "region": "歐洲",
+      "name": "法國 CAC 40",
+      "value": 8154.31,
+      "chg": 0.99,
+      "note": "",
+      "src": "https://edgeconsultancykw.com/europe-market-wrap-18-december-2026/",
+      "sym": "^FCHI"
+    }
+  ],
+  "commodities": [
+    {
+      "name": "黃金（期貨）",
+      "unit": "美元/盎司",
+      "value": 3677.9,
+      "chg": -1.52,
+      "week": -1.76,
+      "src": "https://financefeeds.com/gold-price-today-gold-ends-week-near-3658-as-fed-hike-bets-threaten-christmas-recovery/",
+      "sym": "GC=F"
+    },
+    {
+      "name": "布蘭特原油",
+      "unit": "美元/桶",
+      "value": 87.8,
+      "chg": 0.1,
+      "week": 3.57,
+      "src": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/",
+      "sym": "BZ=F",
+      "note": "近月期貨"
+    },
+    {
+      "name": "WTI 原油",
+      "unit": "美元/桶",
+      "value": 80.69,
+      "chg": -0.27,
+      "week": 4.52,
+      "src": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/",
+      "sym": "CL=F"
+    },
+    {
+      "name": "美國 10 年公債殖利率",
+      "unit": "%",
+      "value": 4.98,
+      "chg": 0.16,
+      "week": 1.97,
+      "src": "https://www.bnnbloomberg.ca/markets/2026/12/18/global-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
+      "sym": "^TNX"
+    }
+  ],
+  "fx": [
+    {
+      "pair": "美元 / 新台幣",
+      "value": 33.071,
+      "note": "升 1.5 分，週線連 3 黑",
+      "src": "https://www.cna.com.tw/news/afe/202612180199.aspx",
+      "sym": "TWD=X",
+      "chg": -0.1
+    },
+    {
+      "pair": "美元 / 日圓",
+      "value": 161.779,
+      "note": "盤中報價；日銀升息後日圓仍弱",
+      "src": "https://edgeconsultancykw.com/asia-market-wrap-18-december-2026/",
+      "sym": "JPY=X",
+      "chg": 0.2
+    },
+    {
+      "pair": "美元 / 韓元",
+      "value": 1347.0,
+      "note": "韓元連 2 日走升",
+      "src": "https://en.sedaily.com/economy/2026/12/18/won-closes-at-1338-as-euro-and-yen-strength-weakens-dollar",
+      "sym": "KRW=X",
+      "chg": 0.53
+    },
+    {
+      "pair": "歐元 / 美元",
+      "value": 1.0669,
+      "note": "趨勢偏弱，支撐 1.0663",
+      "src": "https://nordfx.com/market-news/forex-cryptocurrency-forecast-december-21-25-2026",
+      "sym": "EURUSD=X",
+      "chg": -0.58
+    },
+    {
+      "pair": "美元 / 人民幣",
+      "value": 6.7034,
+      "note": "人行中間價約 6.70–6.72",
+      "src": "https://www.newsquawk.com/headlines/pboc-set-usdcny-midpoint-at-67060-vs-exp-67015-prev-67087",
+      "sym": "CNY=X",
+      "chg": 0.09
+    }
+  ],
+  "cpi": [
+    {
+      "country": "美國",
+      "value": 3.7,
+      "month": "11 月",
+      "note": "核心 2.9%；油價跌使月增 -0.1%",
+      "src": "https://stockanalysis.com/news/cpi-inflation-november-2026/"
+    },
+    {
+      "country": "歐元區",
+      "value": 3.7,
+      "month": "11 月",
+      "note": "能源衝擊推升",
+      "src": "https://www.indexbox.io/blog/euro-area-and-eu-inflation-eased-to-37-in-november-2026/"
+    },
+    {
+      "country": "日本",
+      "value": 3.0,
+      "month": "11 月（核心）",
+      "note": "日銀升息依據之一",
+      "src": "https://tradingeconomics.com/japan/core-inflation-rate/news/511236"
+    },
+    {
+      "country": "韓國",
+      "value": 2.7,
+      "month": "11 月",
+      "note": "7 個月低點",
+      "src": "https://www.businesstoday.com.my/2026/12/02/south-korea-inflation-eases-to-seven-month-low-of-2-7-in-november/"
+    },
+    {
+      "country": "台灣",
+      "value": 2.53,
+      "month": "11 月",
+      "note": "連 7 個月破 2%，外食漲逾 3%",
+      "src": "https://cna.com.tw/news/afe/202612080251.aspx"
+    },
+    {
+      "country": "中國",
+      "value": 0.6,
+      "month": "11 月",
+      "note": "7 月以來最弱",
+      "src": "https://marketintellabs.com/research/china-cpi-weakest-since-july"
+    }
+  ],
+  "sentiment": {
+    "name": "密大消費者信心",
+    "text": "12 月較上月改善，但仍低於伊朗戰爭前水準",
+    "src": "https://www.bnnbloomberg.ca/markets/2026/12/18/global-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/"
+  },
+  "rates": [
+    {
+      "bank": "美國 Fed",
+      "rate": "4.00–4.25%",
+      "move": "+25bp（12/9）",
+      "src": "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
+    },
+    {
+      "bank": "歐洲央行",
+      "rate": "2.75%",
+      "move": "+25bp（12/17）",
+      "src": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/"
+    },
+    {
+      "bank": "日本央行",
+      "rate": "1.50%",
+      "move": "+25bp（12/18）",
+      "src": "https://en.sedaily.com/economy/2026/12/18/won-closes-at-1338-as-euro-and-yen-strength-weakens-dollar"
+    },
+    {
+      "bank": "台灣央行",
+      "rate": "2.125%",
+      "move": "+12.5bp（12/17）",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5675952"
+    },
+    {
+      "bank": "英國央行",
+      "rate": "4.00%",
+      "move": "不變（5:4）",
+      "src": "https://pro.thestreet.com/stock-market-today/hammack-expects-a-few-more-hikes-in-2027-as-the-hawkish-tally-grows"
+    },
+    {
+      "bank": "中國 LPR",
+      "rate": "3.0% / 3.5%",
+      "move": "全年未調",
+      "src": "https://www.china-briefing.com/news/chinas-2027-economic-priorities-central-economic-work-conference/"
+    }
+  ],
+  "policy": [
+    {
+      "country": "台灣",
+      "title": "央行升息半碼，重貼現率 2.125% 創 18 年新高",
+      "body": "結束連 10 次凍漲。央行把今年 GDP 成長預測上修至 13.05%、明年 7.08%；CPI 連 7 個月高於 2%，升息意在防止第二輪通膨。房貸族利息負擔將增加。",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5675952"
+    },
+    {
+      "country": "台灣",
+      "title": "央行大幅鬆綁房市信用管制，第二戶貸款成數上限取消",
+      "body": "第三戶以上、法人購屋與高價住宅貸款成數上限調高至 4 成，豪宅門檻調高 1,000 萬元。總裁楊金龍以「Stop and Go」形容，若不動產貸款集中度再升高會重新收緊。",
+      "src": "https://ec.ltn.com.tw/article/paper/1782654"
+    },
+    {
+      "country": "台灣",
+      "title": "青安 3.0 利率跟著升息，前 3 年由 1.775% 調至 1.9%",
+      "body": "公股銀行不再吸收升息成本；截至 10 月青安貸款累計約 2.95 兆元。",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5676081"
+    },
+    {
+      "country": "美國",
+      "title": "Fed 升息至 4.00–4.25%，點陣圖暗示 2027 年再升兩次",
+      "body": "主席華許（Kevin Warsh）領導的 FOMC 12:0 一致通過。PCE 通膨 3.8%，克里夫蘭 Fed 總裁 Hammack 表示明年還要升「幾次」，市場預估 1 月再升息機率約 85%。",
+      "src": "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
+    },
+    {
+      "country": "美國",
+      "title": "商務部長出席參院聽證，說明輝達先進晶片流入中國問題",
+      "body": "盧特尼克在參院銀行委員會作證，晶片出口管制可能再收緊，是 AI 股的政策風險。",
+      "src": "https://koreatimes.co.kr/world/20261218/sp-500-nears-one-of-years-best-days-as-nvidia-other-ai-stocks-rally"
+    },
+    {
+      "country": "日本",
+      "title": "日銀升息至 1.5%，為 1995 年以來最高",
+      "body": "今年第三次升息。日本核心 CPI 維持 3%，但日圓仍在 160 以上的弱勢區間，後續須留意財務省干預匯市。",
+      "src": "https://tradingeconomics.com/japan/interest-rate/news/511284"
+    },
+    {
+      "country": "日本",
+      "title": "新五年防衛計畫：核心防衛支出增加約五成",
+      "body": "高市政府擴大國防與經濟安全預算，利多國防、重工類股，也增加國債發行壓力。",
+      "src": "https://aa.com.tr/en/asia-pacific/japan-to-boost-core-defense-spending-by-about-50-under-new-five-year-plan/4156247"
+    },
+    {
+      "country": "韓國",
+      "title": "韓國央行：明年不一定跟隨各國升息",
+      "body": "總裁申鉉松表示，韓國已在 7、8、11 月提前升息，保有調整空間。11 月 CPI 降到 2.7%。",
+      "src": "https://www.khan.co.kr/en/article/202612112309017"
+    },
+    {
+      "country": "歐洲",
+      "title": "歐洲央行年內第三度升息，存款利率 2.75%",
+      "body": "能源衝擊讓通膨居高，央行上修通膨預測，但拉加德暗示升息循環可能接近尾聲。",
+      "src": "https://euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high"
+    },
+    {
+      "country": "歐洲",
+      "title": "歐盟峰會：通過第 22 輪對俄制裁，與印度自貿協定簽署",
+      "body": "持續援助烏克蘭；與南方共同市場、墨西哥、印尼、印度的貿易協定推進，1 月將再討論長期預算。",
+      "src": "https://aa.com.tr/en/europe/eu-reaffirms-support-for-ukraine-backs-22nd-sanctions-package-against-russia/4162098"
+    },
+    {
+      "country": "中國",
+      "title": "中央經濟工作會議定調 2027：擴內需、AI+、適度寬鬆",
+      "body": "財政「積極有為」、貨幣「適度寬鬆」，運用降準降息維持流動性；重點放在提高居民收入、以舊換新、銀髮經濟與科技自主，未見大規模刺激。",
+      "src": "https://www.china-briefing.com/news/chinas-2027-economic-priorities-central-economic-work-conference/"
+    },
+    {
+      "country": "中國",
+      "title": "政治局會議首度寫入「完善資本市場穩定機制」",
+      "body": "2027 年財政「更加積極有為」、貨幣「適度寬鬆」，投資要「止跌回升」。1–11 月貿易總額年增 20.8%，11 月 PPI 年增 5.3%。",
+      "src": "https://www.theasianbanker.com/updates-and-articles/politburo-puts-capital-market-stabilisation-into-2027-policy-framework-as-trade-and-factory-gate-prices-cool"
+    }
+  ],
+  "news": [
+    {
+      "time": "12/18",
+      "tag": "美股",
+      "title": "美股連兩日大漲：S&P 500 +1.5%，郵輪股、達登餐飲跳漲",
+      "body": "嘉年華郵輪 +6.5%、挪威郵輪 +7%；美光財報後回落 6.2%，Nike 因展望保守跌 6.6%。",
+      "src": "https://www.bnnbloomberg.ca/markets/2026/12/18/global-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
+      "group": "美國"
+    },
+    {
+      "time": "12/18",
+      "tag": "台股",
+      "title": "台股開高走低，成交破兆元，終場小漲 170 點",
+      "body": "盤中一度衝上 39,409 點；營建、食品股強，塑化股跌 3.4% 最弱。",
+      "src": "https://living.taronews.tw/2026/12/18/1212873/",
+      "group": "台灣"
+    },
+    {
+      "time": "12/18",
+      "tag": "法人",
+      "title": "外資買超台股 207 億元，大買金融股、調節台塑與聯電",
+      "body": "中信金獲外資買超 14.4 萬張居冠；台塑遭賣超 13.2 萬張，聯電、華邦電、廣達、南亞科也在賣超榜。",
+      "src": "https://www.cna.com.tw/news/afe/202612180287.aspx",
+      "group": "台灣"
+    },
+    {
+      "time": "12/18",
+      "tag": "能源",
+      "title": "伊朗與胡塞武裝襲擊油輪，原油創兩個月最大週漲幅",
+      "body": "布蘭特收 90.01 美元；但美國汽油零售價仍在下跌，明年供給過剩預期壓抑漲勢。",
+      "src": "https://energynewsbeat.co/diesel/oil-posts-biggest-weekly-gain-in-two-months-as-iran-and-houthis-widen-attacks-but-u-s-pump-prices-keep-falling/",
+      "group": "原物料與匯市"
+    },
+    {
+      "time": "12/18",
+      "tag": "黃金",
+      "title": "金價連兩週下跌，收 3,658 美元",
+      "body": "美元指數有望連 8 週走高，殖利率近 5% 提高持有黃金的機會成本。",
+      "src": "https://financefeeds.com/gold-price-today-gold-ends-week-near-3658-as-fed-hike-bets-threaten-christmas-recovery/",
+      "group": "原物料與匯市"
+    },
+    {
+      "time": "12/18",
+      "tag": "匯市",
+      "title": "新台幣小升收 33.105 元，仍難逃週線連 3 黑",
+      "body": "央行升息與美元高檔回落帶來支撐，匯銀認為後續仍看外資動向。",
+      "src": "https://www.cna.com.tw/news/afe/202612180199.aspx",
+      "group": "原物料與匯市"
+    },
+    {
+      "time": "12/18",
+      "tag": "歐股",
+      "title": "法國營建巨頭 Vinci 下修今年獲利，歸咎法國財政法案",
+      "body": "營業利益與淨利由成長改為預估衰退，反映法國加稅對企業的衝擊。",
+      "src": "https://www.newsquawk.com/headlines/vinci-dg-fp-revises-fy26-guidance-now-expecting-operating-earnings-and-net-income-attributable-to-owners-of-the-parent-to-fall-prev-further-growth-citing-the-french-finance-bill-headwind",
+      "group": "國際"
+    },
+    {
+      "time": "12/18",
+      "tag": "歐股",
+      "title": "歐股全面收紅，STOXX 600 漲 1.13%，科技類股領漲",
+      "body": "科技 +1.92%、油氣 +1.72%、電信 +1.71%，沒有類股下跌；殼牌漲 2.55%。",
+      "src": "https://edgeconsultancykw.com/europe-market-wrap-18-december-2026/",
+      "group": "國際"
+    },
+    {
+      "time": "12/18",
+      "tag": "亞股",
+      "title": "日經指數週漲 5.07%，站上 60,000 點",
+      "body": "日經 225 七大類股全數上漲，科技股貢獻最多點數。",
+      "src": "https://edgeconsultancykw.com/asia-market-wrap-18-december-2026/",
+      "group": "國際"
+    },
+    {
+      "time": "12/18",
+      "tag": "美股",
+      "title": "市場預估 Fed 1 月再升息機率約 85%",
+      "body": "10 年期美債殖利率約 4.98%，美元指數有望連 8 週走強。",
+      "src": "https://financefeeds.com/gold-price-today-gold-ends-week-near-3658-as-fed-hike-bets-threaten-christmas-recovery/",
+      "group": "美國"
+    },
+    {
+      "time": "12/18",
+      "tag": "匯市",
+      "title": "韓元連 2 日走升，收 1,338.1 韓元兌 1 美元",
+      "body": "歐洲與日本升息壓低美元，但進口商買匯與外資賣股限制韓元升幅。",
+      "src": "https://en.sedaily.com/economy/2026/12/18/won-closes-at-1338-as-euro-and-yen-strength-weakens-dollar",
+      "group": "原物料與匯市"
+    },
+    {
+      "time": "12/17",
+      "tag": "科技",
+      "title": "輝達單日大漲逾 10%，費半指數漲近 6%",
+      "body": "甲骨文財報優於預期、捷普預估 AI 營收成長 92%，帶動 AI 股脫離先前的升息與監管疑慮。",
+      "src": "https://koreatimes.co.kr/world/20261218/sp-500-nears-one-of-years-best-days-as-nvidia-other-ai-stocks-rally",
+      "group": "美國"
+    },
+    {
+      "time": "12/17",
+      "tag": "財報",
+      "title": "美光財報優於預期，毛利率預估維持約 87%",
+      "body": "盤後一度下跌約 7%，市場認為記憶體循環高點已大致反映。",
+      "src": "https://pro.thestreet.com/stock-market-today/hammack-expects-a-few-more-hikes-in-2027-as-the-hawkish-tally-grows",
+      "group": "美國"
+    },
+    {
+      "time": "12/17",
+      "tag": "醫藥",
+      "title": "Moderna 癌症疫苗試驗結果亮眼，股價單日飆 24%",
+      "body": "默克同步上漲 2.2%，生技類股情緒回溫。",
+      "src": "https://koreatimes.co.kr/world/20261218/sp-500-nears-one-of-years-best-days-as-nvidia-other-ai-stocks-rally",
+      "group": "美國"
+    },
+    {
+      "time": "12/17",
+      "tag": "總經",
+      "title": "美國建照許可降至 2020 年 4 月以來最低",
+      "body": "亞特蘭大 Fed GDPNow 第四季預估降到 1.47%；但初領失業金僅 18.1 萬人，勞動市場仍緊。",
+      "src": "https://pro.thestreet.com/stock-market-today/hammack-expects-a-few-more-hikes-in-2027-as-the-hawkish-tally-grows",
+      "group": "美國"
+    },
+    {
+      "time": "12/17",
+      "tag": "台灣",
+      "title": "央行升息同時鬆綁房市管制，營建股 12/18 漲 2.5% 領漲",
+      "body": "取消第二戶貸款成數上限、第三戶以上放寬至 4 成，房市資金面轉鬆。",
+      "src": "https://ec.ltn.com.tw/article/paper/1782654",
+      "group": "台灣"
+    },
+    {
+      "time": "12/17",
+      "tag": "台灣",
+      "title": "央行上修今年 GDP 成長至 13.05%，明年 7.08%",
+      "body": "CPI 今年預估 2.07%、明年 2.02%，央行稱為預防性升息。",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5675952",
+      "group": "台灣"
+    },
+    {
+      "time": "12/17",
+      "tag": "台灣",
+      "title": "青安 3.0 利率升至 1.9%，房貸族月付金增加",
+      "body": "公股銀行不再吸收升息成本，利率連動中華郵政兩年期定儲。",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5676081",
+      "group": "台灣"
+    },
+    {
+      "time": "12/17",
+      "tag": "財報",
+      "title": "Nike 上季營收衰退 11%，大中華區重挫 29%",
+      "body": "每股盈餘 0.37 美元，全年營收仍預估下滑高個位數百分比；12/18 股價跌 6.6%，約為 52 週高點的一半。",
+      "src": "https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss/",
+      "group": "美國"
+    },
+    {
+      "time": "12/17",
+      "tag": "美股",
+      "title": "Lennar 第四季大幅不如預期，股價創 2022 年以來收盤新低",
+      "body": "交屋量減少、售價降低；美國建照與單戶開工雙雙創 2020 年以來新低。",
+      "src": "https://pro.thestreet.com/stock-market-today/hammack-expects-a-few-more-hikes-in-2027-as-the-hawkish-tally-grows",
+      "group": "美國"
+    },
+    {
+      "time": "12/16",
+      "tag": "亞股",
+      "title": "外資連 9 日賣超韓股，KOSPI 驚險守住 5,000 點",
+      "body": "外資單日賣超 8,713 億韓元；三星電子收 174,000 韓元、SK 海力士 118 萬韓元。",
+      "src": "https://koreatimes.co.kr/economy/20261216/kospi-narrowly-holds-5000-as-foreign-investors-extend-selling-streak",
+      "group": "國際"
+    },
+    {
+      "time": "12/16",
+      "tag": "加密貨幣",
+      "title": "比特幣今年腰斬，避險資產形象受挫",
+      "body": "伊朗戰爭、關稅、升息與 AI 泡沫疑慮夾擊；12/18 約 47,200 美元，低於持有者平均成本 51,419 美元。",
+      "src": "https://news.bloombergtax.com/crypto/bitcoins-50-rout-in-2026-deals-blow-to-its-hedging-credentials",
+      "group": "原物料與匯市"
+    },
+    {
+      "time": "12/16",
+      "tag": "原物料",
+      "title": "布蘭特原油今年漲逾 37%，彭博商品指數漲 13%",
+      "body": "同期彭博全球股票指數僅漲 0.5%，原物料是今年表現最好的資產之一。",
+      "src": "https://news.bloombergtax.com/crypto/bitcoins-50-rout-in-2026-deals-blow-to-its-hedging-credentials",
+      "group": "原物料與匯市"
+    },
+    {
+      "time": "12/10",
+      "tag": "中國",
+      "title": "中國 1–11 月貿易總額年增 20.8%，11 月 PPI 年增 5.3%",
+      "body": "出口 4.01 兆美元、進口 2.91 兆美元；原油進口減少 13.7%，CPI 僅 0.6%。",
+      "src": "https://www.theasianbanker.com/updates-and-articles/politburo-puts-capital-market-stabilisation-into-2027-policy-framework-as-trade-and-factory-gate-prices-cool",
+      "group": "國際"
+    }
+  ],
+  "technical": [
+    {
+      "name": "台股加權指數",
+      "trend": "震盪偏多",
+      "last": "38,437",
+      "support": "38,130（12/18 低點）",
+      "resist": "39,410（12/18 高點）",
+      "view": "開高走低留下長上影線，代表 39,000 點以上賣壓重。外資回補金融股、調節電子權值股，短線在 38,100–39,400 區間整理，站穩 39,400 才有新一段攻勢。"
+    },
+    {
+      "name": "S&P 500",
+      "trend": "反彈中",
+      "last": "7,301",
+      "support": "7,165（12/17 盤中）",
+      "resist": "約 7,820（10 月高點）",
+      "view": "兩天急漲約 4%，距 10 月高點仍約 7%。殖利率逼近 5% 壓抑估值，反彈能否延續取決於週三 PCE 通膨數據。"
+    },
+    {
+      "name": "黃金",
+      "trend": "空頭整理",
+      "last": "3,658",
+      "support": "3,628 / 3,600",
+      "resist": "3,700 / 3,854",
+      "view": "連兩週收黑，跌破 3,700 後轉弱。若守不住 3,600 美元心理關卡，可能測試 3,570。"
+    },
+    {
+      "name": "布蘭特原油",
+      "trend": "短多",
+      "last": "90.01",
+      "support": "約 85",
+      "resist": "約 92–95",
+      "view": "地緣風險推升，但 2027 年供給過剩預期與可能的伊朗和談消息，使 90 美元以上追價風險升高。"
+    },
+    {
+      "name": "歐元 / 美元",
+      "trend": "偏空",
+      "last": "1.0667",
+      "support": "1.0663 / 1.0600",
+      "resist": "1.0724 / 1.0784",
+      "view": "美元連 8 週走強，歐元貼近支撐。預估區間 1.0600–1.0780。"
+    }
+  ],
+  "outlook": {
+    "stance": "中性偏多，留意升息與油價",
+    "points": [
+      "全球央行同步收緊，美債殖利率近 5%，高估值成長股波動會加大。",
+      "AI 需求仍強（輝達、甲骨文、捷普財報佐證），晶片股回檔後仍有買盤承接。",
+      "台灣經濟成長強勁、央行升息，有利金融股利差，外資已開始轉進金融股。",
+      "中東油輪遇襲推升油價，若持續將拖累通膨回落、延長升息週期。",
+      "聖誕週交易清淡，美股週四提前收盤、週五休市，量縮下容易出現急漲急跌。"
+    ],
+    "calendar": [
+      {
+        "day": "12/21（一）",
+        "event": "中國 LPR 報價"
+      },
+      {
+        "day": "12/22（二）",
+        "event": "美國經濟諮商會消費者信心"
+      },
+      {
+        "day": "12/23（三）",
+        "event": "美國第三季 GDP 終值、11 月 PCE 通膨、耐久財訂單"
+      },
+      {
+        "day": "12/24（四）",
+        "event": "美國初領失業金；美股提前收盤"
+      },
+      {
+        "day": "12/25（五）",
+        "event": "聖誕節歐美休市；東京 CPI"
+      }
+    ]
+  },
+  "stocks": {
+    "TW": [
+      {
+        "sector": "半導體與 AI 科技",
+        "items": [
+          [
+            "台積電",
+            "2330",
+            "晶圓代工全球龍頭，3 奈米以下市占過半",
+            "AI 加速器帶動高毛利，獲利續創新高",
+            "外資 12/18 買超 6,480 張",
+            "2330.TW"
+          ],
+          [
+            "鴻海",
+            "2317",
+            "AI 伺服器組裝龍頭",
+            "伺服器營收占比提升，毛利率仍偏低",
+            "量能穩定",
+            "2317.TW"
+          ],
+          [
+            "聯發科",
+            "2454",
+            "手機與 ASIC 晶片設計",
+            "AI ASIC 新案貢獻增，現金股利高",
+            "跟隨晶片股反彈",
+            "2454.TW"
+          ],
+          [
+            "廣達",
+            "2382",
+            "雲端 AI 伺服器 ODM",
+            "AI 伺服器出貨高成長",
+            "外資賣超榜，短線調節",
+            "2382.TW"
+          ],
+          [
+            "台達電",
+            "2308",
+            "電源與散熱",
+            "資料中心電源需求強",
+            "籌碼穩定",
+            "2308.TW"
+          ],
+          [
+            "日月光投控",
+            "3711",
+            "封測龍頭，先進封裝",
+            "CoWoS 相關產能滿載",
+            "量能溫和",
+            "3711.TW"
+          ],
+          [
+            "聯電",
+            "2303",
+            "成熟製程代工",
+            "成熟製程價格競爭，獲利持平",
+            "外資賣超榜",
+            "2303.TW"
+          ],
+          [
+            "南亞科",
+            "2408",
+            "DRAM 製造",
+            "記憶體報價走強，獲利大幅改善",
+            "外資賣超；美光回檔拖累",
+            "2408.TW"
+          ],
+          [
+            "華邦電",
+            "2344",
+            "利基型記憶體",
+            "記憶體循環上行",
+            "外資賣超",
+            "2344.TW"
+          ],
+          [
+            "京元電子",
+            "2449",
+            "晶片測試",
+            "AI 晶片測試需求強",
+            "外資買超前十",
+            "2449.TW"
+          ]
+        ]
+      },
+      {
+        "sector": "金融",
+        "items": [
+          [
+            "富邦金",
+            "2881",
+            "壽險加銀行，金控獲利龍頭",
+            "股市大漲帶動投資收益",
+            "金融股獲外資回補",
+            "2881.TW"
+          ],
+          [
+            "國泰金",
+            "2882",
+            "壽險為主",
+            "升息改善利差，避險成本是變數",
+            "量能增溫",
+            "2882.TW"
+          ],
+          [
+            "中信金",
+            "2891",
+            "銀行與信用卡",
+            "淨利差受惠升息",
+            "外資買超 14.4 萬張居冠",
+            "2891.TW"
+          ],
+          [
+            "兆豐金",
+            "2886",
+            "公股、外匯業務強",
+            "升息與外幣存放款受惠",
+            "外資買超前十",
+            "2886.TW"
+          ],
+          [
+            "玉山金",
+            "2884",
+            "財富管理、信用卡",
+            "手續費收入成長",
+            "籌碼平穩",
+            "2884.TW"
+          ],
+          [
+            "元大金",
+            "2885",
+            "證券與 ETF 龍頭",
+            "台股成交破兆，經紀收入大增",
+            "量能大",
+            "2885.TW"
+          ],
+          [
+            "第一金",
+            "2892",
+            "公股銀行",
+            "放款穩定成長",
+            "外資持續布局",
+            "2892.TW"
+          ],
+          [
+            "華南金",
+            "2880",
+            "公股銀行",
+            "利差改善",
+            "外資買超第 2",
+            "2880.TW"
+          ],
+          [
+            "台新新光金",
+            "2887",
+            "合併後金控",
+            "整併綜效逐步顯現",
+            "外資買超前十",
+            "2887.TW"
+          ],
+          [
+            "永豐金",
+            "2890",
+            "銀行與證券",
+            "證券業務受惠成交量",
+            "外資買超前十",
+            "2890.TW"
+          ]
+        ]
+      },
+      {
+        "sector": "醫藥生技",
+        "items": [
+          [
+            "藥華藥",
+            "6446",
+            "罕見血液疾病新藥",
+            "百斯瑞明銷售成長，已轉盈",
+            "波動大",
+            "6446.TW"
+          ],
+          [
+            "保瑞",
+            "6472",
+            "藥品 CDMO 與併購",
+            "併購擴大營收，負債需注意",
+            "中性",
+            "6472.TW"
+          ],
+          [
+            "美時",
+            "1795",
+            "學名藥",
+            "抗癌學名藥出貨穩定",
+            "中性",
+            "1795.TW"
+          ],
+          [
+            "合一",
+            "4743",
+            "新藥開發",
+            "授權收入為主，獲利不穩",
+            "題材性強",
+            "4743.TW"
+          ],
+          [
+            "晶碩",
+            "6491",
+            "隱形眼鏡製造",
+            "海外代工訂單成長",
+            "中性",
+            "6491.TW"
+          ],
+          [
+            "大樹",
+            "6469",
+            "連鎖藥局",
+            "展店帶動營收",
+            "量能小",
+            "6469.TW"
+          ],
+          [
+            "東洋",
+            "4105",
+            "學名藥與代理",
+            "穩定獲利、配息",
+            "低波動",
+            "4105.TW"
+          ],
+          [
+            "中化生",
+            "1762",
+            "製藥",
+            "穩健經營",
+            "量能小",
+            "1762.TW"
+          ],
+          [
+            "向榮生技",
+            "4911",
+            "生技",
+            "規模小、獲利不穩",
+            "12/18 漲幅前五",
+            "4911.TW"
+          ],
+          [
+            "佳醫",
+            "4104",
+            "醫療通路",
+            "洗腎與通路穩定",
+            "低波動",
+            "4104.TW"
+          ]
+        ]
+      },
+      {
+        "sector": "原物料（塑化、鋼鐵、水泥）",
+        "items": [
+          [
+            "台塑化",
+            "6505",
+            "煉油",
+            "油價走高有利庫存，但煉油利差波動",
+            "外資賣超",
+            "6505.TW"
+          ],
+          [
+            "台塑",
+            "1301",
+            "塑化原料",
+            "中國產能過剩壓縮報價",
+            "外資賣超 13.2 萬張",
+            "1301.TW"
+          ],
+          [
+            "南亞",
+            "1303",
+            "塑膠與電子材料",
+            "銅箔基板受惠 AI，傳統塑化疲弱",
+            "中性",
+            "1303.TW"
+          ],
+          [
+            "台化",
+            "1326",
+            "化纖與石化",
+            "利差偏低",
+            "偏弱",
+            "1326.TW"
+          ],
+          [
+            "中鋼",
+            "2002",
+            "鋼鐵龍頭",
+            "鋼價低迷，獲利微薄",
+            "量大但無方向",
+            "2002.TW"
+          ],
+          [
+            "台泥",
+            "1101",
+            "水泥與綠能",
+            "轉型儲能、電廠",
+            "中性",
+            "1101.TW"
+          ],
+          [
+            "亞泥",
+            "1102",
+            "水泥",
+            "中國市場拖累",
+            "中性",
+            "1102.TW"
+          ],
+          [
+            "中碳",
+            "1723",
+            "碳材",
+            "電池材料題材",
+            "量能小",
+            "1723.TW"
+          ],
+          [
+            "大成鋼",
+            "2027",
+            "不鏽鋼通路",
+            "美國子公司貢獻",
+            "中性",
+            "2027.TW"
+          ],
+          [
+            "台玻",
+            "1802",
+            "玻璃",
+            "玻纖布受惠 AI 板材",
+            "外資賣超；12/18 泥窯類跌 1.4%",
+            "1802.TW"
+          ]
+        ]
+      },
+      {
+        "sector": "航運與觀光",
+        "items": [
+          [
+            "長榮",
+            "2603",
+            "貨櫃航運",
+            "運價受紅海與中東局勢支撐",
+            "波動大",
+            "2603.TW"
+          ],
+          [
+            "陽明",
+            "2609",
+            "貨櫃航運",
+            "現金充裕、高配息",
+            "波動大",
+            "2609.TW"
+          ],
+          [
+            "萬海",
+            "2615",
+            "亞洲線貨櫃",
+            "近洋線運價持穩",
+            "中性",
+            "2615.TW"
+          ],
+          [
+            "長榮航",
+            "2618",
+            "航空客運與貨運",
+            "客運需求強，油價為成本風險",
+            "外資買超前十",
+            "2618.TW"
+          ],
+          [
+            "華航",
+            "2610",
+            "航空",
+            "貨運受惠 AI 伺服器空運",
+            "量能大",
+            "2610.TW"
+          ],
+          [
+            "台灣高鐵",
+            "2633",
+            "高鐵營運",
+            "運量穩定，防禦型",
+            "低波動",
+            "2633.TW"
+          ],
+          [
+            "裕民",
+            "2606",
+            "散裝航運",
+            "散裝運價溫和",
+            "中性",
+            "2606.TW"
+          ],
+          [
+            "慧洋-KY",
+            "2637",
+            "散裝航運",
+            "船隊汰舊換新",
+            "中性",
+            "2637.TW"
+          ],
+          [
+            "星宇航空",
+            "2646",
+            "航空",
+            "擴張航線，獲利成長",
+            "中性",
+            "2646.TW"
+          ],
+          [
+            "晶華",
+            "2707",
+            "飯店",
+            "觀光回溫",
+            "低波動",
+            "2707.TW"
+          ]
+        ]
+      }
+    ],
+    "US": [
+      {
+        "sector": "科技",
+        "items": [
+          [
+            "輝達",
+            "NVDA",
+            "AI 加速器霸主",
+            "資料中心營收主導，毛利率極高",
+            "12/17 +10.6%、12/18 +2.5%；出口管制是風險",
+            "NVDA"
+          ],
+          [
+            "蘋果",
+            "AAPL",
+            "消費電子與服務",
+            "服務營收穩定成長",
+            "防禦型科技",
+            "AAPL"
+          ],
+          [
+            "微軟",
+            "MSFT",
+            "雲端與 AI 軟體",
+            "Azure 成長穩健",
+            "量能穩定",
+            "MSFT"
+          ],
+          [
+            "Alphabet",
+            "GOOGL",
+            "搜尋、雲端、TPU",
+            "廣告與雲端雙引擎",
+            "中性偏多",
+            "GOOGL"
+          ],
+          [
+            "亞馬遜",
+            "AMZN",
+            "電商與 AWS",
+            "AWS 利潤率高",
+            "中性",
+            "AMZN"
+          ],
+          [
+            "Meta",
+            "META",
+            "社群廣告",
+            "廣告獲利強，AI 資本支出大",
+            "中性",
+            "META"
+          ],
+          [
+            "博通",
+            "AVGO",
+            "ASIC 與網通晶片",
+            "客製 AI 晶片高成長",
+            "隨晶片股反彈",
+            "AVGO"
+          ],
+          [
+            "甲骨文",
+            "ORCL",
+            "資料庫與 AI 雲",
+            "財報優於預期，但負債與資本支出高",
+            "12/16 大漲",
+            "ORCL"
+          ],
+          [
+            "美光",
+            "MU",
+            "記憶體",
+            "財報優於預期，毛利率約 87%",
+            "12/18 -6.2%，利多出盡",
+            "MU"
+          ],
+          [
+            "超微",
+            "AMD",
+            "CPU 與 AI GPU",
+            "AI GPU 市占提升中",
+            "高波動",
+            "AMD"
+          ]
+        ]
+      },
+      {
+        "sector": "金融",
+        "items": [
+          [
+            "波克夏",
+            "BRK.B",
+            "保險與多元控股",
+            "現金部位龐大，受惠高利率",
+            "低波動",
+            "BRK-B"
+          ],
+          [
+            "摩根大通",
+            "JPM",
+            "美國最大銀行",
+            "淨利息收入受惠升息",
+            "穩定",
+            "JPM"
+          ],
+          [
+            "Visa",
+            "V",
+            "支付網路",
+            "交易量穩健成長",
+            "防禦型",
+            "V"
+          ],
+          [
+            "萬事達卡",
+            "MA",
+            "支付網路",
+            "跨境交易成長",
+            "防禦型",
+            "MA"
+          ],
+          [
+            "美國銀行",
+            "BAC",
+            "零售銀行",
+            "利差改善，債券未實現損失需注意",
+            "中性",
+            "BAC"
+          ],
+          [
+            "富國銀行",
+            "WFC",
+            "零售銀行",
+            "資產上限解除後擴張",
+            "中性",
+            "WFC"
+          ],
+          [
+            "高盛",
+            "GS",
+            "投資銀行",
+            "交易與承銷熱絡",
+            "中性偏多",
+            "GS"
+          ],
+          [
+            "摩根士丹利",
+            "MS",
+            "財富管理",
+            "管理資產成長",
+            "中性",
+            "MS"
+          ],
+          [
+            "美國運通",
+            "AXP",
+            "信用卡",
+            "高端消費穩定",
+            "中性",
+            "AXP"
+          ],
+          [
+            "貝萊德",
+            "BLK",
+            "資產管理",
+            "ETF 資金流入",
+            "中性",
+            "BLK"
+          ]
+        ]
+      },
+      {
+        "sector": "醫藥",
+        "items": [
+          [
+            "禮來",
+            "LLY",
+            "減重與糖尿病藥",
+            "GLP-1 藥物爆發成長",
+            "高評價",
+            "LLY"
+          ],
+          [
+            "嬌生",
+            "JNJ",
+            "製藥與醫材",
+            "腫瘤藥成長",
+            "防禦型",
+            "JNJ"
+          ],
+          [
+            "艾伯維",
+            "ABBV",
+            "免疫藥物",
+            "新藥接替 Humira",
+            "穩定",
+            "ABBV"
+          ],
+          [
+            "聯合健康",
+            "UNH",
+            "健康保險",
+            "醫療成本上升壓縮利潤",
+            "偏弱",
+            "UNH"
+          ],
+          [
+            "默克",
+            "MRK",
+            "腫瘤藥 Keytruda",
+            "專利到期壓力",
+            "12/17 +2.2%",
+            "MRK"
+          ],
+          [
+            "諾和諾德",
+            "NVO",
+            "減重藥",
+            "競爭加劇",
+            "偏弱",
+            "NVO"
+          ],
+          [
+            "安進",
+            "AMGN",
+            "生物製劑",
+            "減重新藥題材",
+            "中性",
+            "AMGN"
+          ],
+          [
+            "輝瑞",
+            "PFE",
+            "製藥",
+            "後疫情營收下滑，高殖利率",
+            "低評價",
+            "PFE"
+          ],
+          [
+            "直覺外科",
+            "ISRG",
+            "手術機器人",
+            "裝機量成長",
+            "高評價",
+            "ISRG"
+          ],
+          [
+            "Moderna",
+            "MRNA",
+            "mRNA 疫苗",
+            "癌症疫苗試驗佳，但仍虧損",
+            "12/17 +24.6%",
+            "MRNA"
+          ]
+        ]
+      },
+      {
+        "sector": "能源",
+        "items": [
+          [
+            "埃克森美孚",
+            "XOM",
+            "整合石油",
+            "油價 80–90 美元獲利佳",
+            "受惠油價",
+            "XOM"
+          ],
+          [
+            "雪佛龍",
+            "CVX",
+            "整合石油",
+            "產量成長、回購",
+            "受惠油價",
+            "CVX"
+          ],
+          [
+            "康菲",
+            "COP",
+            "上游探勘",
+            "對油價敏感度高",
+            "週漲",
+            "COP"
+          ],
+          [
+            "斯倫貝謝",
+            "SLB",
+            "油服",
+            "海外鑽探需求",
+            "中性",
+            "SLB"
+          ],
+          [
+            "EOG",
+            "EOG",
+            "頁岩油",
+            "低成本、高現金流",
+            "中性",
+            "EOG"
+          ],
+          [
+            "Williams",
+            "WMB",
+            "天然氣管線",
+            "AI 資料中心用電帶動",
+            "穩定",
+            "WMB"
+          ],
+          [
+            "Kinder Morgan",
+            "KMI",
+            "管線",
+            "收費型業務穩定",
+            "防禦",
+            "KMI"
+          ],
+          [
+            "馬拉松石油",
+            "MPC",
+            "煉油",
+            "煉油利差波動",
+            "中性",
+            "MPC"
+          ],
+          [
+            "Phillips 66",
+            "PSX",
+            "煉油與化工",
+            "獲利波動",
+            "中性",
+            "PSX"
+          ],
+          [
+            "西方石油",
+            "OXY",
+            "上游與化工",
+            "波克夏持股",
+            "受惠油價",
+            "OXY"
+          ]
+        ]
+      },
+      {
+        "sector": "礦業與原物料",
+        "items": [
+          [
+            "林德",
+            "LIN",
+            "工業氣體",
+            "定價能力強",
+            "防禦",
+            "LIN"
+          ],
+          [
+            "南方銅業",
+            "SCCO",
+            "銅礦",
+            "銅價約 12,000 美元高檔",
+            "受惠銅價",
+            "SCCO"
+          ],
+          [
+            "自由港",
+            "FCX",
+            "銅金礦",
+            "銅價高、金價回落",
+            "中性",
+            "FCX"
+          ],
+          [
+            "紐蒙特",
+            "NEM",
+            "金礦",
+            "金價連兩週跌，短線承壓",
+            "偏弱",
+            "NEM"
+          ],
+          [
+            "宣偉",
+            "SHW",
+            "塗料",
+            "房市疲弱，建照創低",
+            "偏弱",
+            "SHW"
+          ],
+          [
+            "空氣化工",
+            "APD",
+            "工業氣體",
+            "氫能投資調整",
+            "中性",
+            "APD"
+          ],
+          [
+            "紐柯鋼鐵",
+            "NUE",
+            "鋼鐵",
+            "關稅保護國內鋼價",
+            "中性",
+            "NUE"
+          ],
+          [
+            "Ecolab",
+            "ECL",
+            "水處理化學",
+            "穩定成長",
+            "防禦",
+            "ECL"
+          ],
+          [
+            "Vulcan",
+            "VMC",
+            "砂石建材",
+            "基建支出支撐",
+            "中性",
+            "VMC"
+          ],
+          [
+            "MP Materials",
+            "MP",
+            "稀土",
+            "國防供應鏈題材",
+            "高波動",
+            "MP"
+          ]
+        ]
+      }
+    ],
+    "JP": [
+      {
+        "sector": "科技與半導體",
+        "items": [
+          [
+            "索尼集團",
+            "6758",
+            "遊戲、影像感測器、娛樂",
+            "感測器與遊戲雙引擎，獲利穩健",
+            "",
+            "6758.T"
+          ],
+          [
+            "東京威力科創",
+            "8035",
+            "半導體設備",
+            "AI 晶片擴產帶動設備訂單",
+            "",
+            "8035.T"
+          ],
+          [
+            "日立",
+            "6501",
+            "IT 服務與電力基建",
+            "數位與電網業務成長",
+            "",
+            "6501.T"
+          ],
+          [
+            "愛德萬測試",
+            "6857",
+            "晶片測試設備",
+            "AI 晶片測試需求強",
+            "",
+            "6857.T"
+          ],
+          [
+            "基恩斯",
+            "6861",
+            "工廠自動化感測器",
+            "高毛利、零負債",
+            "",
+            "6861.T"
+          ],
+          [
+            "軟銀集團",
+            "9984",
+            "科技投資控股",
+            "持有 ARM 與 AI 投資，獲利波動大",
+            "",
+            "9984.T"
+          ],
+          [
+            "迪思科",
+            "6146",
+            "晶圓切割研磨設備",
+            "先進封裝需求帶動",
+            "",
+            "6146.T"
+          ],
+          [
+            "瑞薩電子",
+            "6723",
+            "車用與工業 MCU",
+            "車用需求疲弱",
+            "",
+            "6723.T"
+          ],
+          [
+            "村田製作所",
+            "6981",
+            "被動元件 MLCC",
+            "AI 伺服器用料增加",
+            "",
+            "6981.T"
+          ],
+          [
+            "富士通",
+            "6702",
+            "IT 服務",
+            "雲端與系統整合穩定",
+            "",
+            "6702.T"
+          ]
+        ]
+      },
+      {
+        "sector": "金融",
+        "items": [
+          [
+            "三菱日聯金融",
+            "8306",
+            "日本最大銀行",
+            "日銀升息擴大利差",
+            "",
+            "8306.T"
+          ],
+          [
+            "三井住友金融",
+            "8316",
+            "大型銀行",
+            "利差改善、海外放款成長",
+            "",
+            "8316.T"
+          ],
+          [
+            "瑞穗金融",
+            "8411",
+            "大型銀行",
+            "受惠升息",
+            "",
+            "8411.T"
+          ],
+          [
+            "東京海上",
+            "8766",
+            "產物保險",
+            "海外保險成長",
+            "",
+            "8766.T"
+          ],
+          [
+            "歐力士",
+            "8591",
+            "租賃與多角化金融",
+            "投資收益穩定",
+            "",
+            "8591.T"
+          ],
+          [
+            "野村控股",
+            "8604",
+            "證券",
+            "交易量增加",
+            "",
+            "8604.T"
+          ],
+          [
+            "MS&AD",
+            "8725",
+            "產物保險",
+            "資本回饋提高",
+            "",
+            "8725.T"
+          ],
+          [
+            "SOMPO",
+            "8630",
+            "產物保險",
+            "海外業務成長",
+            "",
+            "8630.T"
+          ],
+          [
+            "第一生命",
+            "8750",
+            "人壽保險",
+            "利率上升改善投資收益",
+            "",
+            "8750.T"
+          ],
+          [
+            "大和證券",
+            "8601",
+            "證券",
+            "財富管理成長",
+            "",
+            "8601.T"
+          ]
+        ]
+      },
+      {
+        "sector": "醫藥",
+        "items": [
+          [
+            "武田藥品",
+            "4502",
+            "大型製藥",
+            "專利到期壓力，新藥接棒",
+            "",
+            "4502.T"
+          ],
+          [
+            "第一三共",
+            "4568",
+            "抗體藥物複合體 ADC",
+            "Enhertu 銷售成長",
+            "",
+            "4568.T"
+          ],
+          [
+            "中外製藥",
+            "4519",
+            "羅氏集團旗下",
+            "口服減重藥題材",
+            "",
+            "4519.T"
+          ],
+          [
+            "安斯泰來",
+            "4503",
+            "製藥",
+            "新藥放量",
+            "",
+            "4503.T"
+          ],
+          [
+            "大塚控股",
+            "4578",
+            "製藥與飲料",
+            "穩健",
+            "",
+            "4578.T"
+          ],
+          [
+            "衛采",
+            "4523",
+            "神經科學",
+            "阿茲海默症藥物",
+            "",
+            "4523.T"
+          ],
+          [
+            "鹽野義",
+            "4507",
+            "抗感染藥",
+            "高利潤率",
+            "",
+            "4507.T"
+          ],
+          [
+            "泰爾茂",
+            "4543",
+            "醫療器材",
+            "海外成長",
+            "",
+            "4543.T"
+          ],
+          [
+            "HOYA",
+            "7741",
+            "光學與醫療",
+            "高毛利",
+            "",
+            "7741.T"
+          ],
+          [
+            "奧林巴斯",
+            "7733",
+            "內視鏡",
+            "全球市占高",
+            "",
+            "7733.T"
+          ]
+        ]
+      },
+      {
+        "sector": "能源與原物料",
+        "items": [
+          [
+            "ENEOS",
+            "5020",
+            "煉油",
+            "油價上漲有利庫存",
+            "",
+            "5020.T"
+          ],
+          [
+            "INPEX",
+            "1605",
+            "石油天然氣開採",
+            "受惠油價",
+            "",
+            "1605.T"
+          ],
+          [
+            "信越化學",
+            "4063",
+            "矽晶圓與 PVC",
+            "半導體材料穩定",
+            "",
+            "4063.T"
+          ],
+          [
+            "日本製鐵",
+            "5401",
+            "鋼鐵",
+            "併購美國鋼鐵後擴張",
+            "",
+            "5401.T"
+          ],
+          [
+            "三菱商事",
+            "8058",
+            "綜合商社",
+            "資源與能源投資",
+            "",
+            "8058.T"
+          ],
+          [
+            "三井物產",
+            "8031",
+            "綜合商社",
+            "資源權益收入",
+            "",
+            "8031.T"
+          ],
+          [
+            "伊藤忠商事",
+            "8001",
+            "綜合商社",
+            "非資源業務為主",
+            "",
+            "8001.T"
+          ],
+          [
+            "住友金屬礦山",
+            "5713",
+            "有色金屬",
+            "金銅價格連動",
+            "",
+            "5713.T"
+          ],
+          [
+            "旭化成",
+            "3407",
+            "化工與電池材料",
+            "石化轉型",
+            "",
+            "3407.T"
+          ],
+          [
+            "JFE 控股",
+            "5411",
+            "鋼鐵",
+            "鋼價疲弱",
+            "",
+            "5411.T"
+          ]
+        ]
+      },
+      {
+        "sector": "汽車與消費",
+        "items": [
+          [
+            "豐田汽車",
+            "7203",
+            "全球最大車廠",
+            "油電混合車熱銷，關稅成本",
+            "",
+            "7203.T"
+          ],
+          [
+            "本田",
+            "7267",
+            "汽車與機車",
+            "機車獲利強",
+            "",
+            "7267.T"
+          ],
+          [
+            "Recruit",
+            "6098",
+            "人力資源平台",
+            "Indeed 招聘需求",
+            "",
+            "6098.T"
+          ],
+          [
+            "迅銷",
+            "9983",
+            "UNIQLO 母公司",
+            "海外展店成長",
+            "",
+            "9983.T"
+          ],
+          [
+            "任天堂",
+            "7974",
+            "遊戲",
+            "新主機銷售",
+            "",
+            "7974.T"
+          ],
+          [
+            "日本菸草",
+            "2914",
+            "菸草",
+            "高股息",
+            "",
+            "2914.T"
+          ],
+          [
+            "花王",
+            "4452",
+            "日用品",
+            "成本改善",
+            "",
+            "4452.T"
+          ],
+          [
+            "鈴木汽車",
+            "7269",
+            "汽車",
+            "印度市場領先",
+            "",
+            "7269.T"
+          ],
+          [
+            "電裝",
+            "6902",
+            "汽車零件",
+            "電動化轉型",
+            "",
+            "6902.T"
+          ],
+          [
+            "Seven & i",
+            "3382",
+            "便利商店",
+            "重整中",
+            "",
+            "3382.T"
+          ]
+        ]
+      }
+    ],
+    "KR": [
+      {
+        "sector": "科技與半導體",
+        "items": [
+          [
+            "三星電子",
+            "005930",
+            "記憶體、手機、晶圓代工",
+            "HBM 追趕，記憶體循環上行",
+            "",
+            "005930.KS"
+          ],
+          [
+            "SK 海力士",
+            "000660",
+            "DRAM 與 HBM",
+            "HBM 龍頭，獲利創高",
+            "",
+            "000660.KS"
+          ],
+          [
+            "LG 新能源",
+            "373220",
+            "電動車電池",
+            "電動車需求放緩",
+            "",
+            "373220.KS"
+          ],
+          [
+            "三星 SDI",
+            "006400",
+            "電池",
+            "儲能需求增加",
+            "",
+            "006400.KS"
+          ],
+          [
+            "NAVER",
+            "035420",
+            "搜尋與電商",
+            "AI 與廣告",
+            "",
+            "035420.KS"
+          ],
+          [
+            "Kakao",
+            "035720",
+            "通訊平台",
+            "重整中",
+            "",
+            "035720.KS"
+          ],
+          [
+            "LG 電子",
+            "066570",
+            "家電",
+            "資料中心冷卻新業務",
+            "",
+            "066570.KS"
+          ],
+          [
+            "三星電機",
+            "009150",
+            "MLCC 與基板",
+            "AI 伺服器用料",
+            "",
+            "009150.KS"
+          ],
+          [
+            "三星 SDS",
+            "018260",
+            "IT 服務",
+            "雲端成長",
+            "",
+            "018260.KS"
+          ],
+          [
+            "LG Display",
+            "034220",
+            "面板",
+            "OLED 轉型",
+            "",
+            "034220.KS"
+          ]
+        ]
+      },
+      {
+        "sector": "金融",
+        "items": [
+          [
+            "KB 金融",
+            "105560",
+            "韓國最大金控",
+            "高股東回饋",
+            "",
+            "105560.KS"
+          ],
+          [
+            "新韓金融",
+            "055550",
+            "金控",
+            "利差穩定",
+            "",
+            "055550.KS"
+          ],
+          [
+            "韓亞金融",
+            "086790",
+            "金控",
+            "外匯業務強",
+            "",
+            "086790.KS"
+          ],
+          [
+            "友利金融",
+            "316140",
+            "金控",
+            "收購保險擴張",
+            "",
+            "316140.KS"
+          ],
+          [
+            "三星人壽",
+            "032830",
+            "人壽保險",
+            "持有三星電子股權",
+            "",
+            "032830.KS"
+          ],
+          [
+            "三星火災",
+            "000810",
+            "產物保險",
+            "穩健",
+            "",
+            "000810.KS"
+          ],
+          [
+            "Meritz 金融",
+            "138040",
+            "金控",
+            "高 ROE",
+            "",
+            "138040.KS"
+          ],
+          [
+            "企業銀行",
+            "024110",
+            "國營銀行",
+            "中小企業放款",
+            "",
+            "024110.KS"
+          ],
+          [
+            "KakaoBank",
+            "323410",
+            "網路銀行",
+            "用戶數成長",
+            "",
+            "323410.KS"
+          ],
+          [
+            "韓國投資控股",
+            "071050",
+            "證券",
+            "交易量增加",
+            "",
+            "071050.KS"
+          ]
+        ]
+      },
+      {
+        "sector": "醫藥生技",
+        "items": [
+          [
+            "三星生物",
+            "207940",
+            "生物藥 CDMO",
+            "產能擴張",
+            "",
+            "207940.KS"
+          ],
+          [
+            "Celltrion",
+            "068270",
+            "生物相似藥",
+            "美國市場成長",
+            "",
+            "068270.KS"
+          ],
+          [
+            "柳韓洋行",
+            "000100",
+            "製藥",
+            "肺癌新藥授權",
+            "",
+            "000100.KS"
+          ],
+          [
+            "韓美藥品",
+            "128940",
+            "製藥",
+            "減重藥研發",
+            "",
+            "128940.KS"
+          ],
+          [
+            "SK 生物製藥",
+            "326030",
+            "中樞神經新藥",
+            "癲癇藥銷售",
+            "",
+            "326030.KS"
+          ],
+          [
+            "SK 生物科學",
+            "302440",
+            "疫苗",
+            "營收波動",
+            "",
+            "302440.KS"
+          ],
+          [
+            "鍾根堂",
+            "185750",
+            "製藥",
+            "穩健",
+            "",
+            "185750.KS"
+          ],
+          [
+            "GC 綠十字",
+            "006280",
+            "血液製劑",
+            "穩健",
+            "",
+            "006280.KS"
+          ],
+          [
+            "大熊製藥",
+            "069620",
+            "製藥",
+            "肉毒桿菌素出口",
+            "",
+            "069620.KS"
+          ],
+          [
+            "Alteogen",
+            "196170",
+            "皮下注射平台",
+            "授權收入",
+            "",
+            "196170.KQ"
+          ]
+        ]
+      },
+      {
+        "sector": "重工與原物料",
+        "items": [
+          [
+            "POSCO 控股",
+            "005490",
+            "鋼鐵與電池材料",
+            "鋼價疲弱",
+            "",
+            "005490.KS"
+          ],
+          [
+            "SK 創新",
+            "096770",
+            "煉油與電池",
+            "煉油利差",
+            "",
+            "096770.KS"
+          ],
+          [
+            "S-Oil",
+            "010950",
+            "煉油",
+            "受油價影響",
+            "",
+            "010950.KS"
+          ],
+          [
+            "LG 化學",
+            "051910",
+            "石化與電池材料",
+            "石化低迷",
+            "",
+            "051910.KS"
+          ],
+          [
+            "高麗亞鉛",
+            "010130",
+            "鋅與貴金屬冶煉",
+            "金屬價格連動",
+            "",
+            "010130.KS"
+          ],
+          [
+            "韓華航太",
+            "012450",
+            "國防與航太",
+            "國防出口大增",
+            "",
+            "012450.KS"
+          ],
+          [
+            "斗山能源",
+            "034020",
+            "核電與燃氣渦輪",
+            "核電訂單",
+            "",
+            "034020.KS"
+          ],
+          [
+            "HD 現代重工",
+            "329180",
+            "造船",
+            "造船訂單滿載",
+            "",
+            "329180.KS"
+          ],
+          [
+            "HD 韓國造船海洋",
+            "009540",
+            "造船控股",
+            "船價上漲",
+            "",
+            "009540.KS"
+          ],
+          [
+            "韓國電力",
+            "015760",
+            "電力公用事業",
+            "電價調整",
+            "",
+            "015760.KS"
+          ]
+        ]
+      },
+      {
+        "sector": "汽車與消費",
+        "items": [
+          [
+            "現代汽車",
+            "005380",
+            "汽車",
+            "美國關稅成本",
+            "",
+            "005380.KS"
+          ],
+          [
+            "起亞",
+            "000270",
+            "汽車",
+            "高利潤率",
+            "",
+            "000270.KS"
+          ],
+          [
+            "現代摩比斯",
+            "012330",
+            "汽車零件",
+            "電動化",
+            "",
+            "012330.KS"
+          ],
+          [
+            "KT&G",
+            "033780",
+            "菸草與人蔘",
+            "高股息",
+            "",
+            "033780.KS"
+          ],
+          [
+            "LG 生活健康",
+            "051900",
+            "美妝日用品",
+            "中國需求疲弱",
+            "",
+            "051900.KS"
+          ],
+          [
+            "愛茉莉太平洋",
+            "090430",
+            "美妝",
+            "歐美市場成長",
+            "",
+            "090430.KS"
+          ],
+          [
+            "CJ 第一製糖",
+            "097950",
+            "食品",
+            "K-food 出口",
+            "",
+            "097950.KS"
+          ],
+          [
+            "江原樂園",
+            "035250",
+            "賭場",
+            "內需",
+            "",
+            "035250.KS"
+          ],
+          [
+            "BGF 零售",
+            "282330",
+            "便利商店",
+            "內需",
+            "",
+            "282330.KS"
+          ],
+          [
+            "新世界",
+            "004170",
+            "百貨",
+            "內需疲弱",
+            "",
+            "004170.KS"
+          ]
+        ]
+      }
+    ],
+    "EU": [
+      {
+        "sector": "科技與半導體",
+        "items": [
+          [
+            "艾司摩爾",
+            "ASML",
+            "EUV 微影設備獨占",
+            "AI 晶片擴產帶動訂單",
+            "",
+            "ASML.AS"
+          ],
+          [
+            "SAP",
+            "SAP",
+            "企業軟體",
+            "雲端轉型成長",
+            "",
+            "SAP.DE"
+          ],
+          [
+            "西門子",
+            "SIE",
+            "工業自動化",
+            "數位工業業務",
+            "",
+            "SIE.DE"
+          ],
+          [
+            "施耐德電機",
+            "SU",
+            "電力管理",
+            "資料中心電力需求",
+            "",
+            "SU.PA"
+          ],
+          [
+            "英飛凌",
+            "IFX",
+            "功率半導體",
+            "車用需求疲弱",
+            "",
+            "IFX.DE"
+          ],
+          [
+            "Prosus",
+            "PRX",
+            "網路投資（騰訊股東）",
+            "持股價值",
+            "",
+            "PRX.AS"
+          ],
+          [
+            "Adyen",
+            "ADYEN",
+            "支付",
+            "交易量成長",
+            "",
+            "ADYEN.AS"
+          ],
+          [
+            "意法半導體",
+            "STMPA",
+            "車用與工業晶片",
+            "庫存調整",
+            "",
+            "STMPA.PA"
+          ],
+          [
+            "諾基亞",
+            "NOKIA",
+            "網通設備",
+            "AI 資料中心網路",
+            "",
+            "NOKIA.HE"
+          ],
+          [
+            "達梭系統",
+            "DSY",
+            "工業軟體",
+            "成長放緩",
+            "",
+            "DSY.PA"
+          ]
+        ]
+      },
+      {
+        "sector": "金融",
+        "items": [
+          [
+            "匯豐控股",
+            "HSBA",
+            "國際銀行",
+            "高股息、亞洲業務",
+            "",
+            "HSBA.L"
+          ],
+          [
+            "桑坦德銀行",
+            "SAN",
+            "西班牙銀行",
+            "拉美業務",
+            "",
+            "SAN.MC"
+          ],
+          [
+            "安聯",
+            "ALV",
+            "保險與資產管理",
+            "穩健",
+            "",
+            "ALV.DE"
+          ],
+          [
+            "法國巴黎銀行",
+            "BNP",
+            "法國銀行",
+            "法國財政風險",
+            "",
+            "BNP.PA"
+          ],
+          [
+            "瑞銀",
+            "UBSG",
+            "財富管理",
+            "整合瑞信",
+            "",
+            "UBSG.SW"
+          ],
+          [
+            "裕信銀行",
+            "UCG",
+            "義大利銀行",
+            "高獲利",
+            "",
+            "UCG.MI"
+          ],
+          [
+            "聯合聖保羅",
+            "ISP",
+            "義大利銀行",
+            "高股息",
+            "",
+            "ISP.MI"
+          ],
+          [
+            "安盛",
+            "CS",
+            "保險",
+            "穩健",
+            "",
+            "CS.PA"
+          ],
+          [
+            "蘇黎世保險",
+            "ZURN",
+            "保險",
+            "高股息",
+            "",
+            "ZURN.SW"
+          ],
+          [
+            "慕尼黑再保",
+            "MUV2",
+            "再保險",
+            "費率上升",
+            "",
+            "MUV2.DE"
+          ]
+        ]
+      },
+      {
+        "sector": "醫藥",
+        "items": [
+          [
+            "諾和諾德",
+            "NOVO-B",
+            "減重與糖尿病藥",
+            "競爭加劇，成長放緩",
+            "",
+            "NOVO-B.CO"
+          ],
+          [
+            "阿斯特捷利康",
+            "AZN",
+            "腫瘤藥",
+            "新藥管線強",
+            "",
+            "AZN.L"
+          ],
+          [
+            "諾華",
+            "NOVN",
+            "創新藥",
+            "穩健成長",
+            "",
+            "NOVN.SW"
+          ],
+          [
+            "羅氏",
+            "ROG",
+            "製藥與診斷",
+            "穩健",
+            "",
+            "RO.SW"
+          ],
+          [
+            "賽諾菲",
+            "SAN",
+            "免疫藥 Dupixent",
+            "成長",
+            "",
+            "SAN.PA"
+          ],
+          [
+            "葛蘭素史克",
+            "GSK",
+            "疫苗與製藥",
+            "專利挑戰",
+            "",
+            "GSK.L"
+          ],
+          [
+            "拜耳",
+            "BAYN",
+            "製藥與農業",
+            "訴訟拖累",
+            "",
+            "BAYN.DE"
+          ],
+          [
+            "依視路陸遜梯卡",
+            "EL",
+            "眼鏡",
+            "穩健",
+            "",
+            "EL.PA"
+          ],
+          [
+            "龍沙",
+            "LONN",
+            "生技 CDMO",
+            "產能擴張",
+            "",
+            "LONN.SW"
+          ],
+          [
+            "argenx",
+            "ARGX",
+            "免疫新藥",
+            "營收快速成長",
+            "",
+            "ARGX.BR"
+          ]
+        ]
+      },
+      {
+        "sector": "能源與原物料",
+        "items": [
+          [
+            "殼牌",
+            "SHEL",
+            "整合石油",
+            "受惠油價",
+            "",
+            "SHEL.L"
+          ],
+          [
+            "道達爾能源",
+            "TTE",
+            "整合石油",
+            "受惠油價",
+            "",
+            "TTE.PA"
+          ],
+          [
+            "英國石油",
+            "BP",
+            "整合石油",
+            "轉型回歸油氣",
+            "",
+            "BP.L"
+          ],
+          [
+            "埃尼",
+            "ENI",
+            "整合石油",
+            "受惠油價",
+            "",
+            "ENI.MI"
+          ],
+          [
+            "挪威國油",
+            "EQNR",
+            "石油天然氣",
+            "歐洲天然氣供應",
+            "",
+            "EQNR.OL"
+          ],
+          [
+            "力拓",
+            "RIO",
+            "鐵礦與銅",
+            "中國需求",
+            "",
+            "RIO.L"
+          ],
+          [
+            "嘉能可",
+            "GLEN",
+            "礦業與貿易",
+            "銅與煤",
+            "",
+            "GLEN.L"
+          ],
+          [
+            "英美資源",
+            "AAL",
+            "銅與鑽石",
+            "重組中",
+            "",
+            "AAL.L"
+          ],
+          [
+            "巴斯夫",
+            "BAS",
+            "化工",
+            "歐洲能源成本高",
+            "",
+            "BAS.DE"
+          ],
+          [
+            "液化空氣",
+            "AI",
+            "工業氣體",
+            "穩健",
+            "",
+            "AI.PA"
+          ]
+        ]
+      },
+      {
+        "sector": "消費與汽車",
+        "items": [
+          [
+            "LVMH",
+            "MC",
+            "精品",
+            "中國需求疲弱",
+            "",
+            "MC.PA"
+          ],
+          [
+            "萊雅",
+            "OR",
+            "美妝",
+            "穩健",
+            "",
+            "OR.PA"
+          ],
+          [
+            "愛馬仕",
+            "RMS",
+            "精品",
+            "定價能力強",
+            "",
+            "RMS.PA"
+          ],
+          [
+            "雀巢",
+            "NESN",
+            "食品",
+            "成長放緩",
+            "",
+            "NESN.SW"
+          ],
+          [
+            "聯合利華",
+            "ULVR",
+            "日用品",
+            "重整",
+            "",
+            "ULVR.L"
+          ],
+          [
+            "Inditex",
+            "ITX",
+            "ZARA 母公司",
+            "穩健成長",
+            "",
+            "ITX.MC"
+          ],
+          [
+            "法拉利",
+            "RACE",
+            "超跑",
+            "高利潤",
+            "",
+            "RACE.MI"
+          ],
+          [
+            "BMW",
+            "BMW",
+            "汽車",
+            "中國與關稅壓力",
+            "",
+            "BMW.DE"
+          ],
+          [
+            "賓士集團",
+            "MBG",
+            "汽車",
+            "中國需求疲弱",
+            "",
+            "MBG.DE"
+          ],
+          [
+            "百威英博",
+            "ABI",
+            "啤酒",
+            "新興市場成長",
+            "",
+            "ABI.BR"
+          ]
+        ]
+      }
+    ],
+    "CN": [
+      {
+        "sector": "科技與網路",
+        "items": [
+          [
+            "騰訊",
+            "0700",
+            "社群、遊戲、雲端",
+            "遊戲與廣告穩健",
+            "",
+            "0700.HK"
+          ],
+          [
+            "阿里巴巴",
+            "9988",
+            "電商與雲端",
+            "AI 雲端成長",
+            "",
+            "9988.HK"
+          ],
+          [
+            "寧德時代",
+            "300750",
+            "動力電池龍頭",
+            "全球市占第一",
+            "",
+            "300750.SZ"
+          ],
+          [
+            "小米",
+            "1810",
+            "手機與電動車",
+            "電動車放量",
+            "",
+            "1810.HK"
+          ],
+          [
+            "美團",
+            "3690",
+            "外送與本地生活",
+            "外送價格戰",
+            "",
+            "3690.HK"
+          ],
+          [
+            "中芯國際",
+            "0981",
+            "晶圓代工",
+            "國產替代需求",
+            "",
+            "0981.HK"
+          ],
+          [
+            "京東",
+            "9618",
+            "電商",
+            "外送競爭",
+            "",
+            "9618.HK"
+          ],
+          [
+            "百度",
+            "9888",
+            "搜尋與 AI",
+            "廣告疲弱",
+            "",
+            "9888.HK"
+          ],
+          [
+            "海康威視",
+            "002415",
+            "安防設備",
+            "成長放緩",
+            "",
+            "002415.SZ"
+          ],
+          [
+            "中興通訊",
+            "000063",
+            "通訊設備",
+            "AI 伺服器",
+            "",
+            "000063.SZ"
+          ]
+        ]
+      },
+      {
+        "sector": "金融",
+        "items": [
+          [
+            "工商銀行",
+            "601398",
+            "全球資產最大銀行",
+            "利差收窄",
+            "",
+            "601398.SS"
+          ],
+          [
+            "建設銀行",
+            "601939",
+            "國有大行",
+            "穩健高息",
+            "",
+            "601939.SS"
+          ],
+          [
+            "農業銀行",
+            "601288",
+            "國有大行",
+            "穩健",
+            "",
+            "601288.SS"
+          ],
+          [
+            "中國銀行",
+            "601988",
+            "國有大行",
+            "外匯業務",
+            "",
+            "601988.SS"
+          ],
+          [
+            "中國平安",
+            "601318",
+            "保險與金融",
+            "投資收益改善",
+            "",
+            "601318.SS"
+          ],
+          [
+            "招商銀行",
+            "600036",
+            "零售銀行",
+            "財富管理",
+            "",
+            "600036.SS"
+          ],
+          [
+            "中國人壽",
+            "601628",
+            "人壽保險",
+            "股市上漲提振",
+            "",
+            "601628.SS"
+          ],
+          [
+            "中信證券",
+            "600030",
+            "證券",
+            "成交量增加",
+            "",
+            "600030.SS"
+          ],
+          [
+            "香港交易所",
+            "0388",
+            "交易所",
+            "港股成交熱絡",
+            "",
+            "0388.HK"
+          ],
+          [
+            "興業銀行",
+            "601166",
+            "股份制銀行",
+            "穩健",
+            "",
+            "601166.SS"
+          ]
+        ]
+      },
+      {
+        "sector": "醫藥",
+        "items": [
+          [
+            "恒瑞醫藥",
+            "600276",
+            "創新藥",
+            "海外授權",
+            "",
+            "600276.SS"
+          ],
+          [
+            "邁瑞醫療",
+            "300760",
+            "醫療器材",
+            "集採壓力",
+            "",
+            "300760.SZ"
+          ],
+          [
+            "藥明康德",
+            "603259",
+            "CRO/CDMO",
+            "美國生物安全法風險",
+            "",
+            "603259.SS"
+          ],
+          [
+            "藥明生物",
+            "2269",
+            "生物藥 CDMO",
+            "訂單回溫",
+            "",
+            "2269.HK"
+          ],
+          [
+            "中國生物製藥",
+            "1177",
+            "製藥",
+            "創新藥轉型",
+            "",
+            "1177.HK"
+          ],
+          [
+            "百濟神州",
+            "6160",
+            "抗癌新藥",
+            "轉盈",
+            "",
+            "6160.HK"
+          ],
+          [
+            "康方生物",
+            "9926",
+            "雙抗新藥",
+            "授權題材",
+            "",
+            "9926.HK"
+          ],
+          [
+            "愛爾眼科",
+            "300015",
+            "眼科連鎖",
+            "消費疲弱",
+            "",
+            "300015.SZ"
+          ],
+          [
+            "雲南白藥",
+            "000538",
+            "中藥",
+            "穩健",
+            "",
+            "000538.SZ"
+          ],
+          [
+            "信達生物",
+            "1801",
+            "生物新藥",
+            "營收成長",
+            "",
+            "1801.HK"
+          ]
+        ]
+      },
+      {
+        "sector": "能源與原物料",
+        "items": [
+          [
+            "中國石油",
+            "601857",
+            "石油天然氣",
+            "受惠油價",
+            "",
+            "601857.SS"
+          ],
+          [
+            "中國石化",
+            "600028",
+            "煉油化工",
+            "需求下滑",
+            "",
+            "600028.SS"
+          ],
+          [
+            "中國海洋石油",
+            "0883",
+            "海上油氣",
+            "低成本",
+            "",
+            "0883.HK"
+          ],
+          [
+            "中國神華",
+            "601088",
+            "煤炭",
+            "高股息",
+            "",
+            "601088.SS"
+          ],
+          [
+            "紫金礦業",
+            "601899",
+            "金銅礦",
+            "金銅價格",
+            "",
+            "601899.SS"
+          ],
+          [
+            "寶鋼股份",
+            "600019",
+            "鋼鐵",
+            "鋼價疲弱",
+            "",
+            "600019.SS"
+          ],
+          [
+            "洛陽鉬業",
+            "603993",
+            "銅鈷礦",
+            "銅價高",
+            "",
+            "603993.SS"
+          ],
+          [
+            "萬華化學",
+            "600309",
+            "MDI 化工",
+            "需求疲弱",
+            "",
+            "600309.SS"
+          ],
+          [
+            "中國鋁業",
+            "601600",
+            "鋁",
+            "鋁價",
+            "",
+            "601600.SS"
+          ],
+          [
+            "長江電力",
+            "600900",
+            "水力發電",
+            "穩定高息",
+            "",
+            "600900.SS"
+          ]
+        ]
+      },
+      {
+        "sector": "消費與汽車",
+        "items": [
+          [
+            "貴州茅台",
+            "600519",
+            "高端白酒",
+            "需求放緩",
+            "",
+            "600519.SS"
+          ],
+          [
+            "比亞迪",
+            "1211",
+            "電動車",
+            "價格戰壓縮利潤",
+            "",
+            "1211.HK"
+          ],
+          [
+            "五糧液",
+            "000858",
+            "白酒",
+            "庫存調整",
+            "",
+            "000858.SZ"
+          ],
+          [
+            "美的集團",
+            "000333",
+            "家電",
+            "海外成長",
+            "",
+            "000333.SZ"
+          ],
+          [
+            "理想汽車",
+            "2015",
+            "電動車",
+            "銷量放緩",
+            "",
+            "2015.HK"
+          ],
+          [
+            "吉利汽車",
+            "0175",
+            "汽車",
+            "銷量成長",
+            "",
+            "0175.HK"
+          ],
+          [
+            "伊利股份",
+            "600887",
+            "乳品",
+            "穩健",
+            "",
+            "600887.SS"
+          ],
+          [
+            "格力電器",
+            "000651",
+            "空調",
+            "高股息",
+            "",
+            "000651.SZ"
+          ],
+          [
+            "安踏體育",
+            "2020",
+            "運動品牌",
+            "穩健",
+            "",
+            "2020.HK"
+          ],
+          [
+            "泡泡瑪特",
+            "9992",
+            "潮玩",
+            "海外爆發成長",
+            "",
+            "9992.HK"
+          ]
+        ]
+      }
+    ]
+  },
+  "sources": [
+    "https://www.bnnbloomberg.ca/markets/2026/12/18/global-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
+    "https://edgeconsultancykw.com/asia-market-wrap-18-december-2026/",
+    "https://edgeconsultancykw.com/europe-market-wrap-18-december-2026/",
+    "https://living.taronews.tw/2026/12/18/1212873/",
+    "https://www.cna.com.tw/news/afe/202612180287.aspx"
+  ],
+  "newsUpdated": "2026-12-20 13:55（台北時間）",
+  "quotes": {
+    "000001.SS": {
+      "p": 3619.74,
+      "c": 0.1,
+      "w": -0.26,
+      "v": 3646229336,
+      "av": 493365,
+      "hi": 4258.863,
+      "lo": 3455.036,
+      "cur": "CNY",
+      "t": 1797577224
+    },
+    "000063.SZ": {
+      "p": 27.67,
+      "c": 0.58,
+      "w": 2.48,
+      "v": 84819325,
+      "av": 57788935,
+      "hi": 43.0,
+      "lo": 25.43,
+      "cur": "CNY",
+      "t": 1797577464
+    },
+    "000100.KS": {
+      "p": 74800.0,
+      "c": -0.13,
+      "w": -1.97,
+      "v": 266979,
+      "av": 238396,
+      "hi": 117300.0,
+      "lo": 65000.0,
+      "cur": "KRW",
+      "t": 1797575428
+    },
+    "000270.KS": {
+      "p": 96300.0,
+      "c": 1.16,
+      "w": -1.13,
+      "v": 1608101,
+      "av": 964707,
+      "hi": 212500.0,
+      "lo": 83800.0,
+      "cur": "KRW",
+      "t": 1797575423
+    },
+    "000333.SZ": {
+      "p": 93.3,
+      "c": 0.83,
+      "w": -0.01,
+      "v": 22648756,
+      "av": 31023900,
+      "hi": 96.6,
+      "lo": 71.77,
+      "cur": "CNY",
+      "t": 1797577488
+    },
+    "000538.SZ": {
+      "p": 57.81,
+      "c": 1.07,
+      "w": 0.23,
+      "v": 6620919,
+      "av": 11728717,
+      "hi": 59.74,
+      "lo": 46.29,
+      "cur": "CNY",
+      "t": 1797577449
+    },
+    "000651.SZ": {
+      "p": 39.57,
+      "c": 0.87,
+      "w": -0.45,
+      "v": 26143603,
+      "av": 44827522,
+      "hi": 42.48,
+      "lo": 36.01,
+      "cur": "CNY",
+      "t": 1797577491
+    },
+    "000660.KS": {
+      "p": 1225000.0,
+      "c": 0.08,
+      "w": 5.15,
+      "v": 4560606,
+      "av": 3672953,
+      "hi": 2987000.0,
+      "lo": 567000.0,
+      "cur": "KRW",
+      "t": 1797575429
+    },
+    "000810.KS": {
+      "p": 570000.0,
+      "c": 1.42,
+      "w": 4.01,
+      "v": 163283,
+      "av": 110350,
+      "hi": 757000.0,
+      "lo": 419000.0,
+      "cur": "KRW",
+      "t": 1797575402
+    },
+    "000858.SZ": {
+      "p": 76.15,
+      "c": 0.22,
+      "w": -1.88,
+      "v": 15414183,
+      "av": 27205169,
+      "hi": 110.8,
+      "lo": 68.68,
+      "cur": "CNY",
+      "t": 1797577446
+    },
+    "002415.SZ": {
+      "p": 35.75,
+      "c": 0.65,
+      "w": 2.79,
+      "v": 28707588,
+      "av": 47688089,
+      "hi": 39.18,
+      "lo": 28.95,
+      "cur": "CNY",
+      "t": 1797577485
+    },
+    "004170.KS": {
+      "p": 253000.0,
+      "c": 0.4,
+      "w": 1.4,
+      "v": 63835,
+      "av": 76246,
+      "hi": 792000.0,
+      "lo": 226500.0,
+      "cur": "KRW",
+      "t": 1797575401
+    },
+    "005380.KS": {
+      "p": 272500.0,
+      "c": 2.83,
+      "w": 0.37,
+      "v": 781405,
+      "av": 470385,
+      "hi": 783000.0,
+      "lo": 240500.0,
+      "cur": "KRW",
+      "t": 1797575403
+    },
+    "005490.KS": {
+      "p": 274000.0,
+      "c": 1.48,
+      "w": -1.08,
+      "v": 325890,
+      "av": 226101,
+      "hi": 542000.0,
+      "lo": 239500.0,
+      "cur": "KRW",
+      "t": 1797575419
+    },
+    "005930.KS": {
+      "p": 178100.0,
+      "c": -0.5,
+      "w": 1.25,
+      "v": 25283905,
+      "av": 17784774,
+      "hi": 374500.0,
+      "lo": 109300.0,
+      "cur": "KRW",
+      "t": 1797575426
+    },
+    "006280.KS": {
+      "p": 121500.0,
+      "c": -0.41,
+      "w": 0.41,
+      "v": 20387,
+      "av": 21575,
+      "hi": 183800.0,
+      "lo": 105900.0,
+      "cur": "KRW",
+      "t": 1797575422
+    },
+    "006400.KS": {
+      "p": 470000.0,
+      "c": -0.95,
+      "w": 3.64,
+      "v": 461900,
+      "av": 524413,
+      "hi": 723000.0,
+      "lo": 259000.0,
+      "cur": "KRW",
+      "t": 1797575428
+    },
+    "009150.KS": {
+      "p": 977000.0,
+      "c": 0.1,
+      "w": 9.16,
+      "v": 686019,
+      "av": 830414,
+      "hi": 2417000.0,
+      "lo": 250000.0,
+      "cur": "KRW",
+      "t": 1797575411
+    },
+    "009540.KS": {
+      "p": 252500.0,
+      "c": 4.55,
+      "w": 0.0,
+      "v": 283029,
+      "av": 176536,
+      "hi": 488000.0,
+      "lo": 212000.0,
+      "cur": "KRW",
+      "t": 1797575424
+    },
+    "010130.KS": {
+      "p": 977000.0,
+      "c": 0.31,
+      "w": 1.77,
+      "v": 16286,
+      "av": 17968,
+      "hi": 2188000.0,
+      "lo": 712000.0,
+      "cur": "KRW",
+      "t": 1797575423
+    },
+    "010950.KS": {
+      "p": 93200.0,
+      "c": 1.97,
+      "w": -5.95,
+      "v": 287688,
+      "av": 314649,
+      "hi": 177100.0,
+      "lo": 79500.0,
+      "cur": "KRW",
+      "t": 1797575422
+    },
+    "012330.KS": {
+      "p": 412000.0,
+      "c": 5.64,
+      "w": 10.16,
+      "v": 861942,
+      "av": 334902,
+      "hi": 822000.0,
+      "lo": 307000.0,
+      "cur": "KRW",
+      "t": 1797575401
+    },
+    "012450.KS": {
+      "p": 627000.0,
+      "c": -1.1,
+      "w": -10.43,
+      "v": 332226,
+      "av": 134820,
+      "hi": 1655000.0,
+      "lo": 567000.0,
+      "cur": "KRW",
+      "t": 1797575414
+    },
+    "015760.KS": {
+      "p": 26150.0,
+      "c": -4.91,
+      "w": -1.32,
+      "v": 2829303,
+      "av": 1676811,
+      "hi": 69500.0,
+      "lo": 24200.0,
+      "cur": "KRW",
+      "t": 1797575409
+    },
+    "0175.HK": {
+      "p": 13.73,
+      "c": 0.81,
+      "w": 1.63,
+      "v": 59690189,
+      "av": 45249812,
+      "hi": 25.62,
+      "lo": 11.76,
+      "cur": "HKD",
+      "t": 1797581322
+    },
+    "018260.KS": {
+      "p": 284500.0,
+      "c": -2.4,
+      "w": 2.71,
+      "v": 528613,
+      "av": 568074,
+      "hi": 388500.0,
+      "lo": 146100.0,
+      "cur": "KRW",
+      "t": 1797575418
+    },
+    "024110.KS": {
+      "p": 17770.0,
+      "c": 0.79,
+      "w": -3.27,
+      "v": 1102169,
+      "av": 1169716,
+      "hi": 29550.0,
+      "lo": 17150.0,
+      "cur": "KRW",
+      "t": 1797575424
+    },
+    "032830.KS": {
+      "p": 264500.0,
+      "c": 0.95,
+      "w": 1.34,
+      "v": 354535,
+      "av": 296930,
+      "hi": 516500.0,
+      "lo": 151300.0,
+      "cur": "KRW",
+      "t": 1797575430
+    },
+    "033780.KS": {
+      "p": 161400.0,
+      "c": 0.37,
+      "w": -2.89,
+      "v": 429850,
+      "av": 344316,
+      "hi": 201000.0,
+      "lo": 139500.0,
+      "cur": "KRW",
+      "t": 1797575404
+    },
+    "034020.KS": {
+      "p": 50400.0,
+      "c": 3.28,
+      "w": 5.55,
+      "v": 4658289,
+      "av": 2340983,
+      "hi": 139200.0,
+      "lo": 38400.0,
+      "cur": "KRW",
+      "t": 1797575428
+    },
+    "034220.KS": {
+      "p": 7060.0,
+      "c": 1.0,
+      "w": 2.32,
+      "v": 2481260,
+      "av": 2077633,
+      "hi": 17950.0,
+      "lo": 6380.0,
+      "cur": "KRW",
+      "t": 1797575412
+    },
+    "035250.KS": {
+      "p": 13260.0,
+      "c": -0.45,
+      "w": -3.91,
+      "v": 429065,
+      "av": 572313,
+      "hi": 19590.0,
+      "lo": 13100.0,
+      "cur": "KRW",
+      "t": 1797575407
+    },
+    "035420.KS": {
+      "p": 150900.0,
+      "c": 1.14,
+      "w": -5.09,
+      "v": 2093975,
+      "av": 733732,
+      "hi": 304000.0,
+      "lo": 144900.0,
+      "cur": "KRW",
+      "t": 1797575410
+    },
+    "035720.KS": {
+      "p": 29250.0,
+      "c": 1.04,
+      "w": -3.62,
+      "v": 2591394,
+      "av": 1438190,
+      "hi": 64500.0,
+      "lo": 28300.0,
+      "cur": "KRW",
+      "t": 1797575416
+    },
+    "0388.HK": {
+      "p": 351.6,
+      "c": 0.57,
+      "w": -1.51,
+      "v": 3737924,
+      "av": 4160013,
+      "hi": 444.8,
+      "lo": 345.2,
+      "cur": "HKD",
+      "t": 1797581322
+    },
+    "051900.KS": {
+      "p": 238500.0,
+      "c": -2.05,
+      "w": -5.17,
+      "v": 74202,
+      "av": 45429,
+      "hi": 335500.0,
+      "lo": 210000.0,
+      "cur": "KRW",
+      "t": 1797575424
+    },
+    "051910.KS": {
+      "p": 267000.0,
+      "c": 0.56,
+      "w": 8.54,
+      "v": 255643,
+      "av": 214405,
+      "hi": 437500.0,
+      "lo": 187800.0,
+      "cur": "KRW",
+      "t": 1797575407
+    },
+    "055550.KS": {
+      "p": 82600.0,
+      "c": 0.73,
+      "w": -3.17,
+      "v": 1426510,
+      "av": 1081207,
+      "hi": 116500.0,
+      "lo": 74600.0,
+      "cur": "KRW",
+      "t": 1797575421
+    },
+    "066570.KS": {
+      "p": 161700.0,
+      "c": 0.12,
+      "w": 10.98,
+      "v": 1024613,
+      "av": 777664,
+      "hi": 438000.0,
+      "lo": 86600.0,
+      "cur": "KRW",
+      "t": 1797575414
+    },
+    "068270.KS": {
+      "p": 211500.0,
+      "c": -0.94,
+      "w": -2.76,
+      "v": 1080789,
+      "av": 498288,
+      "hi": 239047.62,
+      "lo": 158500.0,
+      "cur": "KRW",
+      "t": 1797575418
+    },
+    "069620.KS": {
+      "p": 94500.0,
+      "c": 0.11,
+      "w": 0.53,
+      "v": 31870,
+      "av": 33994,
+      "hi": 198500.0,
+      "lo": 90400.0,
+      "cur": "KRW",
+      "t": 1797575430
+    },
+    "0700.HK": {
+      "p": 341.0,
+      "c": -0.29,
+      "w": -1.79,
+      "v": 19393266,
+      "av": 23206754,
+      "hi": 639.0,
+      "lo": 333.0,
+      "cur": "HKD",
+      "t": 1797581322
+    },
+    "071050.KS": {
+      "p": 138500.0,
+      "c": 1.24,
+      "w": -4.09,
+      "v": 338107,
+      "av": 273993,
+      "hi": 300500.0,
+      "lo": 114000.0,
+      "cur": "KRW",
+      "t": 1797575428
+    },
+    "086790.KS": {
+      "p": 109600.0,
+      "c": 2.53,
+      "w": -3.86,
+      "v": 2759450,
+      "av": 953357,
+      "hi": 142500.0,
+      "lo": 91000.0,
+      "cur": "KRW",
+      "t": 1797575430
+    },
+    "0883.HK": {
+      "p": 21.66,
+      "c": 1.4,
+      "w": 2.95,
+      "v": 40925622,
+      "av": 58423052,
+      "hi": 30.98,
+      "lo": 19.92,
+      "cur": "HKD",
+      "t": 1797581322
+    },
+    "090430.KS": {
+      "p": 137000.0,
+      "c": -0.8,
+      "w": -3.79,
+      "v": 177650,
+      "av": 204581,
+      "hi": 169000.0,
+      "lo": 94000.0,
+      "cur": "KRW",
+      "t": 1797575424
+    },
+    "096770.KS": {
+      "p": 92000.0,
+      "c": 0.44,
+      "w": -2.65,
+      "v": 633081,
+      "av": 470622,
+      "hi": 165400.0,
+      "lo": 87700.0,
+      "cur": "KRW",
+      "t": 1797575425
+    },
+    "097950.KS": {
+      "p": 181000.0,
+      "c": -0.49,
+      "w": -3.93,
+      "v": 74835,
+      "av": 49403,
+      "hi": 252000.0,
+      "lo": 168600.0,
+      "cur": "KRW",
+      "t": 1797575423
+    },
+    "0981.HK": {
+      "p": 50.1,
+      "c": 0.0,
+      "w": 0.1,
+      "v": 38520717,
+      "av": 89250570,
+      "hi": 93.0,
+      "lo": 41.06,
+      "cur": "HKD",
+      "t": 1797581322
+    },
+    "105560.KS": {
+      "p": 137500.0,
+      "c": 0.15,
+      "w": -4.11,
+      "v": 1512427,
+      "av": 990772,
+      "hi": 194500.0,
+      "lo": 121400.0,
+      "cur": "KRW",
+      "t": 1797575425
+    },
+    "1101.TW": {
+      "p": 23.6,
+      "c": 1.94,
+      "w": 0.43,
+      "v": 31794991,
+      "av": 22128741,
+      "hi": 28.8,
+      "lo": 22.35,
+      "cur": "TWD",
+      "t": 1797571829
+    },
+    "1102.TW": {
+      "p": 32.3,
+      "c": 1.73,
+      "w": 2.05,
+      "v": 9907751,
+      "av": 7388911,
+      "hi": 38.7,
+      "lo": 31.6,
+      "cur": "TWD",
+      "t": 1797571832
+    },
+    "1177.HK": {
+      "p": 6.2,
+      "c": 2.31,
+      "w": 2.82,
+      "v": 102483197,
+      "av": 94961785,
+      "hi": 7.29,
+      "lo": 4.19,
+      "cur": "HKD",
+      "t": 1797581322
+    },
+    "1211.HK": {
+      "p": 54.95,
+      "c": -0.63,
+      "w": -2.14,
+      "v": 23678258,
+      "av": 33494828,
+      "hi": 113.4,
+      "lo": 52.45,
+      "cur": "HKD",
+      "t": 1797581322
+    },
+    "128940.KS": {
+      "p": 461000.0,
+      "c": -0.32,
+      "w": 1.65,
+      "v": 47143,
+      "av": 91278,
+      "hi": 647000.0,
+      "lo": 302000.0,
+      "cur": "KRW",
+      "t": 1797575427
+    },
+    "1301.TW": {
+      "p": 57.7,
+      "c": 0.17,
+      "w": 3.04,
+      "v": 156537367,
+      "av": 24374796,
+      "hi": 89.4,
+      "lo": 37.9,
+      "cur": "TWD",
+      "t": 1797571810
+    },
+    "1303.TW": {
+      "p": 197.0,
+      "c": -8.59,
+      "w": -11.46,
+      "v": 121232783,
+      "av": 78437482,
+      "hi": 350.5,
+      "lo": 55.1,
+      "cur": "TWD",
+      "t": 1797571802
+    },
+    "1326.TW": {
+      "p": 57.7,
+      "c": -0.17,
+      "w": 0.35,
+      "v": 17985997,
+      "av": 14548840,
+      "hi": 86.1,
+      "lo": 30.3,
+      "cur": "TWD",
+      "t": 1797571819
+    },
+    "138040.KS": {
+      "p": 126500.0,
+      "c": 1.93,
+      "w": 2.43,
+      "v": 300521,
+      "av": 211814,
+      "hi": 149800.0,
+      "lo": 98000.0,
+      "cur": "KRW",
+      "t": 1797575411
+    },
+    "1605.T": {
+      "p": 3252.0,
+      "c": 1.06,
+      "w": -3.33,
+      "v": 6032000,
+      "av": 4835360,
+      "hi": 4955.0,
+      "lo": 3020.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "1723.TW": {
+      "p": 68.7,
+      "c": 0.29,
+      "w": 0.0,
+      "v": 568376,
+      "av": 686067,
+      "hi": 93.9,
+      "lo": 62.8,
+      "cur": "TWD",
+      "t": 1797571832
+    },
+    "1762.TW": {
+      "p": 26.85,
+      "c": -0.56,
+      "w": -2.19,
+      "v": 37050,
+      "av": 64508,
+      "hi": 44.75,
+      "lo": 24.2,
+      "cur": "TWD",
+      "t": 1797571806
+    },
+    "1795.TW": {
+      "p": 176.5,
+      "c": 5.06,
+      "w": 36.29,
+      "v": 2983799,
+      "av": 4331161,
+      "hi": 364.756,
+      "lo": 94.8,
+      "cur": "TWD",
+      "t": 1797571818
+    },
+    "1801.HK": {
+      "p": 86.2,
+      "c": 0.41,
+      "w": -6.15,
+      "v": 8674607,
+      "av": 10189627,
+      "hi": 112.7,
+      "lo": 69.55,
+      "cur": "HKD",
+      "t": 1797581322
+    },
+    "1802.TW": {
+      "p": 54.1,
+      "c": -7.68,
+      "w": -9.68,
+      "v": 243217581,
+      "av": 187048378,
+      "hi": 89.5,
+      "lo": 33.4,
+      "cur": "TWD",
+      "t": 1797571813
+    },
+    "1810.HK": {
+      "p": 24.22,
+      "c": 0.25,
+      "w": 0.5,
+      "v": 104761651,
+      "av": 161869652,
+      "hi": 40.62,
+      "lo": 21.3,
+      "cur": "HKD",
+      "t": 1797581322
+    },
+    "185750.KS": {
+      "p": 64700.0,
+      "c": 0.78,
+      "w": 2.7,
+      "v": 46062,
+      "av": 22200,
+      "hi": 98100.0,
+      "lo": 56100.0,
+      "cur": "KRW",
+      "t": 1797575416
+    },
+    "196170.KQ": {
+      "p": 182400.0,
+      "c": 2.59,
+      "w": 8.12,
+      "v": 410514,
+      "av": 471412,
+      "hi": 406923.06,
+      "lo": 152500.0,
+      "cur": "KRW",
+      "t": 1797575414
+    },
+    "2002.TW": {
+      "p": 17.5,
+      "c": 2.34,
+      "w": 2.34,
+      "v": 42858975,
+      "av": 31595196,
+      "hi": 21.6,
+      "lo": 16.7,
+      "cur": "TWD",
+      "t": 1797571825
+    },
+    "2015.HK": {
+      "p": 44.46,
+      "c": 0.41,
+      "w": 1.83,
+      "v": 8865832,
+      "av": 18098519,
+      "hi": 78.9,
+      "lo": 40.08,
+      "cur": "HKD",
+      "t": 1797581322
+    },
+    "2020.HK": {
+      "p": 78.6,
+      "c": 0.19,
+      "w": -4.61,
+      "v": 6698671,
+      "av": 7821343,
+      "hi": 88.8,
+      "lo": 66.85,
+      "cur": "HKD",
+      "t": 1797581322
+    },
+    "2027.TW": {
+      "p": 47.15,
+      "c": -0.32,
+      "w": 4.43,
+      "v": 24964241,
+      "av": 15028622,
+      "hi": 52.3,
+      "lo": 34.7,
+      "cur": "TWD",
+      "t": 1797571816
+    },
+    "207940.KS": {
+      "p": 1377000.0,
+      "c": -1.99,
+      "w": -4.84,
+      "v": 114908,
+      "av": 61371,
+      "hi": 1987000.0,
+      "lo": 1150000.0,
+      "cur": "KRW",
+      "t": 1797575426
+    },
+    "2269.HK": {
+      "p": 47.76,
+      "c": 1.83,
+      "w": 5.99,
+      "v": 31851540,
+      "av": 28930044,
+      "hi": 58.0,
+      "lo": 28.48,
+      "cur": "HKD",
+      "t": 1797581322
+    },
+    "2303.TW": {
+      "p": 86.0,
+      "c": -0.12,
+      "w": 3.12,
+      "v": 128477988,
+      "av": 119171386,
+      "hi": 185.5,
+      "lo": 48.1,
+      "cur": "TWD",
+      "t": 1797571802
+    },
+    "2308.TW": {
+      "p": 1050.0,
+      "c": 1.45,
+      "w": 9.95,
+      "v": 14596345,
+      "av": 17495904,
+      "hi": 2585.0,
+      "lo": 864.0,
+      "cur": "TWD",
+      "t": 1797571805
+    },
+    "2317.TW": {
+      "p": 222.5,
+      "c": 3.01,
+      "w": 8.01,
+      "v": 52742126,
+      "av": 39060618,
+      "hi": 314.0,
+      "lo": 187.5,
+      "cur": "TWD",
+      "t": 1797571807
+    },
+    "2330.TW": {
+      "p": 2125.0,
+      "c": 1.68,
+      "w": 5.72,
+      "v": 50374348,
+      "av": 38029470,
+      "hi": 2590.0,
+      "lo": 1455.0,
+      "cur": "TWD",
+      "t": 1797571804
+    },
+    "2344.TW": {
+      "p": 101.5,
+      "c": -9.78,
+      "w": 0.5,
+      "v": 118685159,
+      "av": 71837357,
+      "hi": 233.5,
+      "lo": 72.4,
+      "cur": "TWD",
+      "t": 1797571802
+    },
+    "2382.TW": {
+      "p": 281.0,
+      "c": 3.88,
+      "w": 7.46,
+      "v": 43312545,
+      "av": 11724670,
+      "hi": 438.0,
+      "lo": 247.5,
+      "cur": "TWD",
+      "t": 1797571811
+    },
+    "2408.TW": {
+      "p": 289.0,
+      "c": -8.98,
+      "w": -4.62,
+      "v": 77344044,
+      "av": 42072885,
+      "hi": 569.0,
+      "lo": 175.0,
+      "cur": "TWD",
+      "t": 1797571802
+    },
+    "2449.TW": {
+      "p": 171.0,
+      "c": -0.58,
+      "w": 4.59,
+      "v": 68721794,
+      "av": 25201704,
+      "hi": 350.0,
+      "lo": 137.0,
+      "cur": "TWD",
+      "t": 1797571812
+    },
+    "2454.TW": {
+      "p": 3630.0,
+      "c": 0.55,
+      "w": 4.16,
+      "v": 10156615,
+      "av": 10604752,
+      "hi": 5480.0,
+      "lo": 1380.0,
+      "cur": "TWD",
+      "t": 1797571804
+    },
+    "2603.TW": {
+      "p": 251.5,
+      "c": -0.2,
+      "w": 0.0,
+      "v": 11652490,
+      "av": 18921001,
+      "hi": 274.5,
+      "lo": 180.5,
+      "cur": "TWD",
+      "t": 1797571820
+    },
+    "2606.TW": {
+      "p": 65.4,
+      "c": -0.46,
+      "w": -2.68,
+      "v": 2481470,
+      "av": 2870868,
+      "hi": 81.7,
+      "lo": 56.6,
+      "cur": "TWD",
+      "t": 1797571833
+    },
+    "2609.TW": {
+      "p": 58.7,
+      "c": 0.0,
+      "w": 6.34,
+      "v": 13290959,
+      "av": 12966178,
+      "hi": 69.9,
+      "lo": 47.25,
+      "cur": "TWD",
+      "t": 1797571814
+    },
+    "2610.TW": {
+      "p": 21.3,
+      "c": -1.62,
+      "w": 3.15,
+      "v": 27715477,
+      "av": 37536691,
+      "hi": 24.75,
+      "lo": 17.7,
+      "cur": "TWD",
+      "t": 1797571821
+    },
+    "2615.TW": {
+      "p": 98.5,
+      "c": -0.91,
+      "w": -0.2,
+      "v": 28845989,
+      "av": 19425110,
+      "hi": 134.5,
+      "lo": 73.1,
+      "cur": "TWD",
+      "t": 1797571820
+    },
+    "2618.TW": {
+      "p": 45.05,
+      "c": -1.21,
+      "w": 5.5,
+      "v": 55304081,
+      "av": 45945447,
+      "hi": 49.95,
+      "lo": 32.15,
+      "cur": "TWD",
+      "t": 1797571806
+    },
+    "2633.TW": {
+      "p": 25.25,
+      "c": -0.79,
+      "w": -0.59,
+      "v": 7107847,
+      "av": 5409257,
+      "hi": 28.15,
+      "lo": 24.75,
+      "cur": "TWD",
+      "t": 1797571808
+    },
+    "2637.TW": {
+      "p": 88.3,
+      "c": -0.79,
+      "w": -1.23,
+      "v": 1728280,
+      "av": 1523942,
+      "hi": 108.0,
+      "lo": 65.8,
+      "cur": "TWD",
+      "t": 1797571809
+    },
+    "2646.TW": {
+      "p": 17.5,
+      "c": -1.69,
+      "w": 0.0,
+      "v": 3198642,
+      "av": 4003981,
+      "hi": 24.2,
+      "lo": 17.2,
+      "cur": "TWD",
+      "t": 1797571822
+    },
+    "2707.TW": {
+      "p": 162.5,
+      "c": -0.31,
+      "w": -2.11,
+      "v": 178715,
+      "av": 189322,
+      "hi": 202.0,
+      "lo": 160.5,
+      "cur": "TWD",
+      "t": 1797571811
+    },
+    "282330.KS": {
+      "p": 135400.0,
+      "c": -2.66,
+      "w": -1.31,
+      "v": 64325,
+      "av": 45104,
+      "hi": 156600.0,
+      "lo": 101200.0,
+      "cur": "KRW",
+      "t": 1797575427
+    },
+    "2880.TW": {
+      "p": 37.0,
+      "c": -3.39,
+      "w": -8.75,
+      "v": 174389596,
+      "av": 22766557,
+      "hi": 52.5,
+      "lo": 29.307,
+      "cur": "TWD",
+      "t": 1797571813
+    },
+    "2881.TW": {
+      "p": 128.5,
+      "c": -1.53,
+      "w": 8.44,
+      "v": 37608900,
+      "av": 25858003,
+      "hi": 164.5,
+      "lo": 83.5,
+      "cur": "TWD",
+      "t": 1797571810
+    },
+    "2882.TW": {
+      "p": 94.2,
+      "c": -0.32,
+      "w": 1.18,
+      "v": 42084914,
+      "av": 43626106,
+      "hi": 118.0,
+      "lo": 67.3,
+      "cur": "TWD",
+      "t": 1797571812
+    },
+    "2884.TW": {
+      "p": 38.0,
+      "c": 0.13,
+      "w": -2.81,
+      "v": 66917167,
+      "av": 36896668,
+      "hi": 50.1,
+      "lo": 30.65,
+      "cur": "TWD",
+      "t": 1797571816
+    },
+    "2885.TW": {
+      "p": 58.4,
+      "c": 1.92,
+      "w": -1.68,
+      "v": 35432287,
+      "av": 26488038,
+      "hi": 74.2,
+      "lo": 37.5,
+      "cur": "TWD",
+      "t": 1797571819
+    },
+    "2886.TW": {
+      "p": 44.75,
+      "c": -3.14,
+      "w": -4.28,
+      "v": 137248583,
+      "av": 50742565,
+      "hi": 56.5,
+      "lo": 37.85,
+      "cur": "TWD",
+      "t": 1797571813
+    },
+    "2887.TW": {
+      "p": 30.55,
+      "c": 2.17,
+      "w": -0.97,
+      "v": 107018939,
+      "av": 78289926,
+      "hi": 44.8,
+      "lo": 20.0,
+      "cur": "TWD",
+      "t": 1797571812
+    },
+    "2890.TW": {
+      "p": 34.5,
+      "c": -3.63,
+      "w": -4.56,
+      "v": 75956586,
+      "av": 71275641,
+      "hi": 47.5,
+      "lo": 27.598,
+      "cur": "TWD",
+      "t": 1797571819
+    },
+    "2891.TW": {
+      "p": 52.8,
+      "c": -3.3,
+      "w": -7.37,
+      "v": 348946841,
+      "av": 77104919,
+      "hi": 80.6,
+      "lo": 49.1,
+      "cur": "TWD",
+      "t": 1797571802
+    },
+    "2892.TW": {
+      "p": 34.3,
+      "c": 0.15,
+      "w": -3.92,
+      "v": 38465130,
+      "av": 65229917,
+      "hi": 44.8,
+      "lo": 27.2,
+      "cur": "TWD",
+      "t": 1797571814
+    },
+    "2914.T": {
+      "p": 5950.0,
+      "c": -0.17,
+      "w": -2.22,
+      "v": 8908000,
+      "av": 7724100,
+      "hi": 7769.0,
+      "lo": 5200.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "300015.SZ": {
+      "p": 8.73,
+      "c": 0.0,
+      "w": -5.93,
+      "v": 60844846,
+      "av": 85755687,
+      "hi": 12.15,
+      "lo": 7.67,
+      "cur": "CNY",
+      "t": 1797577453
+    },
+    "300750.SZ": {
+      "p": 205.3,
+      "c": -0.69,
+      "w": -0.5,
+      "v": 33635577,
+      "av": 49179411,
+      "hi": 468.75,
+      "lo": 197.66,
+      "cur": "CNY",
+      "t": 1797577477
+    },
+    "300760.SZ": {
+      "p": 182.1,
+      "c": 0.25,
+      "w": -2.67,
+      "v": 7716345,
+      "av": 8595410,
+      "hi": 214.12,
+      "lo": 130.66,
+      "cur": "CNY",
+      "t": 1797577492
+    },
+    "302440.KS": {
+      "p": 36950.0,
+      "c": -1.07,
+      "w": -0.81,
+      "v": 57877,
+      "av": 79962,
+      "hi": 52400.0,
+      "lo": 31500.0,
+      "cur": "KRW",
+      "t": 1797575418
+    },
+    "316140.KS": {
+      "p": 28950.0,
+      "c": 0.35,
+      "w": -5.85,
+      "v": 1774735,
+      "av": 2039963,
+      "hi": 41500.0,
+      "lo": 27000.0,
+      "cur": "KRW",
+      "t": 1797575406
+    },
+    "323410.KS": {
+      "p": 21400.0,
+      "c": 0.94,
+      "w": -2.51,
+      "v": 572876,
+      "av": 718199,
+      "hi": 29500.0,
+      "lo": 19020.0,
+      "cur": "KRW",
+      "t": 1797575413
+    },
+    "326030.KS": {
+      "p": 85700.0,
+      "c": 0.35,
+      "w": -1.72,
+      "v": 126912,
+      "av": 184729,
+      "hi": 131700.0,
+      "lo": 67800.0,
+      "cur": "KRW",
+      "t": 1797575425
+    },
+    "329180.KS": {
+      "p": 275000.0,
+      "c": 6.18,
+      "w": 5.97,
+      "v": 485174,
+      "av": 198062,
+      "hi": 765000.0,
+      "lo": 235500.0,
+      "cur": "KRW",
+      "t": 1797575427
+    },
+    "3382.T": {
+      "p": 2189.0,
+      "c": 0.88,
+      "w": -0.59,
+      "v": 20650200,
+      "av": 8461535,
+      "hi": 2417.0,
+      "lo": 1811.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "3407.T": {
+      "p": 1610.0,
+      "c": 1.39,
+      "w": 5.02,
+      "v": 8693500,
+      "av": 4922370,
+      "hi": 1906.0,
+      "lo": 1368.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "3690.HK": {
+      "p": 67.35,
+      "c": -1.03,
+      "w": -6.33,
+      "v": 36955021,
+      "av": 46667637,
+      "hi": 108.0,
+      "lo": 61.05,
+      "cur": "HKD",
+      "t": 1797581322
+    },
+    "3711.TW": {
+      "p": 526.0,
+      "c": -1.5,
+      "w": 7.35,
+      "v": 31681000,
+      "av": 21784233,
+      "hi": 765.0,
+      "lo": 230.5,
+      "cur": "TWD",
+      "t": 1797571803
+    },
+    "373220.KS": {
+      "p": 352500.0,
+      "c": -1.67,
+      "w": 6.82,
+      "v": 290558,
+      "av": 684887,
+      "hi": 497500.0,
+      "lo": 286000.0,
+      "cur": "KRW",
+      "t": 1797575403
+    },
+    "399001.SZ": {
+      "p": 10722.548,
+      "c": -0.84,
+      "w": 0.36,
+      "v": 1567154181,
+      "av": 1842765,
+      "hi": 16374.02,
+      "lo": 9979.06,
+      "cur": "CNY",
+      "t": 1797582547
+    },
+    "4063.T": {
+      "p": 5638.0,
+      "c": 0.88,
+      "w": 3.15,
+      "v": 5601400,
+      "av": 6232650,
+      "hi": 7930.0,
+      "lo": 4787.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "4104.TW": {
+      "p": 69.2,
+      "c": 0.43,
+      "w": 0.44,
+      "v": 48006,
+      "av": 143286,
+      "hi": 82.4,
+      "lo": 67.3,
+      "cur": "TWD",
+      "t": 1797571827
+    },
+    "4105.TW": {
+      "p": 88.7,
+      "c": -0.45,
+      "w": 4.97,
+      "v": 1074105,
+      "av": 1198269,
+      "hi": 90.5,
+      "lo": 71.6,
+      "cur": "TWD",
+      "t": 1797571818
+    },
+    "4452.T": {
+      "p": 4117.0,
+      "c": 0.73,
+      "w": -0.82,
+      "v": 4748900,
+      "av": 3054355,
+      "hi": 4262.0,
+      "lo": 2880.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "4502.T": {
+      "p": 6787.0,
+      "c": -0.19,
+      "w": -4.44,
+      "v": 9236200,
+      "av": 5649630,
+      "hi": 7499.0,
+      "lo": 4618.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "4503.T": {
+      "p": 2678.5,
+      "c": 1.65,
+      "w": -3.98,
+      "v": 14059800,
+      "av": 7359645,
+      "hi": 3035.0,
+      "lo": 2041.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "4507.T": {
+      "p": 3235.0,
+      "c": 0.75,
+      "w": -3.26,
+      "v": 3358700,
+      "av": 3386570,
+      "hi": 3758.0,
+      "lo": 2649.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "4519.T": {
+      "p": 7093.0,
+      "c": 0.72,
+      "w": -1.68,
+      "v": 3621700,
+      "av": 2349945,
+      "hi": 10700.0,
+      "lo": 5974.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "4523.T": {
+      "p": 5233.0,
+      "c": 0.29,
+      "w": -3.11,
+      "v": 1524300,
+      "av": 1199855,
+      "hi": 5728.0,
+      "lo": 3660.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "4543.T": {
+      "p": 2572.5,
+      "c": 1.1,
+      "w": 4.38,
+      "v": 8855000,
+      "av": 5866845,
+      "hi": 2737.5,
+      "lo": 1900.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "4568.T": {
+      "p": 2975.0,
+      "c": 3.8,
+      "w": 1.88,
+      "v": 10383700,
+      "av": 6130575,
+      "hi": 3625.0,
+      "lo": 2390.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "4578.T": {
+      "p": 12160.0,
+      "c": 0.17,
+      "w": -2.56,
+      "v": 1273600,
+      "av": 1181240,
+      "hi": 13630.0,
+      "lo": 8671.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "4743.TW": {
+      "p": 46.35,
+      "c": 2.09,
+      "w": 13.33,
+      "v": 3617093,
+      "av": 2046411,
+      "hi": 76.7,
+      "lo": 33.4,
+      "cur": "TWD",
+      "t": 1797571833
+    },
+    "4911.TW": {
+      "p": 25.7,
+      "c": 0.0,
+      "w": 1.98,
+      "v": 5250,
+      "av": 10413,
+      "hi": 43.38,
+      "lo": 22.0,
+      "cur": "TWD",
+      "t": 1797571438
+    },
+    "5020.T": {
+      "p": 1174.5,
+      "c": 2.22,
+      "w": 0.99,
+      "v": 22167800,
+      "av": 9232010,
+      "hi": 1552.5,
+      "lo": 1093.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "5401.T": {
+      "p": 673.7,
+      "c": 0.96,
+      "w": 0.55,
+      "v": 33789300,
+      "av": 25871000,
+      "hi": 718.5,
+      "lo": 530.5,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "5411.T": {
+      "p": 1788.5,
+      "c": 0.48,
+      "w": -1.73,
+      "v": 3407700,
+      "av": 3543955,
+      "hi": 2359.0,
+      "lo": 1535.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "5713.T": {
+      "p": 6158.0,
+      "c": -0.52,
+      "w": 1.97,
+      "v": 3164600,
+      "av": 3018970,
+      "hi": 13300.0,
+      "lo": 5198.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "600019.SS": {
+      "p": 6.04,
+      "c": -0.33,
+      "w": -0.66,
+      "v": 68359854,
+      "av": 81517265,
+      "hi": 7.54,
+      "lo": 5.3,
+      "cur": "CNY",
+      "t": 1797577202
+    },
+    "600028.SS": {
+      "p": 5.67,
+      "c": 1.25,
+      "w": 1.25,
+      "v": 172728590,
+      "av": 224701512,
+      "hi": 8.11,
+      "lo": 4.43,
+      "cur": "CNY",
+      "t": 1797577202
+    },
+    "600030.SS": {
+      "p": 25.15,
+      "c": -0.16,
+      "w": -0.59,
+      "v": 58667646,
+      "av": 79283560,
+      "hi": 30.25,
+      "lo": 23.77,
+      "cur": "CNY",
+      "t": 1797577200
+    },
+    "600036.SS": {
+      "p": 42.78,
+      "c": 1.28,
+      "w": 0.64,
+      "v": 75901065,
+      "av": 100405630,
+      "hi": 44.16,
+      "lo": 35.28,
+      "cur": "CNY",
+      "t": 1797577202
+    },
+    "600276.SS": {
+      "p": 45.6,
+      "c": 0.11,
+      "w": -6.27,
+      "v": 56109686,
+      "av": 42779272,
+      "hi": 65.83,
+      "lo": 41.89,
+      "cur": "CNY",
+      "t": 1797577200
+    },
+    "600309.SS": {
+      "p": 69.0,
+      "c": 0.47,
+      "w": -1.16,
+      "v": 21132165,
+      "av": 22215777,
+      "hi": 97.0,
+      "lo": 64.2,
+      "cur": "CNY",
+      "t": 1797577200
+    },
+    "600519.SS": {
+      "p": 1516.44,
+      "c": 2.02,
+      "w": -1.66,
+      "v": 3347004,
+      "av": 4048737,
+      "hi": 1568.0,
+      "lo": 1151.01,
+      "cur": "CNY",
+      "t": 1797577202
+    },
+    "600887.SS": {
+      "p": 33.9,
+      "c": 1.56,
+      "w": -2.31,
+      "v": 55772927,
+      "av": 73544511,
+      "hi": 35.43,
+      "lo": 23.76,
+      "cur": "CNY",
+      "t": 1797577201
+    },
+    "600900.SS": {
+      "p": 30.44,
+      "c": 0.23,
+      "w": -0.65,
+      "v": 88172184,
+      "av": 125900711,
+      "hi": 32.25,
+      "lo": 25.38,
+      "cur": "CNY",
+      "t": 1797577201
+    },
+    "601088.SS": {
+      "p": 50.99,
+      "c": 1.57,
+      "w": 1.09,
+      "v": 29876421,
+      "av": 33892838,
+      "hi": 53.0,
+      "lo": 38.73,
+      "cur": "CNY",
+      "t": 1797577203
+    },
+    "601166.SS": {
+      "p": 19.32,
+      "c": 0.31,
+      "w": -0.62,
+      "v": 66457807,
+      "av": 108148535,
+      "hi": 21.58,
+      "lo": 16.44,
+      "cur": "CNY",
+      "t": 1797577200
+    },
+    "601288.SS": {
+      "p": 7.38,
+      "c": 0.82,
+      "w": -1.2,
+      "v": 296132327,
+      "av": 378427858,
+      "hi": 8.06,
+      "lo": 5.79,
+      "cur": "CNY",
+      "t": 1797577201
+    },
+    "601318.SS": {
+      "p": 53.69,
+      "c": 0.43,
+      "w": -2.35,
+      "v": 44573733,
+      "av": 63555930,
+      "hi": 74.88,
+      "lo": 46.9,
+      "cur": "CNY",
+      "t": 1797577202
+    },
+    "601398.SS": {
+      "p": 8.73,
+      "c": 0.46,
+      "w": -2.24,
+      "v": 344850859,
+      "av": 434714877,
+      "hi": 9.49,
+      "lo": 6.85,
+      "cur": "CNY",
+      "t": 1797577202
+    },
+    "601600.SS": {
+      "p": 7.84,
+      "c": 0.77,
+      "w": 1.16,
+      "v": 88406713,
+      "av": 140750683,
+      "hi": 15.85,
+      "lo": 7.39,
+      "cur": "CNY",
+      "t": 1797577200
+    },
+    "601628.SS": {
+      "p": 34.5,
+      "c": 0.23,
+      "w": -2.82,
+      "v": 10371022,
+      "av": 18786504,
+      "hi": 51.92,
+      "lo": 32.32,
+      "cur": "CNY",
+      "t": 1797577202
+    },
+    "601857.SS": {
+      "p": 12.33,
+      "c": 1.9,
+      "w": 2.24,
+      "v": 126580347,
+      "av": 145103147,
+      "hi": 14.07,
+      "lo": 8.59,
+      "cur": "CNY",
+      "t": 1797577201
+    },
+    "601899.SS": {
+      "p": 25.04,
+      "c": -0.83,
+      "w": 1.13,
+      "v": 120320666,
+      "av": 225170518,
+      "hi": 44.94,
+      "lo": 22.56,
+      "cur": "CNY",
+      "t": 1797577202
+    },
+    "601939.SS": {
+      "p": 11.55,
+      "c": 1.14,
+      "w": -4.07,
+      "v": 147093692,
+      "av": 178930400,
+      "hi": 12.78,
+      "lo": 8.52,
+      "cur": "CNY",
+      "t": 1797577200
+    },
+    "601988.SS": {
+      "p": 6.84,
+      "c": 1.18,
+      "w": -2.84,
+      "v": 212053587,
+      "av": 275696000,
+      "hi": 7.57,
+      "lo": 5.23,
+      "cur": "CNY",
+      "t": 1797577201
+    },
+    "603259.SS": {
+      "p": 153.5,
+      "c": 1.86,
+      "w": 3.63,
+      "v": 21496931,
+      "av": 31018322,
+      "hi": 173.6,
+      "lo": 87.09,
+      "cur": "CNY",
+      "t": 1797577201
+    },
+    "603993.SS": {
+      "p": 12.53,
+      "c": 0.24,
+      "w": 0.56,
+      "v": 95263026,
+      "av": 157403272,
+      "hi": 28.78,
+      "lo": 11.26,
+      "cur": "CNY",
+      "t": 1797577201
+    },
+    "6098.T": {
+      "p": 16600.0,
+      "c": -2.47,
+      "w": 3.23,
+      "v": 5523200,
+      "av": 3978265,
+      "hi": 19560.0,
+      "lo": 6040.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "6146.T": {
+      "p": 46630.0,
+      "c": -0.39,
+      "w": 7.67,
+      "v": 2650100,
+      "av": 2184985,
+      "hi": 91680.0,
+      "lo": 37210.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "6160.HK": {
+      "p": 273.8,
+      "c": 2.16,
+      "w": 3.24,
+      "v": 4680098,
+      "av": 4518230,
+      "hi": 277.2,
+      "lo": 153.0,
+      "cur": "HKD",
+      "t": 1797581322
+    },
+    "6446.TW": {
+      "p": 1225.0,
+      "c": -2.78,
+      "w": -4.67,
+      "v": 1589575,
+      "av": 2595612,
+      "hi": 1645.0,
+      "lo": 420.995,
+      "cur": "TWD",
+      "t": 1797571800
+    },
+    "6469.TW": {
+      "p": 54.4,
+      "c": 4.82,
+      "w": 5.02,
+      "v": 374109,
+      "av": 274796,
+      "hi": 103.0,
+      "lo": 49.1,
+      "cur": "TWD",
+      "t": 1797571807
+    },
+    "6472.TW": {
+      "p": 333.0,
+      "c": -1.77,
+      "w": 8.29,
+      "v": 1317519,
+      "av": 1156892,
+      "hi": 633.0,
+      "lo": 255.0,
+      "cur": "TWD",
+      "t": 1797571833
+    },
+    "6491.TW": {
+      "p": 373.0,
+      "c": 0.0,
+      "w": 0.95,
+      "v": 148169,
+      "av": 222359,
+      "hi": 437.0,
+      "lo": 270.5,
+      "cur": "TWD",
+      "t": 1797571825
+    },
+    "6501.T": {
+      "p": 5689.0,
+      "c": 1.61,
+      "w": 7.22,
+      "v": 16161100,
+      "av": 11723705,
+      "hi": 6039.0,
+      "lo": 4301.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "6505.TW": {
+      "p": 72.3,
+      "c": -2.69,
+      "w": -6.71,
+      "v": 41924044,
+      "av": 20191186,
+      "hi": 129.0,
+      "lo": 45.75,
+      "cur": "TWD",
+      "t": 1797571812
+    },
+    "6702.T": {
+      "p": 3878.0,
+      "c": -0.28,
+      "w": -1.95,
+      "v": 8694300,
+      "av": 8168835,
+      "hi": 4668.0,
+      "lo": 3016.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "6723.T": {
+      "p": 2659.5,
+      "c": -8.02,
+      "w": 0.78,
+      "v": 41642800,
+      "av": 11264515,
+      "hi": 5284.0,
+      "lo": 2081.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "6758.T": {
+      "p": 4084.0,
+      "c": 0.69,
+      "w": -0.17,
+      "v": 23789500,
+      "av": 17926230,
+      "hi": 4563.0,
+      "lo": 3043.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "6857.T": {
+      "p": 29285.0,
+      "c": 4.95,
+      "w": 14.84,
+      "v": 25830100,
+      "av": 21400655,
+      "hi": 41990.0,
+      "lo": 19540.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "6861.T": {
+      "p": 15380.0,
+      "c": 1.79,
+      "w": 4.63,
+      "v": 3839300,
+      "av": 2608060,
+      "hi": 17584.0,
+      "lo": 10310.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "6902.T": {
+      "p": 1947.0,
+      "c": 0.49,
+      "w": -1.22,
+      "v": 15382000,
+      "av": 7895050,
+      "hi": 2309.5,
+      "lo": 1767.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "6981.T": {
+      "p": 5573.0,
+      "c": -0.45,
+      "w": 9.21,
+      "v": 17534600,
+      "av": 20354240,
+      "hi": 12895.0,
+      "lo": 2821.5,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "7203.T": {
+      "p": 3314.0,
+      "c": 1.25,
+      "w": -1.52,
+      "v": 23897200,
+      "av": 19368340,
+      "hi": 4000.0,
+      "lo": 2686.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "7267.T": {
+      "p": 1783.0,
+      "c": 0.14,
+      "w": -0.94,
+      "v": 16506100,
+      "av": 13356625,
+      "hi": 1946.5,
+      "lo": 1238.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "7269.T": {
+      "p": 2087.5,
+      "c": 0.43,
+      "w": -2.93,
+      "v": 7586700,
+      "av": 7304275,
+      "hi": 2439.0,
+      "lo": 1670.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "7733.T": {
+      "p": 1985.5,
+      "c": 0.71,
+      "w": 1.3,
+      "v": 3980300,
+      "av": 4383150,
+      "hi": 2210.5,
+      "lo": 1302.5,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "7741.T": {
+      "p": 24910.0,
+      "c": 0.56,
+      "w": 1.16,
+      "v": 898600,
+      "av": 934715,
+      "hi": 30400.0,
+      "lo": 21575.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "7974.T": {
+      "p": 9000.0,
+      "c": 5.15,
+      "w": 2.7,
+      "v": 13092700,
+      "av": 10846520,
+      "hi": 10950.0,
+      "lo": 6544.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "8001.T": {
+      "p": 2259.0,
+      "c": 2.03,
+      "w": 0.65,
+      "v": 23023900,
+      "av": 13369270,
+      "hi": 2435.5,
+      "lo": 1802.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "8031.T": {
+      "p": 4572.0,
+      "c": 1.99,
+      "w": 0.53,
+      "v": 9910400,
+      "av": 6886645,
+      "hi": 6675.0,
+      "lo": 4407.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "8035.T": {
+      "p": 8606.0,
+      "c": 0.15,
+      "w": 11.88,
+      "v": 23836500,
+      "av": 21717725,
+      "hi": 16252.0,
+      "lo": 6494.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "8058.T": {
+      "p": 4961.0,
+      "c": 1.04,
+      "w": -3.65,
+      "v": 14471900,
+      "av": 8673410,
+      "hi": 6012.0,
+      "lo": 3507.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "8306.T": {
+      "p": 2997.5,
+      "c": 0.17,
+      "w": -2.01,
+      "v": 49218900,
+      "av": 37002045,
+      "hi": 3813.0,
+      "lo": 2470.5,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "8316.T": {
+      "p": 2899.0,
+      "c": 0.73,
+      "w": -0.74,
+      "v": 31111800,
+      "av": 22383115,
+      "hi": 3630.0,
+      "lo": 2463.5,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "8411.T": {
+      "p": 7353.0,
+      "c": 1.87,
+      "w": 0.08,
+      "v": 15082400,
+      "av": 9741850,
+      "hi": 8903.0,
+      "lo": 5632.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "8591.T": {
+      "p": 5260.0,
+      "c": 1.52,
+      "w": 1.37,
+      "v": 6359900,
+      "av": 3488265,
+      "hi": 6680.0,
+      "lo": 4455.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "8601.T": {
+      "p": 1659.0,
+      "c": 0.94,
+      "w": 1.78,
+      "v": 7428700,
+      "av": 5033980,
+      "hi": 1898.0,
+      "lo": 1353.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "8604.T": {
+      "p": 1377.5,
+      "c": 1.96,
+      "w": 1.81,
+      "v": 15393700,
+      "av": 10287095,
+      "hi": 1688.0,
+      "lo": 1145.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "8630.T": {
+      "p": 6905.0,
+      "c": 1.38,
+      "w": -3.13,
+      "v": 3340200,
+      "av": 2925100,
+      "hi": 7420.0,
+      "lo": 5149.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "8725.T": {
+      "p": 5032.0,
+      "c": 1.74,
+      "w": -3.6,
+      "v": 9286900,
+      "av": 4884600,
+      "hi": 5565.0,
+      "lo": 3605.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "8750.T": {
+      "p": 1716.5,
+      "c": 0.26,
+      "w": -0.95,
+      "v": 18405200,
+      "av": 8934635,
+      "hi": 1959.0,
+      "lo": 1286.5,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "8766.T": {
+      "p": 560.8,
+      "c": 2.21,
+      "w": -3.91,
+      "v": 139622600,
+      "av": 87644660,
+      "hi": 616.5,
+      "lo": 368.6,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "9618.HK": {
+      "p": 103.6,
+      "c": 0.19,
+      "w": -2.72,
+      "v": 7739111,
+      "av": 11109828,
+      "hi": 132.5,
+      "lo": 95.25,
+      "cur": "HKD",
+      "t": 1797581322
+    },
+    "9888.HK": {
+      "p": 60.2,
+      "c": -0.99,
+      "w": -3.22,
+      "v": 11831503,
+      "av": 20835259,
+      "hi": 161.2,
+      "lo": 59.0,
+      "cur": "HKD",
+      "t": 1797581322
+    },
+    "9926.HK": {
+      "p": 85.15,
+      "c": 4.09,
+      "w": -1.9,
+      "v": 8786368,
+      "av": 16623240,
+      "hi": 156.0,
+      "lo": 52.9,
+      "cur": "HKD",
+      "t": 1797581322
+    },
+    "9983.T": {
+      "p": 76550.0,
+      "c": 0.98,
+      "w": 1.7,
+      "v": 971400,
+      "av": 1240485,
+      "hi": 88690.0,
+      "lo": 56080.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "9984.T": {
+      "p": 4229.0,
+      "c": 0.95,
+      "w": 27.46,
+      "v": 110736200,
+      "av": 95000015,
+      "hi": 9074.0,
+      "lo": 2652.0,
+      "cur": "JPY",
+      "t": 1797575400
+    },
+    "9988.HK": {
+      "p": 81.45,
+      "c": -0.67,
+      "w": -3.5,
+      "v": 81587442,
+      "av": 76214212,
+      "hi": 174.2,
+      "lo": 79.5,
+      "cur": "HKD",
+      "t": 1797581322
+    },
+    "9992.HK": {
+      "p": 137.0,
+      "c": 2.39,
+      "w": 1.86,
+      "v": 8769599,
+      "av": 5082330,
+      "hi": 274.2,
+      "lo": 123.8,
+      "cur": "HKD",
+      "t": 1797581322
+    },
+    "AAL.L": {
+      "p": 3390.0,
+      "c": 0.65,
+      "w": -2.59,
+      "v": 5055623,
+      "av": 4342519,
+      "hi": 4643.8,
+      "lo": 2757.0,
+      "cur": "GBp",
+      "t": 1797620358
+    },
+    "AAPL": {
+      "p": 337.76,
+      "c": 2.75,
+      "w": -0.26,
+      "v": 145365100,
+      "av": 44195555,
+      "hi": 360.83,
+      "lo": 243.42,
+      "cur": "USD",
+      "t": 1797627600
+    },
+    "ABBV": {
+      "p": 285.17,
+      "c": 0.1,
+      "w": -1.93,
+      "v": 11179450,
+      "av": 6158000,
+      "hi": 302.98,
+      "lo": 190.75,
+      "cur": "USD",
+      "t": 1797627911
+    },
+    "ABI.BR": {
+      "p": 70.16,
+      "c": 0.92,
+      "w": -2.28,
+      "v": 2457493,
+      "av": 1785216,
+      "hi": 77.82,
+      "lo": 53.3,
+      "cur": "EUR",
+      "t": 1797611705
+    },
+    "ADYEN.AS": {
+      "p": 817.1,
+      "c": 1.57,
+      "w": 0.93,
+      "v": 193963,
+      "av": 121549,
+      "hi": 1485.0,
+      "lo": 772.4,
+      "cur": "EUR",
+      "t": 1797611791
+    },
+    "AI.PA": {
+      "p": 182.18,
+      "c": 0.41,
+      "w": -1.44,
+      "v": 1990154,
+      "av": 1046292,
+      "hi": 196.2,
+      "lo": 140.782,
+      "cur": "EUR",
+      "t": 1797611717
+    },
+    "ALV.DE": {
+      "p": 463.1,
+      "c": 2.0,
+      "w": 2.48,
+      "v": 1580933,
+      "av": 570855,
+      "hi": 479.1,
+      "lo": 338.8,
+      "cur": "EUR",
+      "t": 1797611962
+    },
+    "AMD": {
+      "p": 512.84,
+      "c": 1.12,
+      "w": 22.02,
+      "v": 34842057,
+      "av": 34295285,
+      "hi": 658.52,
+      "lo": 188.22,
+      "cur": "USD",
+      "t": 1797627602
+    },
+    "AMGN": {
+      "p": 475.54,
+      "c": 0.76,
+      "w": 0.68,
+      "v": 8832985,
+      "av": 2905105,
+      "hi": 488.53,
+      "lo": 318.21,
+      "cur": "USD",
+      "t": 1797627601
+    },
+    "AMZN": {
+      "p": 264.38,
+      "c": 1.91,
+      "w": 4.75,
+      "v": 89533887,
+      "av": 43547390,
+      "hi": 287.2,
+      "lo": 196.0,
+      "cur": "USD",
+      "t": 1797627601
+    },
+    "APD": {
+      "p": 289.32,
+      "c": 0.17,
+      "w": -1.7,
+      "v": 2376475,
+      "av": 1029095,
+      "hi": 325.29,
+      "lo": 239.49,
+      "cur": "USD",
+      "t": 1797627603
+    },
+    "ARGX.BR": {
+      "p": 1059.5,
+      "c": -0.42,
+      "w": -2.12,
+      "v": 250043,
+      "av": 119546,
+      "hi": 1122.0,
+      "lo": 568.4,
+      "cur": "EUR",
+      "t": 1797611960
+    },
+    "ASML.AS": {
+      "p": 1322.6,
+      "c": 1.82,
+      "w": 8.87,
+      "v": 2787851,
+      "av": 813720,
+      "hi": 1741.0,
+      "lo": 893.2,
+      "cur": "EUR",
+      "t": 1797611975
+    },
+    "AVGO": {
+      "p": 391.05,
+      "c": 0.51,
+      "w": 11.47,
+      "v": 99068580,
+      "av": 34271520,
+      "hi": 495.0,
+      "lo": 278.0,
+      "cur": "USD",
+      "t": 1797627601
+    },
+    "AXP": {
+      "p": 302.22,
+      "c": 1.38,
+      "w": 0.57,
+      "v": 5544481,
+      "av": 2842410,
+      "hi": 386.26,
+      "lo": 286.0,
+      "cur": "USD",
+      "t": 1797627833
+    },
+    "AZN.L": {
+      "p": 13652.0,
+      "c": -0.44,
+      "w": -5.12,
+      "v": 4464149,
+      "av": 1936798,
+      "hi": 15732.0,
+      "lo": 9892.0,
+      "cur": "GBp",
+      "t": 1797620275
+    },
+    "BAC": {
+      "p": 46.56,
+      "c": 0.98,
+      "w": 2.71,
+      "v": 85928372,
+      "av": 45485875,
+      "hi": 65.23,
+      "lo": 43.55,
+      "cur": "USD",
+      "t": 1797627603
+    },
+    "BAS.DE": {
+      "p": 49.44,
+      "c": 0.92,
+      "w": 0.33,
+      "v": 4319119,
+      "av": 1883133,
+      "hi": 56.56,
+      "lo": 43.33,
+      "cur": "EUR",
+      "t": 1797611869
+    },
+    "BAYN.DE": {
+      "p": 54.4,
+      "c": 0.44,
+      "w": 1.95,
+      "v": 4623227,
+      "av": 2813351,
+      "hi": 58.58,
+      "lo": 32.96,
+      "cur": "EUR",
+      "t": 1797611858
+    },
+    "BLK": {
+      "p": 1106.31,
+      "c": 1.21,
+      "w": 1.77,
+      "v": 1962544,
+      "av": 723760,
+      "hi": 1242.12,
+      "lo": 917.39,
+      "cur": "USD",
+      "t": 1797627602
+    },
+    "BMW.DE": {
+      "p": 58.54,
+      "c": 0.48,
+      "w": 1.99,
+      "v": 3797946,
+      "av": 1689142,
+      "hi": 97.3,
+      "lo": 51.98,
+      "cur": "EUR",
+      "t": 1797611845
+    },
+    "BNP.PA": {
+      "p": 92.29,
+      "c": 1.51,
+      "w": 0.86,
+      "v": 3875012,
+      "av": 2247951,
+      "hi": 113.82,
+      "lo": 78.83,
+      "cur": "EUR",
+      "t": 1797611720
+    },
+    "BP.L": {
+      "p": 545.9,
+      "c": 1.56,
+      "w": 0.85,
+      "v": 71852160,
+      "av": 38008137,
+      "hi": 638.538,
+      "lo": 413.3,
+      "cur": "GBp",
+      "t": 1797620566
+    },
+    "BRK-B": {
+      "p": 576.17,
+      "c": 1.69,
+      "w": 2.76,
+      "v": 24576854,
+      "av": 4617465,
+      "hi": 596.92,
+      "lo": 464.01,
+      "cur": "USD",
+      "t": 1797627714
+    },
+    "BZ=F": {
+      "p": 87.8,
+      "c": 0.1,
+      "w": 3.57,
+      "v": 33201,
+      "av": 23005,
+      "hi": 126.1,
+      "lo": 59.45,
+      "cur": "USD",
+      "t": 1797631170
+    },
+    "CL=F": {
+      "p": 80.69,
+      "c": -0.27,
+      "w": 4.52,
+      "v": 162714,
+      "av": 220966,
+      "hi": 119.48,
+      "lo": 55.76,
+      "cur": "USD",
+      "t": 1797631193
+    },
+    "CNY=X": {
+      "p": 6.7034,
+      "c": 0.09,
+      "w": 0.38,
+      "v": 0,
+      "av": null,
+      "hi": 7.0409,
+      "lo": 6.648,
+      "cur": "CNY",
+      "t": 1797737432
+    },
+    "COP": {
+      "p": 129.81,
+      "c": 2.16,
+      "w": 1.12,
+      "v": 17469986,
+      "av": 6569945,
+      "hi": 154.28,
+      "lo": 90.75,
+      "cur": "USD",
+      "t": 1797627603
+    },
+    "CS.PA": {
+      "p": 47.01,
+      "c": 1.34,
+      "w": 1.45,
+      "v": 7040236,
+      "av": 3126968,
+      "hi": 47.94,
+      "lo": 36.55,
+      "cur": "EUR",
+      "t": 1797611730
+    },
+    "CVX": {
+      "p": 200.57,
+      "c": 1.95,
+      "w": 1.06,
+      "v": 20651879,
+      "av": 8151870,
+      "hi": 236.48,
+      "lo": 148.7,
+      "cur": "USD",
+      "t": 1797627638
+    },
+    "DSY.PA": {
+      "p": 23.43,
+      "c": 2.09,
+      "w": 4.04,
+      "v": 4362240,
+      "av": 2998977,
+      "hi": 26.39,
+      "lo": 15.825,
+      "cur": "EUR",
+      "t": 1797611739
+    },
+    "ECL": {
+      "p": 302.02,
+      "c": 1.08,
+      "w": -0.34,
+      "v": 2488067,
+      "av": 1339390,
+      "hi": 318.93,
+      "lo": 243.15,
+      "cur": "USD",
+      "t": 1797627779
+    },
+    "EL.PA": {
+      "p": 157.4,
+      "c": -1.22,
+      "w": -7.38,
+      "v": 1394418,
+      "av": 777735,
+      "hi": 286.1,
+      "lo": 138.3,
+      "cur": "EUR",
+      "t": 1797611713
+    },
+    "ENI.MI": {
+      "p": 23.63,
+      "c": 1.85,
+      "w": 0.66,
+      "v": 22318998,
+      "av": 7039601,
+      "hi": 27.76,
+      "lo": 15.664,
+      "cur": "EUR",
+      "t": 1797611725
+    },
+    "EOG": {
+      "p": 141.44,
+      "c": 2.05,
+      "w": 1.03,
+      "v": 9350598,
+      "av": 3903400,
+      "hi": 165.93,
+      "lo": 102.28,
+      "cur": "USD",
+      "t": 1797627603
+    },
+    "EQNR.OL": {
+      "p": 376.5,
+      "c": 2.31,
+      "w": 2.81,
+      "v": 7969382,
+      "av": 2611819,
+      "hi": 454.6,
+      "lo": 228.0,
+      "cur": "NOK",
+      "t": 1797607743
+    },
+    "EURUSD=X": {
+      "p": 1.0669,
+      "c": -0.58,
+      "w": -1.07,
+      "v": 0,
+      "av": null,
+      "hi": 1.2024,
+      "lo": 1.0668,
+      "cur": "USD",
+      "t": 1797658508
+    },
+    "FCX": {
+      "p": 50.89,
+      "c": 0.79,
+      "w": -0.29,
+      "v": 19627551,
+      "av": 16064555,
+      "hi": 80.24,
+      "lo": 45.39,
+      "cur": "USD",
+      "t": 1797627768
+    },
+    "GC=F": {
+      "p": 3677.9,
+      "c": -1.52,
+      "w": -1.76,
+      "v": 102037,
+      "av": 166850,
+      "hi": 5586.2,
+      "lo": 3425.2,
+      "cur": "USD",
+      "t": 1797631196
+    },
+    "GLEN.L": {
+      "p": 472.2,
+      "c": 2.43,
+      "w": -0.42,
+      "v": 52377807,
+      "av": 39803922,
+      "hi": 707.2,
+      "lo": 387.5,
+      "cur": "GBp",
+      "t": 1797620391
+    },
+    "GOOGL": {
+      "p": 282.49,
+      "c": 0.92,
+      "w": 5.07,
+      "v": 57428400,
+      "av": 37949285,
+      "hi": 408.61,
+      "lo": 259.0,
+      "cur": "USD",
+      "t": 1797627602
+    },
+    "GS": {
+      "p": 822.92,
+      "c": 1.03,
+      "w": 3.83,
+      "v": 4003579,
+      "av": 2544335,
+      "hi": 1153.99,
+      "lo": 770.09,
+      "cur": "USD",
+      "t": 1797627603
+    },
+    "GSK.L": {
+      "p": 1876.0,
+      "c": -0.29,
+      "w": -4.77,
+      "v": 20363242,
+      "av": 7556240,
+      "hi": 2282.0,
+      "lo": 1690.0,
+      "cur": "GBp",
+      "t": 1797620617
+    },
+    "HSBA.L": {
+      "p": 1192.0,
+      "c": 1.38,
+      "w": -2.17,
+      "v": 47485690,
+      "av": 21721928,
+      "hi": 1610.0,
+      "lo": 1119.0,
+      "cur": "GBp",
+      "t": 1797620405
+    },
+    "IFX.DE": {
+      "p": 50.0,
+      "c": 4.25,
+      "w": 10.1,
+      "v": 10205650,
+      "av": 4642388,
+      "hi": 88.83,
+      "lo": 35.78,
+      "cur": "EUR",
+      "t": 1797611998
+    },
+    "ISP.MI": {
+      "p": 5.611,
+      "c": 1.19,
+      "w": 0.04,
+      "v": 171391182,
+      "av": 48693539,
+      "hi": 6.937,
+      "lo": 4.813,
+      "cur": "EUR",
+      "t": 1797611717
+    },
+    "ISRG": {
+      "p": 417.49,
+      "c": 1.77,
+      "w": 3.68,
+      "v": 6419032,
+      "av": 2165970,
+      "hi": 603.88,
+      "lo": 328.57,
+      "cur": "USD",
+      "t": 1797627601
+    },
+    "ITX.MC": {
+      "p": 59.16,
+      "c": 1.58,
+      "w": 0.89,
+      "v": 3653508,
+      "av": 1747137,
+      "hi": 60.8,
+      "lo": 48.29,
+      "cur": "EUR",
+      "t": 1797612222
+    },
+    "JNJ": {
+      "p": 254.11,
+      "c": 0.47,
+      "w": -1.69,
+      "v": 15967968,
+      "av": 8429535,
+      "hi": 290.25,
+      "lo": 200.91,
+      "cur": "USD",
+      "t": 1797627602
+    },
+    "JPM": {
+      "p": 304.23,
+      "c": 1.11,
+      "w": 0.44,
+      "v": 14448550,
+      "av": 8441895,
+      "hi": 366.5,
+      "lo": 279.1,
+      "cur": "USD",
+      "t": 1797627603
+    },
+    "JPY=X": {
+      "p": 161.779,
+      "c": 0.2,
+      "w": 0.14,
+      "v": 0,
+      "av": null,
+      "hi": 163.979,
+      "lo": 152.278,
+      "cur": "JPY",
+      "t": 1797631185
+    },
+    "KMI": {
+      "p": 32.53,
+      "c": 2.33,
+      "w": 4.83,
+      "v": 22898681,
+      "av": 13863360,
+      "hi": 34.81,
+      "lo": 26.55,
+      "cur": "USD",
+      "t": 1797627602
+    },
+    "KRW=X": {
+      "p": 1347.0,
+      "c": 0.53,
+      "w": 1.79,
+      "v": 0,
+      "av": null,
+      "hi": 1587.7,
+      "lo": 1308.56,
+      "cur": "KRW",
+      "t": 1797737432
+    },
+    "LIN": {
+      "p": 494.15,
+      "c": 0.39,
+      "w": -2.06,
+      "v": 5950880,
+      "av": 2216425,
+      "hi": 548.2,
+      "lo": 420.53,
+      "cur": "USD",
+      "t": 1797627602
+    },
+    "LLY": {
+      "p": 1315.0,
+      "c": -0.76,
+      "w": -4.35,
+      "v": 5561157,
+      "av": 3040980,
+      "hi": 1475.25,
+      "lo": 850.51,
+      "cur": "USD",
+      "t": 1797627840
+    },
+    "LONN.SW": {
+      "p": 705.0,
+      "c": 0.37,
+      "w": 1.73,
+      "v": 232991,
+      "av": 141222,
+      "hi": 716.0,
+      "lo": 454.6,
+      "cur": "CHF",
+      "t": 1797611422
+    },
+    "MA": {
+      "p": 654.8,
+      "c": 1.4,
+      "w": -0.99,
+      "v": 7878769,
+      "av": 2919645,
+      "hi": 682.16,
+      "lo": 464.52,
+      "cur": "USD",
+      "t": 1797627602
+    },
+    "MBG.DE": {
+      "p": 36.865,
+      "c": 1.24,
+      "w": 0.39,
+      "v": 6285278,
+      "av": 2740495,
+      "hi": 62.34,
+      "lo": 35.915,
+      "cur": "EUR",
+      "t": 1797611996
+    },
+    "MC.PA": {
+      "p": 368.05,
+      "c": 1.41,
+      "w": -5.14,
+      "v": 1064633,
+      "av": 619666,
+      "hi": 654.3,
+      "lo": 357.15,
+      "cur": "EUR",
+      "t": 1797611721
+    },
+    "META": {
+      "p": 712.46,
+      "c": 1.23,
+      "w": 3.65,
+      "v": 19636729,
+      "av": 15677785,
+      "hi": 779.82,
+      "lo": 520.26,
+      "cur": "USD",
+      "t": 1797627600
+    },
+    "MP": {
+      "p": 35.11,
+      "c": 5.75,
+      "w": -0.34,
+      "v": 9622225,
+      "av": 6860045,
+      "hi": 76.8,
+      "lo": 31.63,
+      "cur": "USD",
+      "t": 1797627603
+    },
+    "MPC": {
+      "p": 359.81,
+      "c": 1.93,
+      "w": 3.48,
+      "v": 5525794,
+      "av": 2852545,
+      "hi": 493.98,
+      "lo": 161.93,
+      "cur": "USD",
+      "t": 1797627603
+    },
+    "MRK": {
+      "p": 136.02,
+      "c": -1.36,
+      "w": -2.26,
+      "v": 20049599,
+      "av": 12349345,
+      "hi": 156.92,
+      "lo": 100.4,
+      "cur": "USD",
+      "t": 1797627844
+    },
+    "MRNA": {
+      "p": 240.76,
+      "c": -0.53,
+      "w": 2.4,
+      "v": 22292113,
+      "av": 10205615,
+      "hi": 282.5,
+      "lo": 29.06,
+      "cur": "USD",
+      "t": 1797627601
+    },
+    "MS": {
+      "p": 168.21,
+      "c": 0.24,
+      "w": 3.73,
+      "v": 12905735,
+      "av": 7073045,
+      "hi": 232.25,
+      "lo": 152.8,
+      "cur": "USD",
+      "t": 1797627843
+    },
+    "MSFT": {
+      "p": 452.15,
+      "c": 2.95,
+      "w": 2.78,
+      "v": 62141773,
+      "av": 28475525,
+      "hi": 559.15,
+      "lo": 349.2,
+      "cur": "USD",
+      "t": 1797627601
+    },
+    "MU": {
+      "p": 806.37,
+      "c": -6.21,
+      "w": 6.56,
+      "v": 69795882,
+      "av": 41209480,
+      "hi": 1255.0,
+      "lo": 268.29,
+      "cur": "USD",
+      "t": 1797627601
+    },
+    "MUV2.DE": {
+      "p": 578.2,
+      "c": 1.69,
+      "w": 0.07,
+      "v": 608827,
+      "av": 256127,
+      "hi": 602.8,
+      "lo": 437.4,
+      "cur": "EUR",
+      "t": 1797611784
+    },
+    "NEM": {
+      "p": 106.12,
+      "c": 1.35,
+      "w": -1.89,
+      "v": 14633274,
+      "av": 7361570,
+      "hi": 135.29,
+      "lo": 88.75,
+      "cur": "USD",
+      "t": 1797627603
+    },
+    "NESN.SW": {
+      "p": 85.09,
+      "c": 0.7,
+      "w": -2.54,
+      "v": 8508133,
+      "av": 3266334,
+      "hi": 89.0,
+      "lo": 70.29,
+      "cur": "CHF",
+      "t": 1797611422
+    },
+    "NOKIA.HE": {
+      "p": 7.696,
+      "c": 1.58,
+      "w": 9.41,
+      "v": 21372328,
+      "av": 14236195,
+      "hi": 14.995,
+      "lo": 5.122,
+      "cur": "EUR",
+      "t": 1797611399
+    },
+    "NOVN.SW": {
+      "p": 130.04,
+      "c": 0.56,
+      "w": -1.14,
+      "v": 7544962,
+      "av": 2976517,
+      "hi": 137.0,
+      "lo": 107.68,
+      "cur": "CHF",
+      "t": 1797611422
+    },
+    "NOVO-B.CO": {
+      "p": 272.95,
+      "c": -2.24,
+      "w": -4.75,
+      "v": 14003117,
+      "av": 4617737,
+      "hi": 409.95,
+      "lo": 224.25,
+      "cur": "DKK",
+      "t": 1797609584
+    },
+    "NUE": {
+      "p": 266.66,
+      "c": 5.1,
+      "w": 6.07,
+      "v": 3659443,
+      "av": 1525070,
+      "hi": 287.7,
+      "lo": 155.14,
+      "cur": "USD",
+      "t": 1797627602
+    },
+    "NVDA": {
+      "p": 141.22,
+      "c": 2.5,
+      "w": 10.73,
+      "v": 375444553,
+      "av": 330574745,
+      "hi": 243.37,
+      "lo": 118.25,
+      "cur": "USD",
+      "t": 1797627601
+    },
+    "NVO": {
+      "p": 38.49,
+      "c": -4.28,
+      "w": -5.36,
+      "v": 20044308,
+      "av": 10498625,
+      "hi": 64.16,
+      "lo": 35.12,
+      "cur": "USD",
+      "t": 1797627603
+    },
+    "OR.PA": {
+      "p": 451.65,
+      "c": 0.99,
+      "w": -2.08,
+      "v": 633611,
+      "av": 358811,
+      "hi": 469.55,
+      "lo": 338.85,
+      "cur": "EUR",
+      "t": 1797611721
+    },
+    "ORCL": {
+      "p": 120.46,
+      "c": 0.38,
+      "w": 23.96,
+      "v": 44833691,
+      "av": 39954530,
+      "hi": 250.25,
+      "lo": 92.27,
+      "cur": "USD",
+      "t": 1797627890
+    },
+    "OXY": {
+      "p": 50.14,
+      "c": 1.83,
+      "w": 0.06,
+      "v": 13326294,
+      "av": 8847095,
+      "hi": 67.45,
+      "lo": 39.45,
+      "cur": "USD",
+      "t": 1797627603
+    },
+    "PFE": {
+      "p": 25.79,
+      "c": -0.85,
+      "w": -7.3,
+      "v": 97614014,
+      "av": 35644125,
+      "hi": 31.44,
+      "lo": 23.62,
+      "cur": "USD",
+      "t": 1797627737
+    },
+    "PRX.AS": {
+      "p": 32.635,
+      "c": 1.08,
+      "w": 1.26,
+      "v": 8931703,
+      "av": 4384293,
+      "hi": 56.18,
+      "lo": 29.045,
+      "cur": "EUR",
+      "t": 1797611954
+    },
+    "PSX": {
+      "p": 246.47,
+      "c": 2.08,
+      "w": 4.25,
+      "v": 6578630,
+      "av": 3660275,
+      "hi": 299.39,
+      "lo": 127.16,
+      "cur": "USD",
+      "t": 1797627603
+    },
+    "RACE.MI": {
+      "p": 371.75,
+      "c": 2.31,
+      "w": -2.24,
+      "v": 1077243,
+      "av": 431687,
+      "hi": 390.7,
+      "lo": 269.0,
+      "cur": "EUR",
+      "t": 1797611723
+    },
+    "RIO.L": {
+      "p": 6003.0,
+      "c": 1.06,
+      "w": -1.93,
+      "v": 4630105,
+      "av": 2307077,
+      "hi": 9117.0,
+      "lo": 5516.0,
+      "cur": "GBp",
+      "t": 1797620279
+    },
+    "RMS.PA": {
+      "p": 1172.0,
+      "c": 0.69,
+      "w": -4.72,
+      "v": 186953,
+      "av": 96284,
+      "hi": 2300.0,
+      "lo": 1154.5,
+      "cur": "EUR",
+      "t": 1797611745
+    },
+    "SAN.MC": {
+      "p": 10.252,
+      "c": 0.81,
+      "w": -0.87,
+      "v": 78561494,
+      "av": 24068287,
+      "hi": 13.12,
+      "lo": 8.938,
+      "cur": "EUR",
+      "t": 1797611931
+    },
+    "SAN.PA": {
+      "p": 96.92,
+      "c": 0.5,
+      "w": -1.43,
+      "v": 4304671,
+      "av": 3382626,
+      "hi": 102.36,
+      "lo": 69.75,
+      "cur": "EUR",
+      "t": 1797611703
+    },
+    "SAP.DE": {
+      "p": 187.2,
+      "c": 2.1,
+      "w": 2.23,
+      "v": 5457432,
+      "av": 2337634,
+      "hi": 219.65,
+      "lo": 127.5,
+      "cur": "EUR",
+      "t": 1797611781
+    },
+    "SCCO": {
+      "p": 142.08,
+      "c": 1.96,
+      "w": -1.16,
+      "v": 2499289,
+      "av": 1795790,
+      "hi": 218.594,
+      "lo": 130.3,
+      "cur": "USD",
+      "t": 1797627602
+    },
+    "SHEL.L": {
+      "p": 3665.0,
+      "c": 2.23,
+      "w": 2.05,
+      "v": 26356381,
+      "av": 9274400,
+      "hi": 4110.0,
+      "lo": 2553.772,
+      "cur": "GBp",
+      "t": 1797620486
+    },
+    "SHW": {
+      "p": 340.77,
+      "c": 1.27,
+      "w": -3.18,
+      "v": 2960586,
+      "av": 1759755,
+      "hi": 377.77,
+      "lo": 289.86,
+      "cur": "USD",
+      "t": 1797627602
+    },
+    "SIE.DE": {
+      "p": 255.75,
+      "c": 0.43,
+      "w": -1.67,
+      "v": 2207196,
+      "av": 1011225,
+      "hi": 291.7,
+      "lo": 198.0,
+      "cur": "EUR",
+      "t": 1797611808
+    },
+    "SLB": {
+      "p": 44.82,
+      "c": 3.25,
+      "w": 1.61,
+      "v": 22347528,
+      "av": 10678585,
+      "hi": 60.46,
+      "lo": 37.54,
+      "cur": "USD",
+      "t": 1797627603
+    },
+    "STMPA.PA": {
+      "p": 43.4,
+      "c": 1.29,
+      "w": 13.7,
+      "v": 3542615,
+      "av": 2651245,
+      "hi": 70.85,
+      "lo": 22.005,
+      "cur": "EUR",
+      "t": 1797611838
+    },
+    "SU.PA": {
+      "p": 230.8,
+      "c": 0.5,
+      "w": 2.12,
+      "v": 2911434,
+      "av": 1105382,
+      "hi": 312.3,
+      "lo": 215.5,
+      "cur": "EUR",
+      "t": 1797611900
+    },
+    "TTE.PA": {
+      "p": 76.57,
+      "c": 1.67,
+      "w": 0.58,
+      "v": 8587689,
+      "av": 3509669,
+      "hi": 85.94,
+      "lo": 53.29,
+      "cur": "EUR",
+      "t": 1797611726
+    },
+    "TWD=X": {
+      "p": 33.071,
+      "c": -0.1,
+      "w": 0.08,
+      "v": 0,
+      "av": null,
+      "hi": 33.299,
+      "lo": 31.1187,
+      "cur": "TWD",
+      "t": 1797642827
+    },
+    "UBSG.SW": {
+      "p": 37.23,
+      "c": 0.41,
+      "w": -0.16,
+      "v": 19140868,
+      "av": 5471660,
+      "hi": 45.04,
+      "lo": 28.25,
+      "cur": "CHF",
+      "t": 1797611422
+    },
+    "UCG.MI": {
+      "p": 79.22,
+      "c": 1.21,
+      "w": 1.97,
+      "v": 10680251,
+      "av": 6400980,
+      "hi": 86.42,
+      "lo": 57.36,
+      "cur": "EUR",
+      "t": 1797611733
+    },
+    "ULVR.L": {
+      "p": 5011.0,
+      "c": 0.22,
+      "w": -1.71,
+      "v": 9047059,
+      "av": 4041571,
+      "hi": 5526.0,
+      "lo": 3644.0,
+      "cur": "GBp",
+      "t": 1797620383
+    },
+    "UNH": {
+      "p": 347.28,
+      "c": -0.54,
+      "w": 1.64,
+      "v": 8581319,
+      "av": 7727795,
+      "hi": 461.62,
+      "lo": 255.97,
+      "cur": "USD",
+      "t": 1797627602
+    },
+    "V": {
+      "p": 428.21,
+      "c": 1.08,
+      "w": -0.28,
+      "v": 13847814,
+      "av": 6741915,
+      "hi": 442.23,
+      "lo": 293.89,
+      "cur": "USD",
+      "t": 1797627603
+    },
+    "VMC": {
+      "p": 276.44,
+      "c": -0.33,
+      "w": -4.05,
+      "v": 2587222,
+      "av": 1275980,
+      "hi": 331.09,
+      "lo": 237.03,
+      "cur": "USD",
+      "t": 1797627603
+    },
+    "WFC": {
+      "p": 78.4,
+      "c": 1.88,
+      "w": 3.69,
+      "v": 27734755,
+      "av": 13317600,
+      "hi": 97.76,
+      "lo": 72.52,
+      "cur": "USD",
+      "t": 1797627808
+    },
+    "WMB": {
+      "p": 72.11,
+      "c": 2.47,
+      "w": 5.06,
+      "v": 18729711,
+      "av": 8293630,
+      "hi": 80.08,
+      "lo": 58.43,
+      "cur": "USD",
+      "t": 1797627602
+    },
+    "XOM": {
+      "p": 154.31,
+      "c": 2.78,
+      "w": 1.16,
+      "v": 36743429,
+      "av": 14117405,
+      "hi": 188.5,
+      "lo": 117.34,
+      "cur": "USD",
+      "t": 1797627861
+    },
+    "ZURN.SW": {
+      "p": 673.0,
+      "c": 1.26,
+      "w": 3.16,
+      "v": 629159,
+      "av": 301113,
+      "hi": 676.0,
+      "lo": 521.0,
+      "cur": "CHF",
+      "t": 1797611422
+    },
+    "^DJI": {
+      "p": 49574.63,
+      "c": 1.23,
+      "w": 1.19,
+      "v": 1240573574,
+      "av": 688815500,
+      "hi": 54744.33,
+      "lo": 45057.28,
+      "cur": "USD",
+      "t": 1797630041
+    },
+    "^FCHI": {
+      "p": 8154.31,
+      "c": 0.99,
+      "w": -0.92,
+      "v": 0,
+      "av": 69598645,
+      "hi": 8755.03,
+      "lo": 7505.27,
+      "cur": "EUR",
+      "t": 1797613502
+    },
+    "^FTSE": {
+      "p": 10684.84,
+      "c": 0.84,
+      "w": -0.98,
+      "v": 0,
+      "av": 761995000,
+      "hi": 11025.6,
+      "lo": 9670.5,
+      "cur": "GBP",
+      "t": 1797611729
+    },
+    "^GDAXI": {
+      "p": 25464.88,
+      "c": 1.15,
+      "w": 0.59,
+      "v": 0,
+      "av": 59273530,
+      "hi": 27001.67,
+      "lo": 21863.81,
+      "cur": "EUR",
+      "t": 1797613200
+    },
+    "^GSPC": {
+      "p": 7301.33,
+      "c": 1.46,
+      "w": 3.33,
+      "v": 6803049000,
+      "av": 5520846500,
+      "hi": 7844.52,
+      "lo": 6316.91,
+      "cur": "USD",
+      "t": 1797630032
+    },
+    "^HSI": {
+      "p": 22006.64,
+      "c": 0.61,
+      "w": -0.99,
+      "v": 0,
+      "av": 3110930000,
+      "hi": 28056.1,
+      "lo": 21714.37,
+      "cur": "HKD",
+      "t": 1797581348
+    },
+    "^IXIC": {
+      "p": 24888.18,
+      "c": 1.92,
+      "w": 5.51,
+      "v": 12719463000,
+      "av": 9757131000,
+      "hi": 27722.75,
+      "lo": 20690.25,
+      "cur": "USD",
+      "t": 1797632159
+    },
+    "^KS11": {
+      "p": 5150.48,
+      "c": -0.06,
+      "w": 1.7,
+      "v": 227718,
+      "av": 224455,
+      "hi": 9385.59,
+      "lo": 4083.13,
+      "cur": "KRW",
+      "t": 1797591940
+    },
+    "^N225": {
+      "p": 60482.35,
+      "c": 1.2,
+      "w": 5.07,
+      "v": 0,
+      "av": 188760000,
+      "hi": 72831.73,
+      "lo": 49982.2,
+      "cur": "JPY",
+      "t": 1797576303
+    },
+    "^STOXX": {
+      "p": 643.73,
+      "c": 1.13,
+      "w": 0.01,
+      "v": 0,
+      "av": 170936485,
+      "hi": 666.58,
+      "lo": 559.05,
+      "cur": "EUR",
+      "t": 1797613200
+    },
+    "^TNX": {
+      "p": 4.979,
+      "c": 0.16,
+      "w": 1.97,
+      "v": 0,
+      "av": null,
+      "hi": 5.364,
+      "lo": 0.0,
+      "cur": "USD",
+      "t": 1797623994
+    },
+    "^TWII": {
+      "p": 38437.38,
+      "c": 0.45,
+      "w": 4.41,
+      "v": 0,
+      "av": 3856300,
+      "hi": 49968.92,
+      "lo": 27986.66,
+      "cur": "TWD",
+      "t": 1797571995
+    },
+    "RO.SW": {
+      "p": 410.8,
+      "c": 1.08,
+      "w": 1.63,
+      "v": 83228,
+      "av": 35138,
+      "hi": 427.6,
+      "lo": 301.2,
+      "cur": "CHF",
+      "t": 1797611422
+    }
+  },
+  "pricesUpdated": "2026-12-20 14:05（台北時間）"
+}
