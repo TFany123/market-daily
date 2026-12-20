@@ -101,6 +101,8 @@ td.nm{width:8.5em}td.px{white-space:nowrap;width:7.5em}td.nm b{display:block}td.
 .tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:10px;background:var(--card);color:var(--slate);margin-top:4px}
 .ni h3{font-size:17px;margin:0 0 4px}
 .ni p{margin:0 0 4px;font-size:15px;color:var(--slate)}
+.ni p.zh{font-size:15px;color:var(--ink);border-left:3px solid var(--hi);padding-left:8px}
+.ni h3+p.zh{font-weight:500}
 /* analysis */
 .ta{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
 .ta .card h3{display:flex;justify-content:space-between;gap:8px;align-items:center}
@@ -226,7 +228,7 @@ const route=()=>{const h=location.hash.slice(1);const p=pages.includes(h)?h:'hom
   scrollTo(0,0)};
 addEventListener('hashchange',route);route();
 
-const newsItem=x=>`<article class="ni"><div class="meta"><b>${esc(x.time)}</b><span class="tag">${esc(x.tag)}</span></div><div><h3>${esc(x.title)}</h3><p>${esc(x.body)}</p>${src(x.src)}</div></article>`;
+const newsItem=x=>`<article class="ni"><div class="meta"><b>${esc(x.time)}</b><span class="tag">${esc(x.tag)}</span></div><div><h3>${esc(x.title)}</h3>${x.title_zh?`<p class="zh">${esc(x.title_zh)}</p>`:''}${x.body?`<p>${esc(x.body)}</p>`:''}${x.body_zh?`<p class="zh">${esc(x.body_zh)}</p>`:''}${src(x.src)}</div></article>`;
 
 function render(d){
   $('asof').textContent=d.asOfLabel;
