@@ -3,7 +3,7 @@ Usage: python3 -I tools/news.py data.json tools/feeds.json
 Keeps up to PER_FEED newest items per source and MAX_TOTAL overall, newest first.
 If every feed fails, the existing news list is kept unchanged.
 """
-import json, re, sys, html, urllib.request, datetime, email.utils
+import json, re, sys, html, urllib.request, urllib.parse, datetime, email.utils
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 
@@ -73,6 +73,35 @@ def fetch(feed):
     print(f"ok {feed['name']}: {len(out)}")
     return out
 
+
+# ---- 翻譯：英文標題與摘要翻成繁體中文，已翻過的（同一連結）沿用上次結果 ----
+def is_foreign(s):
+    letters = sum(c.isascii() and c.isalpha() for c in s)
+    cjk = sum("\u4e00" <= c <= "\u9fff" or "\u3040" <= c <= "\u30ff" or "\uac00" <= c <= "\ud7af" for c in s)
+    return letters > 3 and cjk == 0
+
+def translate(s):
+    if not s:
+        return ""
+    q = urllib.parse.urlencode({"client": "gtx", "sl": "auto", "tl": "zh-TW", "dt": "t", "q": s})
+    try:
+        r = urllib.request.urlopen(urllib.request.Request("https://translate.googleapis.com/translate_a/single?" + q, headers=UA), timeout=15)
+        data = json.loads(r.read().decode("utf-8"))
+        out = "".join(seg[0] for seg in data[0] if seg and seg[0])
+        if out:
+            return out
+    except Exception:
+        pass
+    try:
+        q = urllib.parse.urlencode({"q": s[:480], "langpair": "en|zh-TW"})
+        r = urllib.request.urlopen(urllib.request.Request("https://api.mymemory.translated.net/get?" + q, headers=UA), timeout=15)
+        out = json.loads(r.read().decode("utf-8")).get("responseData", {}).get("translatedText", "")
+        if out and "MYMEMORY WARNING" not in out.upper():
+            return html.unescape(out)
+    except Exception:
+        pass
+    return ""
+
 feeds = json.load(open(FEEDS))
 with ThreadPoolExecutor(6) as ex:
     results = [x for r in ex.map(fetch, feeds) for x in r]
@@ -99,8 +128,26 @@ if results:
     items.sort(key=lambda x: x["_t"], reverse=True)
     for x in items:
         x.pop("_t")
+    items = items[:MAX_TOTAL]
+    prev = {x.get("src"): x for x in d.get("news", [])}
+    budget = 80  # 每次最多翻譯 80 段，避免被限流
+    for x in items:
+        if not is_foreign(x["title"]):
+            continue
+        old = prev.get(x["src"])
+        if old and old.get("title_zh"):
+            x["title_zh"], x["body_zh"] = old["title_zh"], old.get("body_zh", "")
+            continue
+        if budget <= 0:
+            continue
+        x["title_zh"] = translate(x["title"]); budget -= 1
+        if x["title_zh"] and x["body"]:
+            x["body_zh"] = translate(x["body"]); budget -= 1
+        if not x["title_zh"]:
+            x.pop("title_zh")
+    print("translated", sum(1 for x in items if x.get("title_zh")), "of", sum(1 for x in items if is_foreign(x["title"])))
     if items:
-        d["news"] = items[:MAX_TOTAL]
+        d["news"] = items
 d["newsUpdated"] = now.strftime("%Y-%m-%d %H:%M") + "（台北時間）"
 json.dump(d, open(DATA, "w"), ensure_ascii=False, indent=2)
 print(f"news total {len(d['news'])}")
