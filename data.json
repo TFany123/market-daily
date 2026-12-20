@@ -375,196 +375,444 @@
   ],
   "news": [
     {
-      "time": "12/18",
-      "tag": "美股",
-      "title": "美股連兩日大漲：S&P 500 +1.5%，郵輪股、達登餐飲跳漲",
-      "body": "嘉年華郵輪 +6.5%、挪威郵輪 +7%；美光財報後回落 6.2%，Nike 因展望保守跌 6.6%。",
-      "src": "https://www.bnnbloomberg.ca/markets/2026/12/18/global-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
-      "group": "美國"
+      "tag": "CNBC",
+      "group": "美國",
+      "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+      "body": "Israeli police said protesters hurled stones, lit fireworks, and started a fire on the road, injuring six police officers.",
+      "src": "https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html",
+      "time": "12/20 15:59"
     },
     {
-      "time": "12/18",
-      "tag": "台股",
-      "title": "台股開高走低，成交破兆元，終場小漲 170 點",
-      "body": "盤中一度衝上 39,409 點；營建、食品股強，塑化股跌 3.4% 最弱。",
-      "src": "https://living.taronews.tw/2026/12/18/1212873/",
-      "group": "台灣"
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "智寶集團擴大IP線下事業布局 打造三大動漫IP沉浸體驗展",
+      "body": "動漫遊戲（ACG）IP智寶（7824）宣布，旗下回歸線娛樂攜手優視傳播於華山產業園區打造《死亡筆記本》、《藥師少女的獨語》及《真珠美人魚》三大人氣動漫IP體驗展，展開集團...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5678545",
+      "time": "12/20 15:55"
     },
     {
-      "time": "12/18",
-      "tag": "法人",
-      "title": "外資買超台股 207 億元，大買金融股、調節台塑與聯電",
-      "body": "中信金獲外資買超 14.4 萬張居冠；台塑遭賣超 13.2 萬張，聯電、華邦電、廣達、南亞科也在賣超榜。",
-      "src": "https://www.cna.com.tw/news/afe/202612180287.aspx",
-      "group": "台灣"
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "中國股市慘跌！華爾街3大投行卻逆勢看多 2027年最高漲幅曝光",
+      "body": "〔財經頻道／綜合報導〕中國股市2026年表現不如市場預期，在房地產市場持續低迷、內需消費疲弱及企業價格競爭加劇等因素衝擊下，主要股價指數大幅回落。不過，華爾街大型投資銀行並未因此放棄中國市場，摩...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5678539",
+      "time": "12/20 15:45"
     },
     {
-      "time": "12/18",
-      "tag": "能源",
-      "title": "伊朗與胡塞武裝襲擊油輪，原油創兩個月最大週漲幅",
-      "body": "布蘭特收 90.01 美元；但美國汽油零售價仍在下跌，明年供給過剩預期壓抑漲勢。",
-      "src": "https://energynewsbeat.co/diesel/oil-posts-biggest-weekly-gain-in-two-months-as-iran-and-houthis-widen-attacks-but-u-s-pump-prices-keep-falling/",
-      "group": "原物料與匯市"
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "台股破底翻確立短底 AI概念股續扮主流",
+      "body": "台股上週上演破底翻、週漲1623點，漲最兇的是緯穎（6669）、週漲14.3%，台達電（2308）週漲9.95%，不過，記憶體族群卻倒地不起，南亞科週跌4.6%，華邦電（...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5678522",
+      "time": "12/20 15:30"
     },
     {
-      "time": "12/18",
-      "tag": "黃金",
-      "title": "金價連兩週下跌，收 3,658 美元",
-      "body": "美元指數有望連 8 週走高，殖利率近 5% 提高持有黃金的機會成本。",
-      "src": "https://financefeeds.com/gold-price-today-gold-ends-week-near-3658-as-fed-hike-bets-threaten-christmas-recovery/",
-      "group": "原物料與匯市"
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "黃仁勳為見「她」特地買西裝！美前商務部長辛辣回應全曝光",
+      "body": "〔財經頻道／綜合報導〕輝達執行長黃仁勳為捍衛中國市場，早在拜登政府時期就積極遊說華府高層。《紐約時報》最新披露，黃仁勳曾為拜訪時任美國商務部長雷蒙多（Gina Raimondo），特地脫下招牌黑...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5678511",
+      "time": "12/20 15:25"
     },
     {
-      "time": "12/18",
-      "tag": "匯市",
-      "title": "新台幣小升收 33.105 元，仍難逃週線連 3 黑",
-      "body": "央行升息與美元高檔回落帶來支撐，匯銀認為後續仍看外資動向。",
-      "src": "https://www.cna.com.tw/news/afe/202612180199.aspx",
-      "group": "原物料與匯市"
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "上班族靠股票滾出3.4億！他曝24年職場經歷「致富密碼」 很多人都忽略",
+      "body": "〔財經頻道／綜合報導〕許多人認為，想靠股票投資致富，必須投入大量時間研究市場、盯盤，甚至成為全職投資人。但日本一名投資人卻用自己的經歷證明，擔任24年的上班族也能靠股票累積龐大財富。他從2001...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5678445",
+      "time": "12/20 15:13"
     },
     {
-      "time": "12/18",
-      "tag": "歐股",
-      "title": "法國營建巨頭 Vinci 下修今年獲利，歸咎法國財政法案",
-      "body": "營業利益與淨利由成長改為預估衰退，反映法國加稅對企業的衝擊。",
-      "src": "https://www.newsquawk.com/headlines/vinci-dg-fp-revises-fy26-guidance-now-expecting-operating-earnings-and-net-income-attributable-to-owners-of-the-parent-to-fall-prev-further-growth-citing-the-french-finance-bill-headwind",
-      "group": "國際"
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "突然大漲反而危險？美股再現99年罕見走勢 前9次隔月表現出人意料",
+      "body": "美股單日突然大漲，不少人會以為跌勢已經過去並可安心進場。不過歷史數據顯示，如果一個月內連續出現大漲，短期內有時反而不能太樂觀。過去99年來，這種情況只發生過9次，而且多數...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5678504",
+      "time": "12/20 14:57"
     },
     {
-      "time": "12/18",
-      "tag": "歐股",
-      "title": "歐股全面收紅，STOXX 600 漲 1.13%，科技類股領漲",
-      "body": "科技 +1.92%、油氣 +1.72%、電信 +1.71%，沒有類股下跌；殼牌漲 2.55%。",
-      "src": "https://edgeconsultancykw.com/europe-market-wrap-18-december-2026/",
-      "group": "國際"
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "台塑石化：21日起汽柴油不漲價",
+      "body": "（中央社記者江明晏台北20日電）台塑石化今天網站資料顯示汽油及柴油價格維持不變；此為9月13日宣布9月14日調漲汽油價格後，連續14週未調整油價。",
+      "src": "https://www.cna.com.tw/news/afe/202612200079.aspx",
+      "time": "12/20 14:34"
     },
     {
-      "time": "12/18",
-      "tag": "亞股",
-      "title": "日經指數週漲 5.07%，站上 60,000 點",
-      "body": "日經 225 七大類股全數上漲，科技股貢獻最多點數。",
-      "src": "https://edgeconsultancykw.com/asia-market-wrap-18-december-2026/",
-      "group": "國際"
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "從輝達B300到物流報關！他拆解美國黑名單 驚見台灣AI灰色轉運鏈",
+      "body": "〔財經頻道／綜合報導〕輝達AI晶片走私風波持續延燒，美國商務部最新公布47個實體列入出口管制黑名單，台灣占12個，僅次於新加坡，高居全球第2。長期關注科技產業的網友Charles Xiong翻閱...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5678487",
+      "time": "12/20 14:30"
     },
     {
-      "time": "12/18",
-      "tag": "美股",
-      "title": "市場預估 Fed 1 月再升息機率約 85%",
-      "body": "10 年期美債殖利率約 4.98%，美元指數有望連 8 週走強。",
-      "src": "https://financefeeds.com/gold-price-today-gold-ends-week-near-3658-as-fed-hike-bets-threaten-christmas-recovery/",
-      "group": "美國"
+      "tag": "Yahoo股市",
+      "group": "台灣",
+      "title": "國安基金「若不擴增」遇1攻擊慘了？ 謝金河：根本守不住",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOMFNoUF9NQlJqZUV3LVpzNG5mWldvYkU0MGJKNFJfaGpET1JmN19Oc05QX21Wdlk1N3ZfRUg1ZUE5amx4Y3EyYzJUVllOVFA3WnJUNzdaRkZiRUtHUkpwNjEyWFVZWUtGS3hGazhkSDNZM1BKTUdRNzVxdXI3Rm5UeVNMWXh0ZVZGdDAzdlhLYWIwc3NFb24wdjJGa09BZ2NVOEhuLVF6N2llcVpaNWljbUVfUXQ3NXNYVlpTTGxvZUdZQ1ZHdFNQR05jZC1qaTlFMk1ibVpGNV9sWHNTQVRMN2pKSVVXT000clFiOV9KOFdiakk5YnJ4UExydjgxRE4tXzJZUW4zeWl3bUVvdV9uZG5BQV93UGZ1dTI5TlhLN0plVGc3SFVpNm85YzVpTmlYWS13Um5KelA2ZlE5NjV0aDFGZUxNMDlVYmpId2t5YXVJTlRxbDUtanp1VXc5QQ?oc=5",
+      "time": "12/20 14:08"
     },
     {
-      "time": "12/18",
-      "tag": "匯市",
-      "title": "韓元連 2 日走升，收 1,338.1 韓元兌 1 美元",
-      "body": "歐洲與日本升息壓低美元，但進口商買匯與外資賣股限制韓元升幅。",
-      "src": "https://en.sedaily.com/economy/2026/12/18/won-closes-at-1338-as-euro-and-yen-strength-weakens-dollar",
-      "group": "原物料與匯市"
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "外派15年苦拚養家！他衝出年收243萬 退休前被妻問「1句話」崩潰了",
+      "body": "〔財經頻道／綜合報導〕不少人努力工作一輩子，希望趁退休前累積足夠財富。然而，日本一名58歲男性長年在外地工作，與妻子分隔兩地長達15年，期間累積約4000萬日圓（約新台幣809萬元）資產，年收入...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5678461",
+      "time": "12/20 14:05"
     },
     {
-      "time": "12/17",
-      "tag": "科技",
-      "title": "輝達單日大漲逾 10%，費半指數漲近 6%",
-      "body": "甲骨文財報優於預期、捷普預估 AI 營收成長 92%，帶動 AI 股脫離先前的升息與監管疑慮。",
-      "src": "https://koreatimes.co.kr/world/20261218/sp-500-nears-one-of-years-best-days-as-nvidia-other-ai-stocks-rally",
-      "group": "美國"
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "台股今年狂飆逼近5萬點大關後急殺 史上最大漲跌點紀錄接連改寫",
+      "body": "（中央社記者江明晏台北20日電）2026年台股走過史詩級多空震盪，受惠AI浪潮，指數一度飆高逼近5萬點，漲幅逾7成；但隨AI投資疑慮，指數急轉直下再反彈，接連創下史上單日最大漲跌點紀錄。台股18日收在38437點，較高點回檔逾2成，今年漲幅大幅回吐。",
+      "src": "https://www.cna.com.tw/news/afe/202612200070.aspx",
+      "time": "12/20 13:45"
     },
     {
-      "time": "12/17",
-      "tag": "財報",
-      "title": "美光財報優於預期，毛利率預估維持約 87%",
-      "body": "盤後一度下跌約 7%，市場認為記憶體循環高點已大致反映。",
-      "src": "https://pro.thestreet.com/stock-market-today/hammack-expects-a-few-more-hikes-in-2027-as-the-hawkish-tally-grows",
-      "group": "美國"
+      "tag": "工商時報",
+      "group": "台灣",
+      "title": "國泰世華銀行驚傳異常身份驗證簡訊、境外異常登入公司回應了- 金融",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5d05nZnlvVENaQkU2LWpuX3N1Zm9oOVFXWGJ5b0dhUTJnV3V3Z3M3S1BTVl9LaHVDZnJERU8zSHh6dU5TZ09BU3JXUHJwV1JRS3VySkJONGZRNFBZSjRN?oc=5",
+      "time": "12/20 13:12"
     },
     {
-      "time": "12/17",
-      "tag": "醫藥",
-      "title": "Moderna 癌症疫苗試驗結果亮眼，股價單日飆 24%",
-      "body": "默克同步上漲 2.2%，生技類股情緒回溫。",
-      "src": "https://koreatimes.co.kr/world/20261218/sp-500-nears-one-of-years-best-days-as-nvidia-other-ai-stocks-rally",
-      "group": "美國"
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "國泰世華證實網銀遭異常登入 部分身分驗證功能暫時關閉",
+      "body": "（中央社記者曾筠庭台北20日電）國泰世華銀行今天上午傳出資安異常，多名用戶在社群上反應大量收到非本人操作的身分驗證簡訊，甚至出現海外IP異常登入紀錄。國泰世華銀行證實，偵測到網路銀行及智能助理「阿發」服務出現外部異常嘗試行為，已立即啟動安全應變機制，外部嘗試登入皆以失敗告終，目前暫時關閉部分身分驗證功能。",
+      "src": "https://www.cna.com.tw/news/afe/202612200061.aspx",
+      "time": "12/20 12:51"
     },
     {
-      "time": "12/17",
-      "tag": "總經",
-      "title": "美國建照許可降至 2020 年 4 月以來最低",
-      "body": "亞特蘭大 Fed GDPNow 第四季預估降到 1.47%；但初領失業金僅 18.1 萬人，勞動市場仍緊。",
-      "src": "https://pro.thestreet.com/stock-market-today/hammack-expects-a-few-more-hikes-in-2027-as-the-hawkish-tally-grows",
-      "group": "美國"
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "Garmin台灣扛9成產值 整合自製是企業DNA不吃「低成本鴉片」【專訪】",
+      "body": "（中央社記者江明晏台北20日電）全球穿戴品牌Garmin在全球布局十多個製造據點，台灣卻掌握高達9成產值；繼台南擴廠後，Garmin近一年又在台中購地買廠，除因應新店寶高、林口廠區空間不足，也開發客製化檢測設備、供應全球工廠。",
+      "src": "https://www.cna.com.tw/news/afe/202612200035.aspx",
+      "time": "12/20 11:20"
     },
     {
-      "time": "12/17",
-      "tag": "台灣",
-      "title": "央行升息同時鬆綁房市管制，營建股 12/18 漲 2.5% 領漲",
-      "body": "取消第二戶貸款成數上限、第三戶以上放寬至 4 成，房市資金面轉鬆。",
-      "src": "https://ec.ltn.com.tw/article/paper/1782654",
-      "group": "台灣"
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "電動機車銷售不如預期 經部擬提高汰舊換購補助",
+      "body": "（中央社記者曾筠庭台北20日電）近年電動機車銷售表現不如預期，經濟部規劃116年至119年推動新一期電動機車補助計畫，除提高淘汰老舊燃油機車換購電動機車的補助金額，也將老舊電動機車汰換後換購新車納入補助範圍，並持續補助業者設置充換電設施及機車行低碳轉型，盼強化電動機車使用環境。",
+      "src": "https://www.cna.com.tw/news/afe/202612200024.aspx",
+      "time": "12/20 10:16"
     },
     {
-      "time": "12/17",
-      "tag": "台灣",
-      "title": "央行上修今年 GDP 成長至 13.05%，明年 7.08%",
-      "body": "CPI 今年預估 2.07%、明年 2.02%，央行稱為預防性升息。",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5675952",
-      "group": "台灣"
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "電動機車市場需求趨緩 114年產量產值雙雙年減逾4成",
+      "body": "（中央社記者曾筠庭台北20日電）從經濟部統計數據觀察，114年國內電動機車產業生產規模明顯縮減，產量部分約5.32萬輛，年減41.03%，產值則約32.18億元，年減41.78%。統計處表示，主要受到國內消費市場需求趨緩，部分車廠隨終端銷售狀況調整生產排程及備貨規模影響。",
+      "src": "https://www.cna.com.tw/news/afe/202612200023.aspx",
+      "time": "12/20 10:16"
     },
     {
-      "time": "12/17",
-      "tag": "台灣",
-      "title": "青安 3.0 利率升至 1.9%，房貸族月付金增加",
-      "body": "公股銀行不再吸收升息成本，利率連動中華郵政兩年期定儲。",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5676081",
-      "group": "台灣"
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "當資金湧向AI 台灣青年靠食品、美妝登富比世榜單",
+      "body": "（中央社記者張欣瑜舊金山19日專電）富比世日前公布2027「30歲以下30位傑出人士」榜單，多位具有台灣背景的青年創業者入選；他們並未投入熱門的AI領域，而是將台灣人熟悉的QQ口感融入鬆餅粉，或是從母親的奶茶配方汲取靈感，開拓美國市場。",
+      "src": "https://www.cna.com.tw/news/ahel/202612200020.aspx",
+      "time": "12/20 10:09"
     },
     {
-      "time": "12/17",
-      "tag": "財報",
-      "title": "Nike 上季營收衰退 11%，大中華區重挫 29%",
-      "body": "每股盈餘 0.37 美元，全年營收仍預估下滑高個位數百分比；12/18 股價跌 6.6%，約為 52 週高點的一半。",
-      "src": "https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss/",
-      "group": "美國"
+      "tag": "UDN",
+      "group": "台灣",
+      "title": "美媒：AIT電文點名這家台灣公司 涉逾2億美元輝達晶片走私",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YMkZ0LXh3SHhwRF9XVTBqQ2Rwa0Q3MWRnbEJZcGZOeDZ2TVlwOUZWeng0WlowemdTU2UyRld0NlIxeVJla3Rxamlqbkh3bWJD0gFWQVVfeXFMTkdaeFJPaG55ckRoMF9Na1VVTkNMLWoxa0Ztdy1xSjVvem94a0hhbHEwRV9xN3FySFFjRjBQM3dSZTVHczRtYnZVMktkSlBLdXYzMC1GQ1E?oc=5",
+      "time": "12/20 09:09"
     },
     {
-      "time": "12/17",
-      "tag": "美股",
-      "title": "Lennar 第四季大幅不如預期，股價創 2022 年以來收盤新低",
-      "body": "交屋量減少、售價降低；美國建照與單戶開工雙雙創 2020 年以來新低。",
-      "src": "https://pro.thestreet.com/stock-market-today/hammack-expects-a-few-more-hikes-in-2027-as-the-hawkish-tally-grows",
-      "group": "美國"
+      "tag": "ETtoday房產雲",
+      "group": "台灣",
+      "title": "房子賣不掉不降價 他批：建商等到金援、無殼族等到升息",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CUXplZ280enZtVXRBN2pkVVpERThTbXpLdmxJT2lwWkpIeTVmNzJFVVlXcGExd3BzQjRXd2xyb3dRQ191SWV1UlhmdlV5Z1nSAU5BVV95cUxNNWtRWVVjb1BpSURkSEJoMm1yWkpVN1RLSlFPR0RVYndZNHpPRWtjTk5rWWVvaDNvLW9DeHpzRk5yM0E4UmFMYVB1ek5SQkE?oc=5",
+      "time": "12/20 09:00"
     },
     {
-      "time": "12/16",
-      "tag": "亞股",
-      "title": "外資連 9 日賣超韓股，KOSPI 驚險守住 5,000 點",
-      "body": "外資單日賣超 8,713 億韓元；三星電子收 174,000 韓元、SK 海力士 118 萬韓元。",
-      "src": "https://koreatimes.co.kr/economy/20261216/kospi-narrowly-holds-5000-as-foreign-investors-extend-selling-streak",
-      "group": "國際"
+      "tag": "MarketWatch",
+      "group": "美國",
+      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+      "body": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+      "src": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+      "time": "12/20 07:00"
     },
     {
-      "time": "12/16",
-      "tag": "加密貨幣",
-      "title": "比特幣今年腰斬，避險資產形象受挫",
-      "body": "伊朗戰爭、關稅、升息與 AI 泡沫疑慮夾擊；12/18 約 47,200 美元，低於持有者平均成本 51,419 美元。",
-      "src": "https://news.bloombergtax.com/crypto/bitcoins-50-rout-in-2026-deals-blow-to-its-hedging-credentials",
-      "group": "原物料與匯市"
+      "tag": "MarketWatch",
+      "group": "美國",
+      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "body": "“He’s promised to pay me back in full by the end of March.”",
+      "src": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "time": "12/20 06:00"
     },
     {
-      "time": "12/16",
-      "tag": "原物料",
-      "title": "布蘭特原油今年漲逾 37%，彭博商品指數漲 13%",
-      "body": "同期彭博全球股票指數僅漲 0.5%，原物料是今年表現最好的資產之一。",
-      "src": "https://news.bloombergtax.com/crypto/bitcoins-50-rout-in-2026-deals-blow-to-its-hedging-credentials",
-      "group": "原物料與匯市"
+      "tag": "MarketWatch",
+      "group": "美國",
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "body": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+      "src": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "time": "12/20 06:00"
     },
     {
-      "time": "12/10",
-      "tag": "中國",
-      "title": "中國 1–11 月貿易總額年增 20.8%，11 月 PPI 年增 5.3%",
-      "body": "出口 4.01 兆美元、進口 2.91 兆美元；原油進口減少 13.7%，CPI 僅 0.6%。",
-      "src": "https://www.theasianbanker.com/updates-and-articles/politburo-puts-capital-market-stabilisation-into-2027-policy-framework-as-trade-and-factory-gate-prices-cool",
-      "group": "國際"
+      "tag": "CNBC",
+      "group": "美國",
+      "title": "Vance pitches populist message to divided young conservatives as 2028 race heats up",
+      "body": "Vance once again criticized the Republican establishment for cozying up to big business at the expense of everyday Americans.",
+      "src": "https://www.cnbc.com/2026/12/19/vance-young-conservatives.html",
+      "time": "12/20 05:56"
+    },
+    {
+      "tag": "紐約時報商業",
+      "group": "美國",
+      "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
+      "body": "The Marvel movie was on pace to collect $380 million in North America. “Dune: Part Three” was headed for a blockbuster $80 million debut of its own.",
+      "src": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
+      "time": "12/20 05:38"
+    },
+    {
+      "tag": "MarketWatch",
+      "group": "美國",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "body": "“I’m referring to banks and other institutions being cyber attacked.”",
+      "src": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "time": "12/20 05:30"
+    },
+    {
+      "tag": "MarketWatch",
+      "group": "美國",
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "body": "“I cannot get my head around spending.”",
+      "src": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "time": "12/20 04:15"
+    },
+    {
+      "tag": "MarketWatch",
+      "group": "美國",
+      "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
+      "body": "‘I left the jewelry box at my father’s house for personal reasons’",
+      "src": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+      "time": "12/20 04:00"
+    },
+    {
+      "tag": "MarketWatch",
+      "group": "美國",
+      "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+      "body": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+      "src": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+      "time": "12/20 03:31"
+    },
+    {
+      "tag": "紐約時報商業",
+      "group": "美國",
+      "title": "Holiday Catalogs Don’t Have Prices. Why?",
+      "body": "Retailers like Amazon and Target are printing QR codes rather than prices, making it difficult for shoppers to know whether they are getting a bargain.",
+      "src": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
+      "time": "12/20 03:20"
+    },
+    {
+      "tag": "MarketWatch",
+      "group": "美國",
+      "title": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
+      "body": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here’s why we’re returning to retro devices and analog everything.",
+      "src": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
+      "time": "12/19 23:13"
+    },
+    {
+      "tag": "CNBC",
+      "group": "美國",
+      "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+      "body": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
+      "src": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+      "time": "12/19 22:30"
+    },
+    {
+      "tag": "CNBC",
+      "group": "美國",
+      "title": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
+      "body": "\"Stabilization in an a abnormal and resilient market\" is the takeaway from the market this week, said Joe Terranova.",
+      "src": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html",
+      "time": "12/19 22:17"
+    },
+    {
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "今彩539第115306期 頭獎4注中獎",
+      "body": "（中央社台北19日電）今彩539第115306期開獎，中獎號碼11、28、39、35、20；派彩結果，頭獎4注中獎，每注獎金新台幣600萬元。",
+      "src": "https://www.cna.com.tw/news/ahel/202612190179.aspx",
+      "time": "12/19 22:03"
+    },
+    {
+      "tag": "紐約時報商業",
+      "group": "美國",
+      "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
+      "body": "The effects of the climate pattern will continue rippling through the economy well into the new year.",
+      "src": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
+      "time": "12/19 21:00"
+    },
+    {
+      "tag": "CNBC",
+      "group": "美國",
+      "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+      "body": "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.",
+      "src": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
+      "time": "12/19 21:00"
+    },
+    {
+      "tag": "Yahoo股市",
+      "group": "台灣",
+      "title": "智邦科技遭列美出口管制名單？竟與物流公司撞名 急發重訊澄清",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMiogNBVV95cUxPbDdQOWFWMm5xZEdTTGtjQlk1VnB1Q2ZsVGhia0drcGlTWmhBNHMyZWRZbFdtV1NjLVg2RHpPZURXSG1LQXpaSFA1SGpRTE9xTi1WZGtTcXNHYjZDYjRFcmRYaUw4bFVJZlNwNldhWW5qdjhLa2FqNjJFVjIydmgwVVRaRmU5QUZYaVV2bmtRVjhad1hFeWZmYkRDZk9mYmJaZU8wV3NUSVRRLTdUbENPODViWnUzT0NLbGZzSWcwYXlJel85bjczTTNRZHVvc1Zqa0dOUHNRcmtKcHh2VEEwdkNDNzIwcjBiaUR4Q1A5M0djU2dDcjJDZWExcWJLVTdjMkI3ZzljVEdnR3htaXBDVjQ3V3NIYjVlQU96Yy1mb1VZUndHVzFYWklvWUw2MzdPZWp5UXQ0UE9QYkJKbF9VOXh1N3VFcFlDeEZLWGZMUm9jZE1QOWpLNG1yNGRobHVLMFVHRkFxUmllOVlkN0JNeVJ3SG0ySkdKM1p3cGpmOExrN2pDRG13N3ZTWkJVZ0diczVaaHhvcU4tbF9NcDBmbHNR?oc=5",
+      "time": "12/19 20:59"
+    },
+    {
+      "tag": "CNBC",
+      "group": "美國",
+      "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+      "body": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
+      "src": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+      "time": "12/19 20:00"
+    },
+    {
+      "tag": "紐約時報商業",
+      "group": "美國",
+      "title": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
+      "body": "Screenings were selling out for the simultaneous release of two blockbusters, “Avengers: Doomsday” and “Dune: Part Three.”",
+      "src": "https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html",
+      "time": "12/19 18:02"
+    },
+    {
+      "tag": "紐約時報商業",
+      "group": "美國",
+      "title": "How Chinese 3-D Printers Helped Propel a Utah Couple’s Toy Company",
+      "body": "The figurines, called Wigglitz, were named collectible of the year. The company that makes them leads a long-awaited rise in low-cost 3-D print farms in the Un…",
+      "src": "https://www.nytimes.com/2026/12/19/business/toys-3-d-printers-wigglitz.html",
+      "time": "12/19 18:01"
+    },
+    {
+      "tag": "紐約時報商業",
+      "group": "美國",
+      "title": "Victoria’s Secret Is Moving Forward by Looking Back. Are Shoppers Buying It?",
+      "body": "Under Hillary Super, the lingerie brand is attempting a gymnastic feat: returning to its roots while disavowing them.",
+      "src": "https://www.nytimes.com/2026/12/19/business/victorias-secret-hillary-super-business-model.html",
+      "time": "12/19 18:00"
+    },
+    {
+      "tag": "三立新聞",
+      "group": "台灣",
+      "title": "快訊／國際油價持續震盪 中油「下週油價」最新宣布",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBoY1F2TE5LY3VRQWRQdk44aXdlcC1mbXB0M2YySTRxdjZxWFNFUnd3VU9MMXVDVXk1THV4Qko5MGJya0VFWlFwb9IBTEFVX3lxTFB6bVgyZ3l5ZEk0a1FPVXBxdkVWM242andoQ1lXMUxXMU15WUFUR2lUaWV5UVBlRjlXM1VNOHBQS2pPeWkxQTY5ZExoX0o?oc=5",
+      "time": "12/19 17:09"
+    },
+    {
+      "tag": "紐約時報商業",
+      "group": "美國",
+      "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
+      "body": "In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by “exception” in the oversight of…",
+      "src": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
+      "time": "12/19 11:21"
+    },
+    {
+      "tag": "中央社 CNA",
+      "group": "台灣",
+      "title": "輝達只租不賣防堵轉運 台廠與AI雲端業者影響一次看 | 產經",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fWGxhODRONmRRX0hScVd6XzJNRnA1YTJ3MzFkOUt1MXJzcTlSM0VLcWwtUm1Od2NWc0dYM1I4XzBJdlBBMklCNFh6d0ZraVVEN05BMm9sTm1aZTkwY2c?oc=5",
+      "time": "12/19 09:09"
+    },
+    {
+      "tag": "紐約時報商業",
+      "group": "美國",
+      "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
+      "body": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved …",
+      "src": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+      "time": "12/19 07:48"
+    },
+    {
+      "tag": "CNBC",
+      "group": "美國",
+      "title": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound",
+      "body": "The major averages benefited massively from a three-day recovery in the stock market late in the week.",
+      "src": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+      "time": "12/19 05:39"
+    },
+    {
+      "tag": "CNBC",
+      "group": "美國",
+      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+      "body": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+      "src": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+      "time": "12/19 05:26"
+    },
+    {
+      "tag": "BBC Business",
+      "group": "國際",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "body": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "src": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "time": "12/19 00:25"
+    },
+    {
+      "tag": "BBC Business",
+      "group": "國際",
+      "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+      "body": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+      "src": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+      "time": "12/18 20:20"
+    },
+    {
+      "tag": "BBC Business",
+      "group": "國際",
+      "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
+      "body": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+      "src": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+      "time": "12/18 18:28"
+    },
+    {
+      "tag": "BBC Business",
+      "group": "國際",
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "body": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+      "src": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "time": "12/18 16:12"
+    },
+    {
+      "tag": "BBC Business",
+      "group": "國際",
+      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+      "body": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+      "src": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+      "time": "12/18 15:48"
+    },
+    {
+      "tag": "BBC Business",
+      "group": "國際",
+      "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+      "body": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
+      "src": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+      "time": "12/18 08:42"
+    },
+    {
+      "tag": "BBC Business",
+      "group": "國際",
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "body": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+      "src": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "time": "12/18 08:02"
+    },
+    {
+      "tag": "BBC Business",
+      "group": "國際",
+      "title": "Why some cyclists run red lights - and what could stop them",
+      "body": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+      "src": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+      "time": "12/18 08:01"
     }
   ],
   "technical": [
@@ -3212,7 +3460,7 @@
     "https://living.taronews.tw/2026/12/18/1212873/",
     "https://www.cna.com.tw/news/afe/202612180287.aspx"
   ],
-  "newsUpdated": "2026-12-20 13:55（台北時間）",
+  "newsUpdated": "2026-12-20 16:06（台北時間）",
   "quotes": {
     "000001.SS": {
       "p": 3619.74,
@@ -6757,5 +7005,5 @@
       "t": 1797611422
     }
   },
-  "pricesUpdated": "2026-12-20 14:05（台北時間）"
+  "pricesUpdated": "2026-12-20 16:06（台北時間）"
 }
