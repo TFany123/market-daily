@@ -2,11 +2,11 @@
   {"name": "中央社財經", "group": "台灣", "url": "https://feeds.feedburner.com/rsscna/finance"},
   {"name": "自由財經", "group": "台灣", "url": "https://news.ltn.com.tw/rss/business.xml"},
   {"name": "Google 新聞財經", "group": "台灣", "url": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=zh-TW&gl=TW&ceid=TW:zh-Hant"},
-  {"name": "CNN Business", "group": "美國", "url": "http://rss.cnn.com/rss/money_latest.rss"},
   {"name": "CNBC", "group": "美國", "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"},
   {"name": "MarketWatch", "group": "美國", "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories"},
-  {"name": "Yahoo Finance", "group": "美國", "url": "https://finance.yahoo.com/news/rssindex"},
+  {"name": "華爾街日報市場", "group": "美國", "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"},
   {"name": "紐約時報商業", "group": "美國", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"},
   {"name": "BBC Business", "group": "國際", "url": "https://feeds.bbci.co.uk/news/business/rss.xml"},
-  {"name": "Nikkei Asia", "group": "國際", "url": "https://asia.nikkei.com/rss/feed/nar"}
+  {"name": "華爾街日報國際", "group": "國際", "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"},
+  {"name": "CNN Business", "group": "美國", "url": "https://rss.cnn.com/rss/money_news_international.rss"}
 ]
