@@ -173,11 +173,11 @@
   "fx": [
     {
       "pair": "美元 / 新台幣",
-      "value": 32.984,
+      "value": 32.983,
       "note": "升 1.5 分，週線連 3 黑",
       "src": "https://www.cna.com.tw/news/afe/202612180199.aspx",
       "sym": "TWD=X",
-      "chg": 0.0
+      "chg": -0.0
     },
     {
       "pair": "美元 / 日圓",
@@ -189,27 +189,27 @@
     },
     {
       "pair": "美元 / 韓元",
-      "value": 1342.14,
+      "value": 1332.78,
       "note": "韓元連 2 日走升",
       "src": "https://en.sedaily.com/economy/2026/12/18/won-closes-at-1338-as-euro-and-yen-strength-weakens-dollar",
       "sym": "KRW=X",
-      "chg": 0.69
+      "chg": -0.01
     },
     {
       "pair": "歐元 / 美元",
-      "value": 1.0716,
+      "value": 1.0704,
       "note": "趨勢偏弱，支撐 1.0663",
       "src": "https://nordfx.com/market-news/forex-cryptocurrency-forecast-december-21-25-2026",
       "sym": "EURUSD=X",
-      "chg": 0.15
+      "chg": 0.04
     },
     {
       "pair": "美元 / 人民幣",
-      "value": 6.6702,
+      "value": 6.6713,
       "note": "人行中間價約 6.70–6.72",
       "src": "https://www.newsquawk.com/headlines/pboc-set-usdcny-midpoint-at-67060-vs-exp-67015-prev-67087",
       "sym": "CNY=X",
-      "chg": 0.01
+      "chg": 0.03
     }
   ],
   "cpi": [
@@ -375,14 +375,162 @@
   ],
   "news": [
     {
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "黃仁勳拚酒出事！PwC美國執行長遭爆「喝超茫」 高層傻眼引審計疑慮",
+      "body": "〔財經頻道／綜合報導〕英國《金融時報》報導，輝達（NVIDIA）創辦人黃仁勳去年10月受邀出席資誠（PwC）美國合夥人年度會議，竟與資誠美國執行長格里格斯（Paul Griggs）在數百名同事面前豪飲...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5684217",
+      "time": "12/26 10:45"
+    },
+    {
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "黃金今年好慘！華爾街2027最新「目標價」一次看",
+      "body": "〔財經頻道／綜合報導〕黃金今年經歷劇烈震盪，面臨2013年以來最慘烈的年度跌勢，不過，華爾街卻看好金價明年強勢反彈。英國《金融時報》調查顯示，分析師預測，2027年底金價中位數將達每盎司4500...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5684202",
+      "time": "12/26 10:07"
+    },
+    {
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "台股下週開盤刺激了？台指期夜盤翻車 網兩極反應曝光",
+      "body": "〔財經頻道／綜合報導〕台股24日上漲逾700點，重新站回3萬8000點大關，但台指期夜盤卻急轉直下。盤中一度翻紅衝上38746點，卻因美國總統川普再釋晶片出口管制訊號，引發美股半導體賣壓，拖累台...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5684188",
+      "time": "12/26 09:43"
+    },
+    {
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "4大投顧高層展望2027年台股：慢牛走勢 5萬點不是夢",
+      "body": "（中央社記者曾仁凱台北26日電）2026年台股只剩最後4個交易日，展望2027年，包括統一投顧總經理廖婉婷、華南投顧董事長呂仁傑、群益投顧總經理范振鴻與兆豐投顧董事長留政鈺等多家投顧業高層，一致預期2027年台股走勢會慢下來，高點落在下半年；由於台股企業獲利成長可期，樂觀情境下指數挑戰5萬點不是夢。",
+      "src": "https://www.cna.com.tw/news/afe/202612260011.aspx",
+      "time": "12/26 08:57"
+    },
+    {
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "主管、員工認知兩樣情 研究揭多數Z世代批AI反增工作難度",
+      "body": "（中央社記者侯姿瑩華盛頓25日專電）人工智慧（AI）工具使用越來越普及，一項全球研究顯示，儘管Z世代以精通科技聞名，但在使用AI的企業中，58%的Z世代第一線員工計劃離職；高達73%的Z世代表示，AI讓工作更困難，然而，逾9成主管卻認為AI讓員工工作更輕鬆。",
+      "src": "https://www.cna.com.tw/news/aopl/202612260010.aspx",
+      "time": "12/26 08:44"
+    },
+    {
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "中國獵取台灣晶片技術 紐時揭間諜、人頭公司與走私手法",
+      "body": "美國「紐約時報」報導，中國為取得台灣先進半導體技術，逐漸將情報活動目標從軍事與政治領域擴大至晶片產業，透過吸收間諜、設立人頭公司挖角工程師，以及走私人工智慧（AI）晶片與伺服器等手段，試圖取...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5683930",
+      "time": "12/26 08:12"
+    },
+    {
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "日本5年砸754億開發深海稀土 力拚2031年度商業化",
+      "body": "為降低對中國稀土的依賴，日本政府加快開發南鳥島近海的深海稀土資源，力拚2031年度商業化生產，預計5年投入約3700億日圓（約新台幣754.3億元）。明年2月將展開50天海上試採作業，挑戰每...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5683964",
+      "time": "12/26 08:12"
+    },
+    {
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "資誠高層與黃仁勳在台上共飲威士忌 引發審計疑慮",
+      "body": "輝達（Nvidia）執行長黃仁勳爆出婚外情前不久，負責審計輝達財報的資誠會計師事務所（PwC）主管傳出在數百名同事前與黃仁勳暢飲威士忌，令輝達和資誠的關係受到檢視。 美國人工智慧（AI）晶...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5683994",
+      "time": "12/26 08:12"
+    },
+    {
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "俄媒：俄羅斯下月啟動遠東天然氣管線 擴大對中供氣",
+      "body": "俄媒報導，俄羅斯天然氣集團公司表示，將繼續擴大對中國的天然氣出口，預計下月啟動對中國的「遠東」天然氣輸送路線。 俄羅斯衛星通訊社今天報導，俄羅斯天然氣公司（Gazprom）總裁米勒（Ale...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5684069",
+      "time": "12/26 08:11"
+    },
+    {
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "中國證監會聯手多部門 強化國家隊穩市",
+      "body": "中國股市今天震盪走低，90檔個股跌停。中國證監會晚間發布，指近日中國證監會主席吳清帶隊分別赴中國央行、國務院國資委、金融監管總局，與央行行長潘功勝等人，就進一步完善資本市場穩市機制等進行交流...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5684103",
+      "time": "12/26 08:11"
+    },
+    {
+      "tag": "Yahoo股市",
+      "group": "台灣",
+      "title": "川普點頭簽晶片管制法案「相信中國會理解」 北京聖誕節打臉回嗆：損人害己、堅決反制",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMihARBVV95cUxOUkl1Ymx3d1Q4LXNxSUtxSUtCWFFOenFBQ3lzcUlHZXlIcDdRUmFVd25RbDM3dXZFVWNTTnlVSzVrUDlxdV80MHExMmNUTUdrWkJxSm56TWowMTIzRXc3LXEyZldScTd1cVA2YXlnY0xSUko3cWc2MVV5dFkyVGlFSlhuOGExMmdMQThRcUhGbk9uaFB3NkJIaFlISE93VnV0R0x1RzlycTByZlFxeXVvZFZtVWJkZ0hMeUVyaE93aWxwQWNUbDA3ZWY1M0g2R1lHWjlrRHVQeHlURXE3dFdJQ0xUZm9tTVo5d1U4a2RrNlUtTDlJQ3hxd2YxQTJMUFp1TTk2bk9KWFJrdUhTRG90QmtvSjhDUzdMTEJTQVNKS04tTUNwRHdZWE1xcVVmZUZVRkJPVk1QOUg0cUhiVFI2UzBCQlBmWHYxRTZ4d3Vkd2NrdzZGOHNtSEhJaEUxM3JnNnJBcC1uQnhPVzFoNVhGaVhuUFU1R29GVkVEcEpSajZwZmxhQy1ia2QydWl3VVlLb0RkODJBUFdNQ2wzZ2pfeDRucTctbzlZZEJsc0Q5NEhXTEJBRm9GbTFGNFRqbFUzeGFmemJMdHBjY1RhVkNTa3BwMzhfbHlmQmZ3ZE1QdFptRFVHdUZrd0hXaG1CWDg3VC1zdWlHN3RMb0taaUIwVkptanE?oc=5",
+      "time": "12/26 07:00"
+    },
+    {
       "tag": "華爾街日報國際",
       "group": "國際",
-      "title": "Finland Says It Shot Down a Russian Missile Violating NATO Airspace",
-      "body": "European leaders warn that even accidental incursions pose a grave risk of unintended escalation of the war in Ukraine.",
+      "title": "Finland Says Russia Has Violated Its Airspace a Second Time This Week",
+      "body": "Officials say a Russian military aircraft breached its skies on Friday, after a cruise missile was shot down earlier in the week.",
       "src": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews",
-      "time": "12/26 01:01",
+      "time": "12/26 06:58",
       "title_zh": "芬蘭表示，該國擊落了一枚侵犯北約領空的俄羅斯飛彈。",
       "body_zh": "歐洲領導人警告，即使是意外入侵，也可能導致烏克蘭戰爭意外升級的嚴重風險。"
+    },
+    {
+      "tag": "紐約時報商業",
+      "group": "美國",
+      "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+      "body": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
+      "src": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+      "time": "12/26 06:56",
+      "title_zh": "坐擁龐大天然氣儲藏的卡達正從美國進口天然氣",
+      "body_zh": "戰前，卡達幾乎所有海運天然氣都透過霍爾木茲海峽運輸。它被迫採取不同的策略。"
+    },
+    {
+      "tag": "紐約時報商業",
+      "group": "美國",
+      "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
+      "body": "Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
+      "src": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+      "time": "12/26 05:05",
+      "title_zh": "高昂的住房成本正促使多代同堂的居住方式興起",
+      "body_zh": "無論是父母為成年子女騰出空間，還是成年子女接納年邁的父母，高昂的住房成本正推動著多代同堂的生活方式。"
+    },
+    {
+      "tag": "MarketWatch",
+      "group": "美國",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "body": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "src": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "time": "12/26 04:30",
+      "title_zh": "「這讓我徹夜難眠」：流氓人工智慧代理商會掏空我的銀行帳戶和畢生積蓄嗎？",
+      "body_zh": "美國國家安全局警告稱，人工智慧的自我改進能力可能會壓倒當前的安全防禦。"
+    },
+    {
+      "tag": "MarketWatch",
+      "group": "美國",
+      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "body": "“Her employer does not offer any retirement plan.”",
+      "src": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "time": "12/26 04:12",
+      "title_zh": "我的女兒 39 歲，收入 115,000 美元，免租金居住，並有 30,000 美元用於退休。追趕還來得及嗎？",
+      "body_zh": "“她的雇主不提供任何退休計劃。”"
+    },
+    {
+      "tag": "MarketWatch",
+      "group": "美國",
+      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+      "body": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
+      "src": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+      "time": "12/26 03:15",
+      "title_zh": "我是一位不受歡迎的同事的秘密聖誕老人。我應該給他買一本 25 美元的《如何贏得朋友並影響他人》嗎？",
+      "body_zh": "“他所做的就是咕噥和呻吟，給人們側目和沈默的對待。”"
+    },
+    {
+      "tag": "MarketWatch",
+      "group": "美國",
+      "title": "Is it fair to ask a family member for a loan right before Christmas?",
+      "body": "“I participate in a 12-step program and enabling is something we don’t do.”",
+      "src": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "time": "12/26 02:33",
+      "title_zh": "在聖誕節前夕向家人借錢是否合理？",
+      "body_zh": "「我參加了一個 12 步驟計畫，而縱容是我們不會做的事情。」"
     },
     {
       "tag": "CNBC",
@@ -405,16 +553,6 @@
       "body_zh": "戰爭迫使阿拉伯聯合大公國和其他國家捍衛其新興的人工智慧基礎設施。現在，這些國家面臨著在取得……方面的政治轉變。"
     },
     {
-      "tag": "紐約時報商業",
-      "group": "美國",
-      "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
-      "body": "Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
-      "src": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
-      "time": "12/25 23:24",
-      "title_zh": "高昂的住房成本正促使多代同堂的居住方式興起",
-      "body_zh": "無論是父母為成年子女騰出空間，還是成年子女接納年邁的父母，高昂的住房成本正推動著多代同堂的生活方式。"
-    },
-    {
       "tag": "華爾街日報市場",
       "group": "美國",
       "title": "The Premium Card War Is Coming With a Steep Price Tag for American Express",
@@ -425,30 +563,12 @@
       "body_zh": "信用卡公司加大了對願意支付 500 美元或以上年費的客戶的吸引力度。"
     },
     {
-      "tag": "自由財經",
+      "tag": "Yahoo新聞",
       "group": "台灣",
-      "title": "美國升級AI晶片限制！北京用嘴巴救市 滬深300指數跌不停",
-      "body": "由於美總統川普表態將簽署國會通過的「現代化出口管制法案」（ECMA），衡量中國 A 股市場大型藍籌股整體表現的滬深300指數12月25日收黑，預計將成為2026年全球表現...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5684063",
-      "time": "12/25 22:50"
-    },
-    {
-      "tag": "自由財經",
-      "group": "台灣",
-      "title": "德國專家：與中國經濟脫鉤的陣痛 有利於歐洲正視依賴問題",
-      "body": "德國復興信貸銀行（KfW）首席經濟師舒馬赫（Dirk Schumacher）在接受報業聯盟《德國編輯部網路》（RND）訪問表示，歐洲應當動用懲罰性關稅等更強硬手段，來抵禦...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5684089",
-      "time": "12/25 22:31"
-    },
-    {
-      "tag": "MarketWatch",
-      "group": "美國",
-      "title": "Is it fair to ask a family member for a loan right before Christmas?",
-      "body": "“I participate in a 12-step program and enabling is something we don’t do.”",
-      "src": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-      "time": "12/25 22:30",
-      "title_zh": "在聖誕節前夕向家人借錢是否合理？",
-      "body_zh": "「我參加了一個 12 步驟計畫，而縱容是我們不會做的事情。」"
+      "title": "伊朗無人機裡驚現NVIDIA晶片",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRDY3QWFPcTM1ekxTNHprUVhoNElRd3hKUFl6QTAtSUk5MmplSFpmMXpwMXNkSmJtOFRGOTFMYkpWS3NRdHBSXzkyRGhoNVJTcEE4T1JqQ0JrcTNqcGVUSEZpYXRoS2ViWWZkMm9MTVc1aWpZM3NTZ1hUS3RBRk1JV0NyWnpDM1I4bmZ0Zm40U1FNaktscm1OcmdXRUlQSDdoM0JkaEFCZTFiZGFTTTZpeFFtZFNlNFg0WkRnalRSdWVENmlrYnppYTduanlvZUkwVmpr?oc=5",
+      "time": "12/25 23:07"
     },
     {
       "tag": "中央社財經",
@@ -483,12 +603,14 @@
       "time": "12/25 22:03"
     },
     {
-      "tag": "Yahoo股市",
-      "group": "台灣",
-      "title": "人形機器人、無人機、半導體3大題材加持！「汽車零組件廠」再獲美系外資點名減速機最快明年下半年放量",
-      "body": "",
-      "src": "https://news.google.com/rss/articles/CBMiygNBVV95cUxORDFlVmlnaWhFdzMwV3RBeEJ0cWROQnU4ZHZKb1hZZVVfQWw0eGlyVEt1djVHWVVKRENmUjV6M3JLUE5NZGhnN2N3YTR0a25KMTlGMUROVzhuS3R1cmlHX0tUOUhyUVRpRmFhWG90bkl6c0tTM05FcTNpLUV2a2lQa2g1aWVzU3hKMnJnWlM0dGNNaEplUmZQRW5WM1BZS0NlMmFjdERSLTBKUjBoTkdXTFFEM3MwNnhtSU96VnFhakcxYnBubk5yQjFaSzlyYVZ4VXc5aDJILVZlbDlGLWRvVG54NDU5LU9QSF83c194N1BDR1ljeXBuRWZNMlFlODFNeldMU3dHT3MzMnh2NGVqZlk0bTZ1c1VxaV9NX3FjZUxqaENkcmJscUEzbGVPRkRCaHJZZEkxQ3FMYWhuRFljMFRsTUtEMGwzLXp6ZklGNDNhVFdYY0tlMVpfcjk3MFctaDVCQ25mM3dBVV85SWQxVEh5bEZBYV9jMkxEY2lwaGxqQ3FzeE9hZkdaVmxhY2I0RVdOOVJhQ1JSdk1HUlJraGg1X3JUSFY1a2dfWGRFSDNuZVA1a2JsSkVUUFlnVnNhNjlfSG5KdDl1QQ?oc=5",
-      "time": "12/25 21:30"
+      "tag": "BBC Business",
+      "group": "國際",
+      "title": "China warns of global economic chaos over US chip law",
+      "body": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "src": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "time": "12/25 22:01",
+      "title_zh": "中國警告美國晶片法可能導致全球經濟混亂",
+      "body_zh": "川普承認，該立法「可能引發大規模貿易戰，甚至更糟」。"
     },
     {
       "tag": "MarketWatch",
@@ -499,14 +621,6 @@
       "time": "12/25 21:30",
       "title_zh": "「我不是華倫巴菲特」：我剛剛以 250 萬美元的價格出售了一處房產。我該如何取代每年15萬美元的租金收入？",
       "body_zh": "“除了社會安全保障之外，我沒有其他收入，我從 62 歲開始領取社會安全保障。”"
-    },
-    {
-      "tag": "鉅亨網",
-      "group": "台灣",
-      "title": "中國警告川普若簽法案「必將反制」！陸官媒稱美晶片管制將加速中國自主科技創新",
-      "body": "",
-      "src": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBT3U3Vjc0SGJoRzBvM3BwSkdEbzRlQUpIMGFpQ1pOS1JxQ2xOUUhDZjBOS09ORHVnbE1VZm1YdnVMalVldmFRQ2RWd0ZKY2M?oc=5",
-      "time": "12/25 21:15"
     },
     {
       "tag": "中央社財經",
@@ -531,24 +645,6 @@
       "body": "（中央社台北25日電）今彩539第115311期開獎，中獎號碼36、19、04、34、06。3星彩中獎號碼243，4星彩中獎號碼0477。",
       "src": "https://www.cna.com.tw/news/ahel/202612250229.aspx",
       "time": "12/25 20:43"
-    },
-    {
-      "tag": "自由財經",
-      "group": "台灣",
-      "title": "年薪151萬、月給4千孝親費！母認定單身就該多付出 48歲女心寒了",
-      "body": "〔財經頻道／綜合報導〕日本一名48歲單身女性，年薪高達750萬日圓（約台幣151.5萬），每月固定給78歲母親2萬日圓（約台幣4040元）孝親費，老家更換家電也會出錢。然而，母親認為哥哥已成家，...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5684023",
-      "time": "12/25 20:40"
-    },
-    {
-      "tag": "MarketWatch",
-      "group": "美國",
-      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-      "body": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
-      "src": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-      "time": "12/25 20:30",
-      "title_zh": "我是一位不受歡迎的同事的秘密聖誕老人。我應該給他買一本 25 美元的《如何贏得朋友並影響他人》嗎？",
-      "body_zh": "“他所做的就是咕噥和呻吟，給人們側目和沈默的對待。”"
     },
     {
       "tag": "華爾街日報國際",
@@ -581,14 +677,6 @@
       "body_zh": "盧卡·瓜達尼諾 (Luca Guadagnino) 的新電影講述了 OpenAI 的崛起，安德魯·加菲爾德 (Andrew Garfield) 飾演山姆·奧爾特曼 (Sam Altman)，影片中充滿了科技界的重量級人物。"
     },
     {
-      "tag": "中央社財經",
-      "group": "台灣",
-      "title": "龔明鑫：不擔心AI短期風雨 有廠商預定2030年後土地",
-      "body": "（中央社記者蘇思云台北25日電）經濟部長龔明鑫今天於節目表示，觀察9、10月台灣出口維持高成長，台灣2026年經濟成長率有可能達13.54%；AI實質發展不可逆，不擔心AI浪潮短期風風雨雨，現在部分高科技產業訂單能見度已看到2029年，也有廠商已預定2030年後的土地。",
-      "src": "https://www.cna.com.tw/news/afe/202612250222.aspx",
-      "time": "12/25 19:35"
-    },
-    {
       "tag": "MarketWatch",
       "group": "美國",
       "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
@@ -599,25 +687,9 @@
       "body_zh": "其他受歡迎的信件涉及社會安全的未來以及關於 8,000 美元意大利旅行的婚姻糾紛。"
     },
     {
-      "tag": "中央社財經",
-      "group": "台灣",
-      "title": "資誠高層與黃仁勳在台上共飲威士忌 引發審計疑慮",
-      "body": "（中央社紐約25日綜合外電報導）輝達（Nvidia）執行長黃仁勳爆出婚外情前不久，負責審計輝達財報的資誠會計師事務所（PwC）主管傳出在數百名同事前與黃仁勳暢飲威士忌，令輝達和資誠的關係受到檢視。",
-      "src": "https://www.cna.com.tw/news/aopl/202612250210.aspx",
-      "time": "12/25 18:54"
-    },
-    {
-      "tag": "自由財經",
-      "group": "台灣",
-      "title": "中國覬覦台灣晶片技術！紐時揭共諜盯上台積電 檢方憂產業鏈遭「複製貼上」",
-      "body": "〔財經頻道／綜合報導〕《紐約時報》25日報導，中國透過間諜滲透、人頭公司挖角及晶片走私等3大手法，企圖獵取台灣先進半導體技術。一名負責吸收台灣軍官的中國間諜，還奉命招募半導體工程師，鎖定目標正是...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5683962",
-      "time": "12/25 18:43"
-    },
-    {
       "tag": "華爾街日報市場",
       "group": "美國",
-      "title": "This Year’s Market Swings Were So Wild That Even Weatherproof Hedge Funds Were Hit",
+      "title": "How Hedge Funds Built to Be Weatherproof Got Hit in the Market’s AI Storms",
       "body": "Multimanager funds including Balyasny, Hudson Bay and Walleye were caught off guard in 2026 but tell investors they are responding.",
       "src": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
       "time": "12/25 18:30",
@@ -625,20 +697,12 @@
       "body_zh": "包括 Balyasny、Hudson Bay 和 Walleye 在內的多管理人基金在 2026 年措手不及，但向投資人表示他們正在應對。"
     },
     {
-      "tag": "自由財經",
+      "tag": "工商時報",
       "group": "台灣",
-      "title": "北京不給現金了？瑙埃羅與台斷交快滿3年 中國直接金援竟掛「零」",
-      "body": "〔財經頻道／綜合報導〕太平洋島國瑙埃羅（舊稱諾魯）與台斷交將滿3年，官方財政文件顯示，瑙埃羅2026至2027財政年度（2026年7月至2027年6月）的中國直接金援預算，從前一年度原訂的300...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5683914",
-      "time": "12/25 18:17"
-    },
-    {
-      "tag": "自由財經",
-      "group": "台灣",
-      "title": "台積電、ASML都上榜！外媒點名「買這5檔」未來5年讓你致富 避險基金狂掃貨",
-      "body": "〔財經頻道／綜合報導〕隨著AI應用逐漸普及，雲端運算、先進製程、半導體設備，甚至醫療製藥產業，都有機會搭上這波成長列車。美國投資媒體《Insider Monkey》根據華爾街分析師預測及避險基金...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5683927",
-      "time": "12/25 18:11"
+      "title": "女股神12月兩度加碼＋外資調高目標價台積電後市看俏- 國際",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14c2xFZ0dTTGdnYW50cXowQjNMbS1fYlg3TFdUcjlmeFlNNzAySVNuSFpQWkhLTERIQ3FnbTJIQkZnNGU5YnR1akkwTVZlcGNXeUl2NE9kUnJaUlIySjI0?oc=5",
+      "time": "12/25 18:10"
     },
     {
       "tag": "MarketWatch",
@@ -673,16 +737,6 @@
     {
       "tag": "紐約時報商業",
       "group": "美國",
-      "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
-      "body": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
-      "src": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
-      "time": "12/25 18:00",
-      "title_zh": "坐擁龐大天然氣儲藏的卡達正從美國進口天然氣",
-      "body_zh": "戰前，卡達幾乎所有海運天然氣都透過霍爾木茲海峽運輸。它被迫採取不同的策略。"
-    },
-    {
-      "tag": "紐約時報商業",
-      "group": "美國",
       "title": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas.",
       "body": "From creative gift ideas to perfectly timed deliveries, it got many things right. But even the agent, from the start-up Instinct, recommends keeping credit car…",
       "src": "https://www.nytimes.com/2026/12/25/business/ai-agent-christmas-shopping.html",
@@ -691,46 +745,12 @@
       "body_zh": "從創意禮品創意到準時送達，它在許多方面都做到了正確。但即使是新創公司 Instinct 的代理人也建議保留信用卡…"
     },
     {
-      "tag": "自由財經",
-      "group": "台灣",
-      "title": "美國出口管制發威！中國宇量昇缺核心零組件 僅生產5台DUV",
-      "body": "《朝鮮日報》報導，由於無法及時獲得透鏡和影像感測器等核心零組件，中國主要的半導體設備廠商上海宇量昇科技，今年生產的浸潤式深紫外光（DUV）微影機只有5台。 根據半導體...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5683862",
-      "time": "12/25 17:03"
-    },
-    {
-      "tag": "自由財經",
-      "group": "台灣",
-      "title": "省吃儉用拚到2200萬！54歲單身漢喊人生好空虛後悔了",
-      "body": "〔財經頻道／綜合報導〕省吃儉用半輩子，好不容易成為有錢人，卻發現人生並不快樂！日本一名54歲單身上班族，靠著長年節儉及投資理財，累積1.1億日圓（約台幣2222萬）金融資產，卻仍住在屋齡38年的...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5683854",
-      "time": "12/25 16:53"
-    },
-    {
       "tag": "Yahoo股市",
       "group": "台灣",
-      "title": "「這檔」砷化鎵大廠獲利暴增130%！再砸41億蓋新廠 明年瞄準兩大市場",
+      "title": "台股有夠震還能狂賺75.7%！14檔基金、ETF報酬率破5成 半導體ETF霸榜",
       "body": "",
-      "src": "https://news.google.com/rss/articles/CBMikgNBVV95cUxQWWx1dWJRblNBWjBGbkJRWGdQREotakhVcUl1QkkyV3JDRGlYTHdQOExpaUEyN1NjYjlBUnFobGMzNVA2aE5rWjBtc2NxbVRGdl85RUdWVGtjTTNjVjkyNnBRUUg0NHZmWmFyV2JNeU41Q0c1OVVVRDNMZFpoOWdocHYwVmgyLWN3ZTNnT1VNODVnaHpIVTRJQVF6MmN1VWJDTVUzRjQyM0VyUkZPTWJRcHRKd19ZcFl6ak1zd01HUGQ3S24xNU1vYktORGpPR2YzU2N1eTdTU1VRbV9jZ21Ud2dRdVdFTzRYangxRzl4TFhEVEVWZ2tkLURjemFNTXozcGljWkJ6cXBxVWpjQWV2SmdqMGVpVkFFSHhVZjFZY1RYM1R0dktmMWxtcjUxMk9VUFloV1NodS05VDBvajFMUEd4cEttZF9TeVJHVzM2U05hRzdJTzlVYW9HOF8za3RmSG50SGhMZHdudGxxMjRGM3RSbTY3OEZaeVA0X29LV1kxQ0dfMkV4X2YzOUE1Qm5zRVE?oc=5",
-      "time": "12/25 16:44"
-    },
-    {
-      "tag": "CNBC",
-      "group": "美國",
-      "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
-      "body": "The top Democrats in the US House of Representatives and the Senate spoke on Thursday to new Israeli Prime Minister Gadi Eisenkot.",
-      "src": "https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html",
-      "time": "12/25 13:49",
-      "title_zh": "以色列總理艾森科特與民主黨高層傑弗里斯和舒默通話以重置關係",
-      "body_zh": "美國眾議院和參議院民主黨高層週四與以色列新總理加迪·艾森科特發表演說。"
-    },
-    {
-      "tag": "鉅亨網",
-      "group": "台灣",
-      "title": "華爾街對2027年美股展望分歧大！標普500最高看9000點、AI泡沫與Fed利率成最大變數",
-      "body": "",
-      "src": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16bFNrZVhpREM4MHFMMXpNbUhGeWlBLXRRdEhSMVF0cEVuUllmZXY4cXhvcVVZeWJDektBcG1IU1RGeFJtV091bzlEMVAwVVE?oc=5",
-      "time": "12/25 13:10"
+      "src": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxOQVBGbUVZaHFmZFF5SUxZSC1FM0Q5YjdiVmZQTVZLRjVkVWhDV0lTR0l0bmk0STRMM05FTW82bXBxcjlFazQ2blhQVE43WUQydnNfTkNKUks3c2Y1OVp6YUdNYWwwdXpjY29pQXJaTHptaVdZZkZHQldZU2tkMW9raFNBc09vb3FMZGpqQmJMQ1lXS3hwLW9IUDduQU5nOXktcHNTMGlfN2t2UjlieXRUdU5nUDdhMFFKVVJXSTBrNUVNLU1rbnNoM3E1ajQxS2tlYXYtTDdJQUtibzZOSkF1SGNnM3o4MmxYTzduS040Tk9LT3NsaHhaUG5VMy1zalgyUGpQYmIwV1A5NFpHbXNhb1ZsVTd5RnoyY3JSam1meUc1MnFwSkRmRzg1azJHcWJDS1lvZHJfN3N2U1dlNGx2RXV6MUVMMkpJa29ubnAzVFZsakhMZnpnRm9wdGZWSUxMQ3E0b3VmNGN0dFk4MXdyRU1TeUtXWU1U?oc=5",
+      "time": "12/25 12:37"
     },
     {
       "tag": "華爾街日報國際",
@@ -751,22 +771,6 @@
       "time": "12/25 10:00",
       "title_zh": "在國外與美國作戰的同時，伊朗在國內對異議人士發動了無情的戰爭",
       "body_zh": "德黑蘭利用公開絞刑、威脅和逼供來鎮壓反對派並防止再次發生起義。"
-    },
-    {
-      "tag": "中央社 CNA",
-      "group": "台灣",
-      "title": "紐時：美超微是輝達最老盟友如今疑成晶片走私中國後門| 國際",
-      "body": "",
-      "src": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45MXpvZFRNUTVpTUQwb2taaGt4Wm5IbzNqeWtoM0VVWlM1OGVWdmlnakM5WGZseXNQUXEtWm95TDFQSWMtX0Q5d2dKcWxySldoTmpreWd3RnUzOTQzSnRn?oc=5",
-      "time": "12/25 09:52"
-    },
-    {
-      "tag": "Yahoo股市",
-      "group": "台灣",
-      "title": "台股反彈768點還沒安全？陳昆仁曝「止跌3訊號」：不能只靠台積電",
-      "body": "",
-      "src": "https://news.google.com/rss/articles/CBMihANBVV95cUxNNDNCaGM0R0dRZmhmTWVRNnBfVjdUSTdxdUgxSjM4cVJ6TTRGaDFwTk5pd01paWlKUXB2djBvODFneTl3eWc4NGpTSlEwRlc1S1lYRno5N3h5YWd6Ym5MRVNUbzB3a3c0cDNWQUFjd1gydUJyajhYSjNjWFBEUjlTUTJuTkgzRGF4c0J6UUNISUVfWU5EZml4bkZOQ284TktnSnVTWTFja09lTHVSVHRMNVl6VmlHMXdwQ3Z0akFpS0pNZFQyOFNnUElEUElKdG9KUUhCNGQ0ODR1ZEZ6aWU3bmhqTFVGeTd4OWlzOE10dTRFM2VNa2VQU3BiMmlNejFmSkU0aDk0U2drak42a2Z4eUlfenhGa282eDYwUGlCQkVNc2FaaGIzZzlZS0hraFZpRnN0bmJyWmtDOHItcVhVelBZUnpGX3RZTDh5UUZLSDZaZExDTkJQM0E1U2xCUFo1eGtBTi14dGNPOENyMVc0WkNsZHBMSzhMNTg4LWFzWUxnVENm?oc=5",
-      "time": "12/25 09:42"
     },
     {
       "tag": "華爾街日報國際",
@@ -797,6 +801,22 @@
       "body_zh": "這次撤資正值民主黨準備調查阿聯酋對川普世界自由金融公司的投資以及隨後的美國政策決定。"
     },
     {
+      "tag": "Yahoo新聞",
+      "group": "台灣",
+      "title": "台股千點殺盤不怕？杜金龍曝明年佈局計畫 點名砍欣興、只留3檔核心股",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMitANBVV95cUxNM01NUWNtRkN4UUs3Mko4LW1CQXpWbXJ6UldSNm9hNmxxM0tVOUpEeDhySUEyMTZUS2NUdkozaHVqNmxoMW8zcElPNWN5ZmZBaVgyanpiTzJxT2JrQm1rN1ZoWDRKZ253ZG9vaEE4ak1RaVRVVmxzN3c0ZEZKckNyckh1N0o1RVhWZFd1b0ZINm5XV3R6d0E5QXh4RFV4d2t0Xy01NnJMT1dSRUtBVC1PTFNtSVdveWFPYjhtNjhnWjV2MHlheDhpU2JTUFdoU3Rmd2RJUmdiREhEWGFiN1Q3a21mTzJJeUhwVDQ1MjZPNGVlNkVZWnlJdV81SjVBQ292MFpfbFZBVVpUQWRwaDZDSF9OTHl5ZjhhQXZjQlFwRmhYcHpoeGdxWV8tamEycUlVNEJYQUwzLTRJaTdnQk45UElmektiVGdNbzJWZUJwbEdNVjJOZWd5NDdhOEVRcnY3MUF3Y0VHWTIzUHpTYXhpYUZkX2ZUOHlFU2ZtTHctX1JVZ2htMm9MemVvMFNXX25fMnVndE5tV2hObHJXY21DblpQTHJWRWswWXlLZ2hfeUExY0Fh?oc=5",
+      "time": "12/25 08:11"
+    },
+    {
+      "tag": "Yahoo股市",
+      "group": "台灣",
+      "title": "多空交戰後賣壓湧現！台指期夜盤由紅翻黑 3萬8再失守",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPdkhZd25fWGprUThWTEdQU0pPdjN5djN0WUN3RHBlVk1Nd3F3QmdnNnQxaTJUenpfMkg2WkEwcUhJakZKNzBqMGp2NVBFc0lCNktkYnFoNkdDWkhhYnNRQTVJYXVVZmJuTFlreW1oYUZBc1hYSlFQLWRZVklIMXdqeEg0ZzRUZXVOcXFOT1NybWc0bm5VbnNsdXNWZHo4a2VLVFJjaU9CM09kRFpDQXNXQksydXh6N1JUOU9zalhIMXNoT0FFYUVFYmJOSm13eWgtZmFLNWZHalVtZi1EUFQ3Tk9LdDl0a2NGYTRFM290TnhsaG51M21tTmwyMTBuazk5TDhwLVR5UWpYNTJXdkU0aGFfOWRQWi01enplVU1rbVg0LUhsSzBTSjRoR1dKblZaVUpscEZacjN4b082WjlWVEJGU3Npcjk2V0pUWlhtcV8yRnlaeDdkMXVDaDFEVXV6Q0djSkJjZ0U?oc=5",
+      "time": "12/25 06:40"
+    },
+    {
       "tag": "CNBC",
       "group": "美國",
       "title": "Business is booming in the year-round Christmas town",
@@ -815,26 +835,6 @@
       "time": "12/25 05:03",
       "title_zh": "深入了解 OpenAI 人工智慧代理的病毒式婚禮：“這些都是外星人的思想”",
       "body_zh": "OpenAI 發布了最近一集的全面細節和藝術作品，其中高級人工智慧特工彼此結婚，其中包括 71 個戒指和留下來的懇求…"
-    },
-    {
-      "tag": "MarketWatch",
-      "group": "美國",
-      "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
-      "body": "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.",
-      "src": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
-      "time": "12/25 05:00",
-      "title_zh": "聖誕節股市開市嗎？郵局會送郵件嗎？",
-      "body_zh": "12 月 25 日星期五，許多地方將因假期而關閉。以下是金融市場、銀行和郵件遞送將受到的影響。"
-    },
-    {
-      "tag": "MarketWatch",
-      "group": "美國",
-      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-      "body": "“If they can afford a $1,000 dog, they don’t need my help.”",
-      "src": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-      "time": "12/25 04:30",
-      "title_zh": "我為我的侄子在 529 計劃中投入了 5,000 美元——然後他的母親收養了一隻價值 1,000 美元的狗。我要報復嗎？",
-      "body_zh": "“如果他們買得起 1,000 美元的狗，他們就不需要我的幫助。”"
     },
     {
       "tag": "BBC Business",
@@ -3572,12 +3572,12 @@
     "https://living.taronews.tw/2026/12/18/1212873/",
     "https://www.cna.com.tw/news/afe/202612180287.aspx"
   ],
-  "newsUpdated": "2026-12-26 01:39（台北時間）",
+  "newsUpdated": "2026-12-26 10:55（台北時間）",
   "quotes": {
     "000001.SS": {
       "p": 3557.737,
       "c": -0.72,
-      "w": -1.61,
+      "w": -1.71,
       "v": 4266460232,
       "av": 472935,
       "hi": 4258.863,
@@ -3588,7 +3588,7 @@
     "000063.SZ": {
       "p": 26.91,
       "c": -2.46,
-      "w": -2.18,
+      "w": -2.75,
       "v": 36128628,
       "av": 57112164,
       "hi": 43.0,
@@ -3621,7 +3621,7 @@
     "000333.SZ": {
       "p": 95.7,
       "c": 1.46,
-      "w": 3.43,
+      "w": 2.57,
       "v": 19739818,
       "av": 29008756,
       "hi": 96.6,
@@ -3632,7 +3632,7 @@
     "000538.SZ": {
       "p": 58.54,
       "c": 1.49,
-      "w": 2.34,
+      "w": 1.26,
       "v": 8801135,
       "av": 10597636,
       "hi": 59.74,
@@ -3643,7 +3643,7 @@
     "000651.SZ": {
       "p": 39.58,
       "c": 1.18,
-      "w": 0.89,
+      "w": 0.03,
       "v": 36829951,
       "av": 42779488,
       "hi": 42.48,
@@ -3676,7 +3676,7 @@
     "000858.SZ": {
       "p": 75.68,
       "c": -0.09,
-      "w": -0.39,
+      "w": -0.62,
       "v": 12699192,
       "av": 28249782,
       "hi": 110.78,
@@ -3687,7 +3687,7 @@
     "002415.SZ": {
       "p": 36.76,
       "c": 0.88,
-      "w": 3.49,
+      "w": 2.83,
       "v": 34506304,
       "av": 44035278,
       "hi": 39.18,
@@ -4226,7 +4226,7 @@
     "1605.T": {
       "p": 3386.0,
       "c": 0.18,
-      "w": 5.22,
+      "w": 4.12,
       "v": 1773600,
       "av": 4138215,
       "hi": 4955.0,
@@ -4721,7 +4721,7 @@
     "2914.T": {
       "p": 6143.0,
       "c": 1.52,
-      "w": 3.07,
+      "w": 3.24,
       "v": 4632800,
       "av": 5690335,
       "hi": 7769.0,
@@ -4743,7 +4743,7 @@
     "300750.SZ": {
       "p": 206.4,
       "c": -0.01,
-      "w": -0.16,
+      "w": 0.54,
       "v": 24143828,
       "av": 44458402,
       "hi": 468.75,
@@ -4754,7 +4754,7 @@
     "300760.SZ": {
       "p": 182.08,
       "c": 0.4,
-      "w": 0.24,
+      "w": -0.01,
       "v": 4044602,
       "av": 8316473,
       "hi": 214.12,
@@ -4820,7 +4820,7 @@
     "3382.T": {
       "p": 2265.0,
       "c": 0.22,
-      "w": 4.38,
+      "w": 3.47,
       "v": 2495400,
       "av": 8443590,
       "hi": 2417.0,
@@ -4831,7 +4831,7 @@
     "3407.T": {
       "p": 1621.5,
       "c": 0.15,
-      "w": 2.11,
+      "w": 0.71,
       "v": 1932800,
       "av": 4768280,
       "hi": 1906.0,
@@ -4875,7 +4875,7 @@
     "399001.SZ": {
       "p": 10310.053,
       "c": -1.6,
-      "w": -4.65,
+      "w": -3.85,
       "v": 1606207826,
       "av": 1802430,
       "hi": 16374.02,
@@ -4886,7 +4886,7 @@
     "4063.T": {
       "p": 5483.0,
       "c": -0.53,
-      "w": -1.9,
+      "w": -2.75,
       "v": 1886200,
       "av": 5641765,
       "hi": 7930.0,
@@ -4919,7 +4919,7 @@
     "4452.T": {
       "p": 4099.0,
       "c": 0.61,
-      "w": 0.29,
+      "w": -0.44,
       "v": 1161000,
       "av": 2941505,
       "hi": 4262.0,
@@ -4930,7 +4930,7 @@
     "4502.T": {
       "p": 6962.0,
       "c": -0.8,
-      "w": 2.38,
+      "w": 2.58,
       "v": 1407700,
       "av": 5222515,
       "hi": 7499.0,
@@ -4941,7 +4941,7 @@
     "4503.T": {
       "p": 2691.5,
       "c": 0.32,
-      "w": 2.14,
+      "w": 0.49,
       "v": 1503400,
       "av": 7206065,
       "hi": 3035.0,
@@ -4952,7 +4952,7 @@
     "4507.T": {
       "p": 3321.0,
       "c": 0.3,
-      "w": 3.43,
+      "w": 2.66,
       "v": 897600,
       "av": 3254730,
       "hi": 3758.0,
@@ -4963,7 +4963,7 @@
     "4519.T": {
       "p": 7273.0,
       "c": 0.0,
-      "w": 3.28,
+      "w": 2.54,
       "v": 635600,
       "av": 2295315,
       "hi": 10700.0,
@@ -4974,7 +4974,7 @@
     "4523.T": {
       "p": 5213.0,
       "c": -0.52,
-      "w": -0.1,
+      "w": -0.38,
       "v": 452100,
       "av": 1123465,
       "hi": 5728.0,
@@ -4985,7 +4985,7 @@
     "4543.T": {
       "p": 2777.5,
       "c": 1.42,
-      "w": 9.16,
+      "w": 7.97,
       "v": 3149000,
       "av": 5574865,
       "hi": 2787.5,
@@ -4996,7 +4996,7 @@
     "4568.T": {
       "p": 3025.0,
       "c": -1.21,
-      "w": 5.55,
+      "w": 1.68,
       "v": 3011900,
       "av": 6404455,
       "hi": 3625.0,
@@ -5007,7 +5007,7 @@
     "4578.T": {
       "p": 12280.0,
       "c": 0.24,
-      "w": 1.15,
+      "w": 0.99,
       "v": 375000,
       "av": 1099240,
       "hi": 13630.0,
@@ -5040,7 +5040,7 @@
     "5020.T": {
       "p": 1221.0,
       "c": 0.08,
-      "w": 6.27,
+      "w": 3.96,
       "v": 4347800,
       "av": 9207985,
       "hi": 1552.5,
@@ -5051,7 +5051,7 @@
     "5401.T": {
       "p": 712.1,
       "c": 0.86,
-      "w": 6.71,
+      "w": 5.7,
       "v": 25288200,
       "av": 25415300,
       "hi": 718.5,
@@ -5062,7 +5062,7 @@
     "5411.T": {
       "p": 1923.5,
       "c": 0.5,
-      "w": 8.06,
+      "w": 7.55,
       "v": 2417400,
       "av": 3488705,
       "hi": 2359.0,
@@ -5073,7 +5073,7 @@
     "5713.T": {
       "p": 6149.0,
       "c": 0.0,
-      "w": -0.66,
+      "w": -0.15,
       "v": 950200,
       "av": 2520440,
       "hi": 13300.0,
@@ -5084,7 +5084,7 @@
     "600019.SS": {
       "p": 5.85,
       "c": -0.51,
-      "w": -3.47,
+      "w": -3.15,
       "v": 97867275,
       "av": 81712923,
       "hi": 7.54,
@@ -5095,7 +5095,7 @@
     "600028.SS": {
       "p": 5.82,
       "c": 1.22,
-      "w": 3.93,
+      "w": 2.65,
       "v": 125462951,
       "av": 212597093,
       "hi": 8.11,
@@ -5106,7 +5106,7 @@
     "600030.SS": {
       "p": 25.38,
       "c": 1.16,
-      "w": 0.75,
+      "w": 0.91,
       "v": 80717027,
       "av": 72765670,
       "hi": 30.25,
@@ -5117,7 +5117,7 @@
     "600036.SS": {
       "p": 44.09,
       "c": 0.66,
-      "w": 4.38,
+      "w": 3.06,
       "v": 77128858,
       "av": 91959582,
       "hi": 44.25,
@@ -5128,7 +5128,7 @@
     "600276.SS": {
       "p": 43.22,
       "c": -1.5,
-      "w": -5.12,
+      "w": -5.22,
       "v": 34842933,
       "av": 43806040,
       "hi": 65.83,
@@ -5139,7 +5139,7 @@
     "600309.SS": {
       "p": 66.65,
       "c": -0.33,
-      "w": -2.96,
+      "w": -3.41,
       "v": 13941605,
       "av": 21093148,
       "hi": 97.0,
@@ -5150,7 +5150,7 @@
     "600519.SS": {
       "p": 1531.49,
       "c": 0.31,
-      "w": 1.29,
+      "w": 0.99,
       "v": 2068055,
       "av": 3572456,
       "hi": 1568.0,
@@ -5161,7 +5161,7 @@
     "600887.SS": {
       "p": 34.16,
       "c": 1.22,
-      "w": 2.34,
+      "w": 0.77,
       "v": 41372100,
       "av": 64145501,
       "hi": 35.43,
@@ -5172,7 +5172,7 @@
     "600900.SS": {
       "p": 30.91,
       "c": -0.03,
-      "w": 1.78,
+      "w": 1.54,
       "v": 62525909,
       "av": 114392783,
       "hi": 32.25,
@@ -5183,7 +5183,7 @@
     "601088.SS": {
       "p": 51.63,
       "c": 0.51,
-      "w": 2.85,
+      "w": 1.26,
       "v": 16315903,
       "av": 33258324,
       "hi": 53.0,
@@ -5194,7 +5194,7 @@
     "601166.SS": {
       "p": 19.89,
       "c": 0.61,
-      "w": 3.27,
+      "w": 2.95,
       "v": 57200744,
       "av": 93377469,
       "hi": 21.58,
@@ -5205,7 +5205,7 @@
     "601288.SS": {
       "p": 7.69,
       "c": 2.12,
-      "w": 5.05,
+      "w": 4.2,
       "v": 286962631,
       "av": 352194364,
       "hi": 8.06,
@@ -5216,7 +5216,7 @@
     "601318.SS": {
       "p": 54.93,
       "c": 1.16,
-      "w": 2.75,
+      "w": 2.31,
       "v": 44600703,
       "av": 52849597,
       "hi": 74.88,
@@ -5227,7 +5227,7 @@
     "601398.SS": {
       "p": 8.96,
       "c": 1.47,
-      "w": 3.11,
+      "w": 2.63,
       "v": 388141827,
       "av": 394848109,
       "hi": 9.49,
@@ -5238,7 +5238,7 @@
     "601600.SS": {
       "p": 7.5,
       "c": -1.05,
-      "w": -3.6,
+      "w": -4.34,
       "v": 89663319,
       "av": 128960983,
       "hi": 15.85,
@@ -5249,7 +5249,7 @@
     "601628.SS": {
       "p": 34.7,
       "c": 1.11,
-      "w": 0.81,
+      "w": 0.58,
       "v": 14763395,
       "av": 16187958,
       "hi": 51.92,
@@ -5260,7 +5260,7 @@
     "601857.SS": {
       "p": 12.66,
       "c": 1.2,
-      "w": 4.63,
+      "w": 2.68,
       "v": 63291605,
       "av": 122665950,
       "hi": 14.07,
@@ -5271,7 +5271,7 @@
     "601899.SS": {
       "p": 24.86,
       "c": -0.8,
-      "w": -1.54,
+      "w": -0.72,
       "v": 73313928,
       "av": 181919196,
       "hi": 44.94,
@@ -5282,7 +5282,7 @@
     "601939.SS": {
       "p": 11.71,
       "c": 0.95,
-      "w": 2.54,
+      "w": 1.39,
       "v": 160810903,
       "av": 168458342,
       "hi": 12.78,
@@ -5293,7 +5293,7 @@
     "601988.SS": {
       "p": 6.98,
       "c": 1.45,
-      "w": 3.25,
+      "w": 2.05,
       "v": 281846805,
       "av": 263436855,
       "hi": 7.57,
@@ -5304,7 +5304,7 @@
     "603259.SS": {
       "p": 154.5,
       "c": -1.5,
-      "w": 2.52,
+      "w": 0.65,
       "v": 12397245,
       "av": 28505302,
       "hi": 173.6,
@@ -5315,7 +5315,7 @@
     "603993.SS": {
       "p": 12.3,
       "c": -1.76,
-      "w": -1.6,
+      "w": -1.84,
       "v": 77071394,
       "av": 137833446,
       "hi": 28.78,
@@ -5326,7 +5326,7 @@
     "6098.T": {
       "p": 16365.0,
       "c": 0.46,
-      "w": -3.85,
+      "w": -1.42,
       "v": 873700,
       "av": 3643625,
       "hi": 19560.0,
@@ -5337,7 +5337,7 @@
     "6146.T": {
       "p": 45630.0,
       "c": -0.11,
-      "w": -2.52,
+      "w": -2.14,
       "v": 1386600,
       "av": 2163315,
       "hi": 91680.0,
@@ -5403,7 +5403,7 @@
     "6501.T": {
       "p": 5897.0,
       "c": 0.34,
-      "w": 5.32,
+      "w": 3.66,
       "v": 3439100,
       "av": 11514430,
       "hi": 6039.0,
@@ -5425,7 +5425,7 @@
     "6702.T": {
       "p": 4195.0,
       "c": 1.72,
-      "w": 7.87,
+      "w": 8.17,
       "v": 3565500,
       "av": 8155355,
       "hi": 4668.0,
@@ -5436,7 +5436,7 @@
     "6723.T": {
       "p": 2524.5,
       "c": -0.59,
-      "w": -12.69,
+      "w": -5.08,
       "v": 5682300,
       "av": 14023900,
       "hi": 5284.0,
@@ -5447,7 +5447,7 @@
     "6758.T": {
       "p": 4261.0,
       "c": -0.02,
-      "w": 5.05,
+      "w": 4.33,
       "v": 4190500,
       "av": 15703655,
       "hi": 4563.0,
@@ -5458,7 +5458,7 @@
     "6857.T": {
       "p": 26625.0,
       "c": -2.2,
-      "w": -4.59,
+      "w": -9.08,
       "v": 9284800,
       "av": 19890805,
       "hi": 41990.0,
@@ -5469,7 +5469,7 @@
     "6861.T": {
       "p": 15480.0,
       "c": -1.12,
-      "w": 2.45,
+      "w": 0.65,
       "v": 1086300,
       "av": 2431860,
       "hi": 17584.0,
@@ -5480,7 +5480,7 @@
     "6902.T": {
       "p": 2083.0,
       "c": 0.22,
-      "w": 7.51,
+      "w": 6.99,
       "v": 3767600,
       "av": 8116845,
       "hi": 2309.5,
@@ -5491,7 +5491,7 @@
     "6981.T": {
       "p": 5219.0,
       "c": -2.25,
-      "w": -6.77,
+      "w": -6.35,
       "v": 7139600,
       "av": 17635080,
       "hi": 12895.0,
@@ -5502,7 +5502,7 @@
     "7203.T": {
       "p": 3540.0,
       "c": -0.31,
-      "w": 8.16,
+      "w": 6.82,
       "v": 8306100,
       "av": 19915055,
       "hi": 4000.0,
@@ -5513,7 +5513,7 @@
     "7267.T": {
       "p": 1870.0,
       "c": -0.24,
-      "w": 5.03,
+      "w": 4.88,
       "v": 9947500,
       "av": 14173530,
       "hi": 1966.0,
@@ -5524,7 +5524,7 @@
     "7269.T": {
       "p": 2209.5,
       "c": -0.27,
-      "w": 6.3,
+      "w": 5.84,
       "v": 1551400,
       "av": 6686245,
       "hi": 2439.0,
@@ -5535,7 +5535,7 @@
     "7733.T": {
       "p": 1997.5,
       "c": -0.12,
-      "w": 1.32,
+      "w": 0.6,
       "v": 1057700,
       "av": 3975860,
       "hi": 2210.5,
@@ -5546,7 +5546,7 @@
     "7741.T": {
       "p": 24925.0,
       "c": 0.75,
-      "w": 0.63,
+      "w": 0.06,
       "v": 292400,
       "av": 860965,
       "hi": 30400.0,
@@ -5557,7 +5557,7 @@
     "7974.T": {
       "p": 9452.0,
       "c": 1.31,
-      "w": 10.43,
+      "w": 5.02,
       "v": 5786200,
       "av": 10252205,
       "hi": 10950.0,
@@ -5568,7 +5568,7 @@
     "8001.T": {
       "p": 2330.5,
       "c": -0.15,
-      "w": 5.26,
+      "w": 3.17,
       "v": 3548500,
       "av": 13080600,
       "hi": 2435.5,
@@ -5579,7 +5579,7 @@
     "8031.T": {
       "p": 4763.0,
       "c": -0.15,
-      "w": 6.25,
+      "w": 4.18,
       "v": 2387400,
       "av": 6691945,
       "hi": 6675.0,
@@ -5590,7 +5590,7 @@
     "8035.T": {
       "p": 8022.0,
       "c": -1.75,
-      "w": -6.64,
+      "w": -6.79,
       "v": 8782300,
       "av": 20370445,
       "hi": 16252.0,
@@ -5601,7 +5601,7 @@
     "8058.T": {
       "p": 5050.0,
       "c": -0.1,
-      "w": 2.85,
+      "w": 1.79,
       "v": 3209200,
       "av": 8282420,
       "hi": 6012.0,
@@ -5612,7 +5612,7 @@
     "8306.T": {
       "p": 3040.0,
       "c": -0.69,
-      "w": 1.59,
+      "w": 1.42,
       "v": 13626300,
       "av": 35281380,
       "hi": 3813.0,
@@ -5623,7 +5623,7 @@
     "8316.T": {
       "p": 2945.0,
       "c": -0.91,
-      "w": 2.33,
+      "w": 1.59,
       "v": 8577500,
       "av": 21219505,
       "hi": 3630.0,
@@ -5634,7 +5634,7 @@
     "8411.T": {
       "p": 7477.0,
       "c": -1.05,
-      "w": 3.59,
+      "w": 1.69,
       "v": 2640000,
       "av": 9282705,
       "hi": 8903.0,
@@ -5645,7 +5645,7 @@
     "8591.T": {
       "p": 5368.0,
       "c": -0.02,
-      "w": 3.61,
+      "w": 2.05,
       "v": 1250900,
       "av": 3426430,
       "hi": 6680.0,
@@ -5656,7 +5656,7 @@
     "8601.T": {
       "p": 1698.0,
       "c": -0.67,
-      "w": 3.32,
+      "w": 2.35,
       "v": 2506400,
       "av": 5157270,
       "hi": 1898.0,
@@ -5667,7 +5667,7 @@
     "8604.T": {
       "p": 1420.5,
       "c": -0.39,
-      "w": 5.14,
+      "w": 3.12,
       "v": 2909600,
       "av": 9816390,
       "hi": 1688.0,
@@ -5678,7 +5678,7 @@
     "8630.T": {
       "p": 7151.0,
       "c": 0.78,
-      "w": 4.99,
+      "w": 3.56,
       "v": 808400,
       "av": 2507780,
       "hi": 7420.0,
@@ -5689,7 +5689,7 @@
     "8725.T": {
       "p": 5250.0,
       "c": 1.35,
-      "w": 6.15,
+      "w": 4.33,
       "v": 1760700,
       "av": 4783360,
       "hi": 5565.0,
@@ -5700,7 +5700,7 @@
     "8750.T": {
       "p": 1771.5,
       "c": -0.45,
-      "w": 3.48,
+      "w": 3.2,
       "v": 3512200,
       "av": 8775050,
       "hi": 1959.0,
@@ -5711,7 +5711,7 @@
     "8766.T": {
       "p": 582.9,
       "c": 0.57,
-      "w": 6.23,
+      "w": 3.94,
       "v": 19820700,
       "av": 85954275,
       "hi": 616.5,
@@ -5755,7 +5755,7 @@
     "9983.T": {
       "p": 76420.0,
       "c": 0.49,
-      "w": 0.8,
+      "w": -0.17,
       "v": 424500,
       "av": 1098135,
       "hi": 88690.0,
@@ -5766,7 +5766,7 @@
     "9984.T": {
       "p": 4439.0,
       "c": -1.73,
-      "w": 5.97,
+      "w": 4.97,
       "v": 73494900,
       "av": 97624835,
       "hi": 9074.0,
@@ -6083,15 +6083,15 @@
       "t": 1798137899
     },
     "CNY=X": {
-      "p": 6.6702,
-      "c": 0.01,
-      "w": -0.52,
+      "p": 6.6713,
+      "c": 0.03,
+      "w": -0.51,
       "v": 0,
       "av": null,
       "hi": 7.028,
       "lo": 6.648,
       "cur": "CNY",
-      "t": 1798218525
+      "t": 1798252330
     },
     "COP": {
       "p": 136.24,
@@ -6193,15 +6193,15 @@
       "t": 1798039794
     },
     "EURUSD=X": {
-      "p": 1.0716,
-      "c": 0.15,
-      "w": -0.14,
+      "p": 1.0704,
+      "c": 0.04,
+      "w": 0.3,
       "v": 0,
       "av": null,
       "hi": 1.2024,
       "lo": 1.0665,
       "cur": "USD",
-      "t": 1798184950
+      "t": 1798237750
     },
     "FCX": {
       "p": 51.18,
@@ -6349,7 +6349,7 @@
     "JPY=X": {
       "p": 161.8,
       "c": -0.1,
-      "w": 0.19,
+      "w": -0.21,
       "v": 0,
       "av": null,
       "hi": 163.979,
@@ -6369,15 +6369,15 @@
       "t": 1798135202
     },
     "KRW=X": {
-      "p": 1342.14,
-      "c": 0.69,
-      "w": 0.25,
+      "p": 1332.78,
+      "c": -0.01,
+      "w": -1.51,
       "v": 0,
       "av": null,
       "hi": 1587.7,
       "lo": 1308.56,
       "cur": "KRW",
-      "t": 1798213983
+      "t": 1798235745
     },
     "LIN": {
       "p": 508.25,
@@ -6405,7 +6405,7 @@
       "p": 715.0,
       "c": 0.96,
       "w": 1.74,
-      "v": 82105,
+      "v": 82107,
       "av": 141128,
       "hi": 722.4,
       "lo": 454.6,
@@ -6559,7 +6559,7 @@
       "p": 86.81,
       "c": 1.05,
       "w": 0.54,
-      "v": 1989713,
+      "v": 1989259,
       "av": 3357036,
       "hi": 89.0,
       "lo": 70.29,
@@ -6581,7 +6581,7 @@
       "p": 130.76,
       "c": 0.9,
       "w": 0.79,
-      "v": 1587936,
+      "v": 1587911,
       "av": 3172882,
       "hi": 137.0,
       "lo": 107.68,
@@ -6853,21 +6853,21 @@
       "t": 1798117215
     },
     "TWD=X": {
-      "p": 32.984,
-      "c": 0.0,
-      "w": -0.35,
+      "p": 32.983,
+      "c": -0.0,
+      "w": -0.25,
       "v": 0,
       "av": null,
       "hi": 33.299,
       "lo": 31.1187,
       "cur": "TWD",
-      "t": 1798217260
+      "t": 1798235349
     },
     "UBSG.SW": {
       "p": 37.8,
       "c": 0.75,
       "w": 4.91,
-      "v": 4165498,
+      "v": 4163958,
       "av": 5878208,
       "hi": 45.04,
       "lo": 28.25,
@@ -6966,7 +6966,7 @@
       "p": 694.6,
       "c": 1.43,
       "w": 5.18,
-      "v": 208343,
+      "v": 208069,
       "av": 307146,
       "hi": 697.8,
       "lo": 521.0,
@@ -7064,9 +7064,9 @@
     "^N225": {
       "p": 60245.04,
       "c": -0.61,
-      "w": 0.8,
+      "w": -0.39,
       "v": 0,
-      "av": 189215000,
+      "av": 187130000,
       "hi": 72831.73,
       "lo": 50198.97,
       "cur": "JPY",
@@ -7109,7 +7109,7 @@
       "p": 418.6,
       "c": 0.82,
       "w": 4.39,
-      "v": 20226,
+      "v": 20254,
       "av": 38172,
       "hi": 427.6,
       "lo": 301.2,
@@ -7117,5 +7117,5 @@
       "t": 1798043504
     }
   },
-  "pricesUpdated": "2026-12-26 01:39（台北時間）"
+  "pricesUpdated": "2026-12-26 10:55（台北時間）"
 }
