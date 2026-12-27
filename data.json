@@ -205,11 +205,11 @@
     },
     {
       "pair": "美元 / 人民幣",
-      "value": 6.6808,
+      "value": 6.6803,
       "note": "人行中間價約 6.70–6.72",
       "src": "https://www.newsquawk.com/headlines/pboc-set-usdcny-midpoint-at-67060-vs-exp-67015-prev-67087",
       "sym": "CNY=X",
-      "chg": 0.17
+      "chg": 0.16
     }
   ],
   "cpi": [
@@ -375,20 +375,328 @@
   ],
   "news": [
     {
-      "tag": "自由財經",
+      "tag": "華爾街日報市場",
+      "group": "美國",
+      "title": "Megacap Tech Stocks Are Back on Top. Just Don’t Call Them the Magnificent Seven.",
+      "body": "Plus, Democrats’ immigration dilemma and the clue that links a chain of European disasters to sabotage",
+      "src": "https://www.wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e?mod=rss_markets_main",
+      "time": "12/28 00:49",
+      "title_zh": "超大市值科技股重回榜首。只是別再叫它們「七大科技巨頭」。",
+      "body_zh": "此外，還有民主黨的移民困境，以及將一系列歐洲災難與破壞行為聯繫起來的線索。"
+    },
+    {
+      "tag": "MarketWatch",
+      "group": "美國",
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "body": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+      "src": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "time": "12/28 00:45",
+      "title_zh": "「我從事全職工作」：我每個月的收入是 4,000 美元，負債 14 萬 6,000 美元。69 歲的我該如何擺脫困境？",
+      "body_zh": "「我的房屋有 16 萬 4,000 美元的淨值，還擁有一塊價值 6 萬美元的土地。」"
+    },
+    {
+      "tag": "MarketWatch",
+      "group": "美國",
+      "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+      "body": "“My career was in finance, so I am savvier than many about money.”",
+      "src": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+      "time": "12/28 00:25",
+      "title_zh": "「我們的錢永遠花不完」：我和我丈夫已經退休，擁有 300 萬美元。為什麼我會對我們的好運感到內疚？",
+      "body_zh": "「我的職業生涯是在金融領域，所以我比許多人更懂理財。」"
+    },
+    {
+      "tag": "中央社財經",
       "group": "台灣",
-      "title": "阿北退休睡到自然醒！妻丟6千要他包辦1個月午餐 結局超傻眼",
-      "body": "〔財經頻道／綜合報導〕退休後若未重新調整家庭分工，可能造成伴侶負擔加重。日本一名63歲男子領了2200萬日圓（約台幣447萬）退休金後，天天睡到自然醒，三餐全交給仍在超市打工的妻子打理。年底旺季...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5685144",
-      "time": "12/27 17:28"
+      "title": "忘了科技7雄 華爾街看好明年股市由超大型雲端業者占鰲頭",
+      "body": "（中央社紐約27日綜合外電報導）近期美國股市再度由一批科技業巨擘領漲，但非曾經風光的「科技7雄」，而是超大型雲端服務商（hyperscaler），分析師看好它們受惠人工智慧（AI）熱潮，將主導明年股市走勢。",
+      "src": "https://www.cna.com.tw/news/aopl/202612270174.aspx",
+      "time": "12/27 23:43"
+    },
+    {
+      "tag": "MarketWatch",
+      "group": "美國",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "body": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "src": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "time": "12/27 23:30",
+      "title_zh": "「這讓我徹夜難眠」：流氓人工智慧代理商會掏空我的銀行帳戶和畢生積蓄嗎？",
+      "body_zh": "美國國家安全局警告稱，人工智慧的自我改進能力可能會壓倒當前的安全防禦。"
+    },
+    {
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "以色列央行總裁請辭 稱留任至2027年3月以利交接",
+      "body": "（中央社耶路撒冷27日綜合外電報導）以色列銀行（Bank of Israel，央行）總裁雅隆（Amir Yaron）今天宣布請辭，表示將留任至2027年3月，使政府有時間任命繼任者並確保業務順利交接。",
+      "src": "https://www.cna.com.tw/news/aopl/202612270173.aspx",
+      "time": "12/27 23:29"
+    },
+    {
+      "tag": "MarketWatch",
+      "group": "美國",
+      "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+      "body": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
+      "src": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+      "time": "12/27 23:25",
+      "title_zh": "為什麼歷史顯示股市在 2027 年有 74.1% 的機率再次上漲？",
+      "body_zh": "投資人經常犯下「賭徒謬誤」。但以下是賠率的實際運作方式。"
+    },
+    {
+      "tag": "Yahoo新聞",
+      "group": "台灣",
+      "title": "台股還能V轉？國安基金銀彈翻倍 郭哲榮點名飆股「五虎將」",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQY3cxcTRkTkp5bVdZX1RQTzd1MFo3S0c0MjZYSjNLYmxCTnRtbDc4aFVZcUdYekRJelU0YzVkMk9scGkxYzNJMDVSM1B4QVdrOEFiczh5cXM4ZkxpSkVhN3Z2ZU1BMUkwdlB6Z29CRU81ZlFGS216c0ViNWpqMUJxNlFsMXNnVWxLbGk5QkFfWVU2NG16Mjhvd2tvTktOUV93T0pLamhIcUgyYWMtYVJhUHNIU1V1SVZhOHZFVWpLY3ZCY1BwQm1kYkp3WkM5UlpOekRmZmI2TWd2XzJSVE9TWDNUWjdJRDZDbk9pMXotV1NFU0xwTnFzRTBaYTZpeHVBNlg4UUkzSzZNLXZKRHcyOG5SaGg0eUNSRzU0RUh5QkNlVTBwaU44RWlXNWx0YWZ1TUFJQkM1T2lyT1FDcTRRUHI5bFBYWjFTU2RHTWJXZlZ5d3MzV1V2NW5PWFFUVkEtZEhYT1BlRllvSUVB?oc=5",
+      "time": "12/27 23:06"
+    },
+    {
+      "tag": "Yahoo股市",
+      "group": "台灣",
+      "title": "台股最後交易週利空連環炸！川普再出手、中國準備反制 股民哀嚎：要跌多久？",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxNRFpuRzg4ODZlSkR4azNCa0xkbldPTWFKYXoySFZnbVlwaFZnVldGRUwteS0xRkRaVlI1T3dnakFsWHN0bXhiRUpMbXhNUUFvYWlrY3lPOFF5YjhOamJhTHRIQldLWkZxdFludFJxU1RDOGVaWEYwV29kUndBZWEzX1FOUTRiZ21aQmszMGpMSGEzNTVGQmFCaWdKbWpIbV9Gb0xXdWxvbEZVd3lfOHdseG5OaTRhSUlhVEw4MmhrZHVHYzdnN3hVVGp0cDlZTVVSRWR6SHhYZ3VHY0drTHZ2VFowTHY4YlJlN281VmlZOGVwMGU3Sm5wTjR1WmNRLTJNRlhBZno3dUZubmx0UTJWbGFtcDlDcERMdHJUTE83QWRFM1ZHVUJXOTFCZy1CS25JS1p0cEpUWTl3MHJNWnVYN1BaUkRVeWVEVG1pVHBfb3BEQ3BCYmJrYmI1RXd2VThVVW9lMGdCRVFtU2dfM2Q0LVpjWFh5S2JFZnF2XzM4WXdsRl93YmIzbjB5aHRXV21tNF8zbGVZSUo2cmZ2LVdGZ0tpcnltNml4Q2Q1cS1DQWFHS250X1o2REsyUXZCWDdubjFtOGRkdE1mRXBzRXM1UExQNi0?oc=5",
+      "time": "12/27 22:50"
+    },
+    {
+      "tag": "華爾街日報國際",
+      "group": "國際",
+      "title": "Israel Kills Top Hezbollah Military Commander in Lebanon",
+      "body": "The attack represented the first high-profile killing in Lebanon under Israel’s new government headed by Prime Minister Gadi Eisenkot.",
+      "src": "https://www.wsj.com/world/middle-east/israel-kills-top-hezbollah-military-commander-in-lebanon-33124301?mod=rss_worldnews",
+      "time": "12/27 22:37",
+      "title_zh": "以色列在黎巴嫩擊斃真主黨高級軍事指揮官",
+      "body_zh": "這次襲擊是以色列新政府在總理加迪·艾森科特 (Gadi Eisenkot) 領導下在黎巴嫩發動的首次高調暗殺行動。"
+    },
+    {
+      "tag": "MarketWatch",
+      "group": "美國",
+      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+      "body": "“If they can afford a $1,000 dog, they don’t need my help.”",
+      "src": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+      "time": "12/27 22:15",
+      "title_zh": "我為姪子存了 5,000 美元到 529 教育儲蓄計畫中，而他的媽媽後來領養了一隻價值 1,000 美元的狗。我該報復嗎？",
+      "body_zh": "「如果他們買得起一隻 1,000 美元的狗，就不需要我的幫助。」"
+    },
+    {
+      "tag": "Yahoo新聞",
+      "group": "台灣",
+      "title": "台股小過平安夜但量萎縮 明開盤前3風險",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOVDIwNVdPLXd3dGpMOFlJRGZ5SlotazJxU0U5R0pxYkJkX3NBMGV2YTNEVUhTTmpjRkdnZzFoYk9BR0QydFdxRlZxcF95RmxoQzNFOTQzcW9pejJQSm5pZnFIUzlDZWdWZ0Rfc2dxdzkzLWFCcHNHVFJoVmxzZTZMSUtzNk9yRlpRc0tCT0FoTGtjWS1YcWtGTkc1c1Jtb2lUeXI2TkVqQWZZaXRYbTYtZkFkZGF3bHhWUG93NFduVjREWHlxZFpmQ0NWVklMWEQ1T3pVbVVrOEZReWpONnFFMThQS0VhX1V4OTNhVnRrMHotODd1WmoxUTFKY245eW5VdVVzRlZ4a2Rfc2FSRzN0WEdHa0huSFBlblhjcXBtN25oZw?oc=5",
+      "time": "12/27 22:05"
+    },
+    {
+      "tag": "BBC Business",
+      "group": "國際",
+      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+      "body": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+      "src": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+      "time": "12/27 22:00",
+      "title_zh": "由於服務中斷且「極度擁擠」，英國部分地區的鐵路乘客被敦促不要出行。",
+      "body_zh": "鐵路當局已針對英格蘭北部和蘇格蘭境內熱門路線的「嚴重中斷」發出警告。"
+    },
+    {
+      "tag": "MarketWatch",
+      "group": "美國",
+      "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
+      "body": "The concept of the Santa Claus rally has been a staple on Wall Street for decades. Will Santa deliver for investors this year?",
+      "src": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
+      "time": "12/27 22:00",
+      "title_zh": "華爾街年底的大憂慮：聖誕老人會否連續第 4 年缺席？",
+      "body_zh": "「聖誕行情」的概念在華爾街已盛行數十年。今年聖誕老人會為投資人帶來好運嗎？"
     },
     {
       "tag": "自由財經",
       "group": "台灣",
-      "title": "台股封關前有望攻4萬3000點？網友看法分歧",
-      "body": "〔財經頻道／綜合報導〕台股進入年底封關倒數階段，隨著交易日逐漸減少，後續大盤走勢也成為市場關注焦點。有股民今（27日）在社群平台X發文詢問「（台股）月底能漲到4萬3嗎？」，發文一出，引發網友熱烈...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5685146",
-      "time": "12/27 16:55"
+      "title": "AI投資不再只有晶片！外媒曝2027年四大投資領域順序",
+      "body": "〔財經頻道／綜合報導〕隨著2027年即將到來，人工智慧（AI）投資版圖正逐漸擴大。過去幾年，半導體股票一直是AI投資熱潮的核心，但隨著AI技術持續演進，投資人如今也有更多選擇，包括AI模型開發商...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5685295",
+      "time": "12/27 21:55"
+    },
+    {
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "AI晶片帶動！台灣34年來首超中國 成美國第3大商品來源國",
+      "body": "美國人口調查與統計局最新貿易統計顯示，從2025年11月至2026年10月的過去1年，台灣已超越中國，成為美國第3大商品進口來源國，為時隔34年來首見；在過去1年，美國從...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5685310",
+      "time": "12/27 21:54"
+    },
+    {
+      "tag": "CNBC",
+      "group": "美國",
+      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+      "body": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
+      "src": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+      "time": "12/27 21:42",
+      "title_zh": "伊朗原子能組織負責人表示，伊朗的核活動「比以往更強大」。",
+      "body_zh": "伊朗原子能組織負責人表示，該國沒有計劃允許國際檢查人員入境。"
+    },
+    {
+      "tag": "紐約時報商業",
+      "group": "美國",
+      "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+      "body": "X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s …",
+      "src": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+      "time": "12/27 21:25",
+      "title_zh": "可能塑造美國科學未來的鮮為人知的聯邦計畫",
+      "body_zh": "X-Labs 為極具企圖心的構想提供研究人員大獎。儘管行政部門……，但有些科學家仍樂見有能改變現狀的替代方案。"
+    },
+    {
+      "tag": "MarketWatch",
+      "group": "美國",
+      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "body": "“Her employer does not offer any retirement plan.”",
+      "src": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "time": "12/27 21:15",
+      "title_zh": "我的女兒 39 歲，收入 115,000 美元，免租金居住，並有 30,000 美元用於退休。追趕還來得及嗎？",
+      "body_zh": "“她的雇主不提供任何退休計劃。”"
+    },
+    {
+      "tag": "MarketWatch",
+      "group": "美國",
+      "title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
+      "body": "Oil and gold industries look particularly vulnerable to crashing, according to this research",
+      "src": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
+      "time": "12/27 21:15",
+      "title_zh": "別太擔心整體股市崩盤。但這兩個熱門產業又是另一回事。",
+      "body_zh": "根據這項研究，石油和黃金產業似乎特別容易崩盤。"
+    },
+    {
+      "tag": "Yahoo新聞",
+      "group": "台灣",
+      "title": "大摩唱衰「這檔」卻狂掃1.6萬張！專家：有點耐人尋味了",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTnJGOEhYQmRIVldiRGRybDExSnB4eVNNNE45aTZSTG5KdzlTM0owWjd1b3FjZnpmd2xwQ05pamhmR3FZaGJ2dlpIdjhKNWdRUEVaVExyWjd2allsWkg3c2ltd2xaNU1teGFIRWFUQVdjSGJJMGV4UDFPOE10RE1WRjk4UjRHdnd3S1IwUnB3X2N5bDVLYm5WUTNtc1BVaC1IQnhCeWh2SzZpTGNSd1Z0d1pncVBSZ2FoM190WnBFcFBwN2VUejloRk5sOVktV2lHRFpOaVloM2JtLUFudlRnY054TXpXc21saDYtOUdOUXdzb1U2ajRF?oc=5",
+      "time": "12/27 21:14"
+    },
+    {
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "台積電下一個大商機！韓媒曝CoPoS供應鏈動起來了",
+      "body": "〔財經頻道／綜合報導〕韓媒披露，台積電正加速建構新一代先進封裝CoPoS供應鏈，已與多家供應商進行製程測試，並與部分關鍵設備商展開供貨協商。業界預期，2027年設備投資可望加速，2028年前後進...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5685304",
+      "time": "12/27 21:07"
+    },
+    {
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "退休後最幸福的時光僅10年？研究揭人生殘酷真相",
+      "body": "〔財經頻道／綜合報導〕辛苦工作一輩子，好不容易迎來退休生活，但真正能夠享受人生的黃金歲月，可能比想像中短暫。研究發現，退休族的幸福感高峰大致落在退休後的第1個10年，隨著年齡增長、健康衰退，生活...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5685297",
+      "time": "12/27 20:41"
+    },
+    {
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "世界最長途火車坐7天才抵終點 9287公里橫跨8個時區",
+      "body": "〔財經頻道／綜合報導〕世界上最長的直飛火車旅程需要近一週才能完成，全程長達驚人的5771英里（約9287公里），這段漫長的旅程橫跨八個時區。 西伯利亞鐵路是世界上最長的單一鐵路系統，連接俄羅...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5685271",
+      "time": "12/27 20:28"
+    },
+    {
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "中國車搶市占率又侵犯智財權 CNBC：西方車商被迫兩面作戰",
+      "body": "《CNBC》報導，隨著中國製汽車大舉湧入，西方國家車商被迫在2個戰線展開對抗，除了在市占率方面，另一個就是中國車商侵犯智財權的行為，很多中國車商模仿西方同業的知名品牌。 ...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5685283",
+      "time": "12/27 20:13"
+    },
+    {
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "伊萊克斯澳洲網路商城遭網攻 1.8萬筆顧客個資可能外洩",
+      "body": "（中央社雪梨27日綜合外電報導）瑞典家電製造商伊萊克斯（Electrolux）今天表示，旗下5家澳洲網路商城遭到網攻，約1.8萬筆顧客個資可能遭竊取，包含信用卡詳細資訊。",
+      "src": "https://www.cna.com.tw/news/aopl/202612270161.aspx",
+      "time": "12/27 20:12"
+    },
+    {
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "不是輝達！AI大黑馬現蹤了 華爾街喊2027年買「它」",
+      "body": "〔財經頻道／綜合報導〕近幾個月來，AI產業面臨融資疑慮、監管障礙及出口管制等不確定因素，不少華爾街分析師紛紛調整大型AI股的投資評級，但有一家企業卻獲得罕見的一致看好，那就是網路設備大廠Aris...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5685280",
+      "time": "12/27 20:02"
+    },
+    {
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "美國訂單有多猛？台灣外銷訂單光接美國1國 超越往年旺季接全球",
+      "body": "今年11月光是來自美國的訂單金額就高達560.1億美元，不但較去年同期翻倍成長，甚至超越往年同期我國「整體」外銷訂單金額。如今光是接美國一國的訂單，就抵得上往年同期旺季接...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5685267",
+      "time": "12/27 19:45"
+    },
+    {
+      "tag": "華爾街日報市場",
+      "group": "美國",
+      "title": "Luxury’s Hottest Growth Trend Is Off-Limits to Investors",
+      "body": "Demand for clothing and handbags from luxury brands’ old collections is stronger than for their new ones.",
+      "src": "https://www.wsj.com/finance/investing/luxurys-hottest-growth-trend-is-off-limits-to-investors-27da6fdb?mod=rss_markets_main",
+      "time": "12/27 18:30",
+      "title_zh": "奢侈品最炙手可熱的成長趨勢對投資者來說是禁區",
+      "body_zh": "對奢侈品牌舊款服裝和手袋的需求，高於對新款的需求。"
+    },
+    {
+      "tag": "華爾街日報市場",
+      "group": "美國",
+      "title": "Private Credit Wants to Back Cult Movies, Garbage Trucks and Whiskey",
+      "body": "Asset-backed lending is private-credit’s recent growth engine and it’s putting these shadow banks in some obscure niche industries.",
+      "src": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e?mod=rss_markets_main",
+      "time": "12/27 18:30",
+      "title_zh": "私人信貸希望為邪典電影、垃圾車和威士忌提供資金支援",
+      "body_zh": "資產擔保貸款是私人信貸近期的成長引擎，它正將這些影子銀行推向一些鮮為人知的利基產業。"
+    },
+    {
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "3大境外金融中心前10月賺近30億美元 OBU成撐場主力",
+      "body": "（中央社記者蘇思云台北27日電）金管會統計顯示，3大境外金融中心今年前10月稅前盈餘合計29.84億美元，年增率逾8%，仍靠國際金融業務分行（OBU）支撐整體獲利引擎，因放款成長，加上業者積極布局外幣債券，帶動OBU前10月大賺29.93億美元，年增12%。",
+      "src": "https://www.cna.com.tw/news/afe/202612270148.aspx",
+      "time": "12/27 18:22"
+    },
+    {
+      "tag": "紐約時報商業",
+      "group": "美國",
+      "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
+      "body": "Warm weather disrupted Peru’s potato harvests before Christmas, forcing Lima’s chicken restaurants to alter or ration their fries.",
+      "src": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
+      "time": "12/27 18:01",
+      "title_zh": "溫暖的天氣影響祕魯的馬鈴薯收成，迫使餐廳實施配額制",
+      "body_zh": "溫暖的天氣在聖誕節前打亂了祕魯的馬鈴薯收成，迫使利馬的炸雞店改變或限量供應薯條。"
+    },
+    {
+      "tag": "紐約時報商業",
+      "group": "美國",
+      "title": "Emma Grede Is Not a ‘People Pleaser’",
+      "body": "The entrepreneur, who started Skims and Good American with members of the Kardashian family, has gained fame for blunt and at times contentious business advice.",
+      "src": "https://www.nytimes.com/2026/12/27/business/emma-grede-skims-good-american.html",
+      "time": "12/27 18:01",
+      "title_zh": "Emma Grede 不是「討好別人」的人",
+      "body_zh": "這位企業家與卡達夏 (Kardashian) 家族成員共同創立了 Skims 和 Good American，因其直言不諱、有時甚至頗具爭議的商業建議而聲名大噪。"
+    },
+    {
+      "tag": "紐約時報商業",
+      "group": "美國",
+      "title": "Writers Facing a Shrinking TV Industry Find a New Home: Advertising",
+      "body": "As streaming and consolidation squeeze TV jobs, Hollywood writers turn to brainstorming ads for appliance and app makers.",
+      "src": "https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html",
+      "time": "12/27 18:00",
+      "title_zh": "面臨電視產業萎縮的編劇找到新出路：廣告業",
+      "body_zh": "隨著串流與整合壓縮了電視業的就業機會，好萊塢的編劇開始為家電與應用程式開發商構思廣告創意。"
+    },
+    {
+      "tag": "Yahoo股市",
+      "group": "台灣",
+      "title": "台積電2027還會漲？陳重銘看好「衝3字頭」有機會",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPMENpMXRycTRVcXJuREtpYzZFQmdES3Q1d2JrSjZ4YVJxN0xjZVJoYXpMZXN6WENYNWdfcmRQQy1KdHNhQVdockhjd2licW1CNUVIN1VaY09jN0pIZ2dPUGt6cEN0bG94LTlMSm1QUlUxZHk4Q3BaOWkzMExjTDlReUdfYVRkaDhVWEswQm9tNi1BT1VCTkx2VTMxQlV2dXpodVBtejl3ZkJlNDJxYW5NbGs5Y2FINTZJZnA2TU51V2wzczcyRFRhTFBvZWRRVy15bDhreFFWM3FXaXE3UzkyMjlqay01cXJqRjJRMHZ1RjNUXzRQMXdkMnlWZlNZRGV5dHFDMXpmN2xoSlVsdVNjM2VDX0NsMVlIb1VPLVZFaHMyb0dtM0R0VlJoNGI3V2RHdkE?oc=5",
+      "time": "12/27 17:39"
+    },
+    {
+      "tag": "udn",
+      "group": "台灣",
+      "title": "反彈機會在哪？Q4台股震盪 投信揭「歷史神數據」明年Q1上漲勝率破表",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IMzJaZE1leTVKajJaN0ZYWElXSmNUcVhvbk54QlozSkFIQ0lJUU01aF9pbnBDY25WTnhlUDBFMmpiQnRRY1U4OVoyc0xwYmhs0gFWQVVfeXFMTW1qWkR2RlVQVjZHeDF1bnBSQzh5WGFiLWI4cHhmUklBTzdTelNmbnBBcXpHY21oMEtwNGJ1VHBTSnFVaWFERnRsNVZJMHVtZWoxRWp4bHc?oc=5",
+      "time": "12/27 16:50"
     },
     {
       "tag": "CNBC",
@@ -401,44 +709,12 @@
       "body_zh": "真主黨表示，其軍事指揮官阿布·伊薩 (Abu Issa)，全名為穆罕默德·阿里·沙夫 (Mohammed Ali Sharf)，在以色列對黎巴嫩山的空襲中喪生。"
     },
     {
-      "tag": "自由財經",
+      "tag": "ETtoday財經雲",
       "group": "台灣",
-      "title": "20多歲就存到400萬！達人揭1個假省錢習慣 很多人犯了",
-      "body": "〔財經頻道／綜合報導〕許多人為了存錢，總是精打細算，購物時也盡可能挑選便宜的商品，但這樣真的能省錢嗎？日本省錢達人在20多歲就累積超過2000萬日圓（約台幣404萬）的資產，她分享自己在存錢過程...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5685091",
+      "title": "郭明錤示警台股2大未爆彈 美中AI晶片管制變數升高",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIaGVxbkxYc29UU1ZlbjFCRXU2b2hENUgydDl6WXFiaDlwRXRKV2dQM1hqdFVBVzFnNU40SU95MDNWZzh5VWRpYTV1b3BjTEdyckHSAVBBVV95cUxPNmpjb1otZl9TNlpiTTdtT3N4YkZIMzMweS0zNGxNU3RQY1A1dUtubUNDRkZfWC10VGdwSWtnZlp0OS05WHVfYUlDVHZIUFpHOA?oc=5",
       "time": "12/27 15:45"
-    },
-    {
-      "tag": "自由財經",
-      "group": "台灣",
-      "title": "斷交近4年出現大逆轉！宏都拉斯完成復交評估 台灣有望迎回友邦",
-      "body": "〔財經頻道／綜合報導〕中美洲媒體centroamerica360報導指出，宏都拉斯外交部長米蕾雅・阿奎洛（Mireya Agüero）證實，外交部已經針對恢復與台北的外交關係可能帶來的政治、經濟...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5685071",
-      "time": "12/27 15:39"
-    },
-    {
-      "tag": "自由財經",
-      "group": "台灣",
-      "title": "債券ETF好消息! 債券ETF證交稅停徵延長10年 主動式ETF首度納入",
-      "body": "債券ETF好消息來了!立法院三讀通過《證券交易稅條例》第2條之1修正案，將公司債、金融債券及被動式債券ETF受益憑證停徵證券交易稅措施延長10年，至2036年12月31日...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5685088",
-      "time": "12/27 15:34"
-    },
-    {
-      "tag": "自由財經",
-      "group": "台灣",
-      "title": "房子免費送你都不要！兄弟倆都拒絕繼承 54歲哥哥結局卻有大麻煩",
-      "body": "〔財經頻道／綜合報導〕一般談到兄弟因繼承房產而反目，多半是為了爭奪財產，但日本一對兄弟卻在新年返鄉期間，因為誰都不願繼承老家而爆發激烈爭執。兩人最後達成共識，決定在父親過世後一同辦理拋棄繼承，...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5684774",
-      "time": "12/27 15:32"
-    },
-    {
-      "tag": "自由財經",
-      "group": "台灣",
-      "title": "全球實質房價連跌16季創紀錄 中國慘況也曝光",
-      "body": "〔財經頻道／綜合報導〕《金融時報》報導，隨著借貸成本攀升、通膨侵蝕房地產價值，全球實質房價（扣除通膨因素後的房價）已連續16季呈現年減，創下2008年有統計以來最長連跌紀錄。其中，中國房市持續低...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5685079",
-      "time": "12/27 15:25"
     },
     {
       "tag": "CNBC",
@@ -451,24 +727,6 @@
       "body_zh": "總理加迪·艾森科特 (Gadi Eisenkot) 表示，他將確保人民有權抗議，但也誓言要取締隨之而來的暴力行為。"
     },
     {
-      "tag": "自由財經",
-      "group": "台灣",
-      "title": "美軍壓境前古巴已瀕臨崩潰！1磅豬肉吃掉整月退休金 老人翻垃圾求生",
-      "body": "〔財經頻道／綜合報導〕美軍近期在加勒比海動作頻頻，引發外界對美國是否將對古巴採取軍事行動的揣測。古巴總統狄亞士-卡奈（Miguel Diaz-Canel）表示，面對美國侵略，古巴絕不投降。但這個...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5685039",
-      "time": "12/27 14:49"
-    },
-    {
-      "tag": "MarketWatch",
-      "group": "美國",
-      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-      "body": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-      "src": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-      "time": "12/27 14:27",
-      "title_zh": "「我不是華倫．巴菲特」：我剛剛以 250 萬美元的價格賣掉了一棟房產。我該如何取代每年 15 萬美元的租金收入？",
-      "body_zh": "「除了社會保障金以外，我沒有其他收入，我從 62 歲開始領取這筆錢。」"
-    },
-    {
       "tag": "CNBC",
       "group": "美國",
       "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
@@ -477,30 +735,6 @@
       "time": "12/27 14:00",
       "title_zh": "中國的山寨車正迫使西方汽車製造商在兩條戰線上應戰",
       "body_zh": "比亞迪 (BYD) 正在挑戰路虎 Defender 的英國設計權，而奇瑞 (Chery) 的 Jaecoo 7 與 Evoque 相似，已登上英國新車排行榜榜首。"
-    },
-    {
-      "tag": "Yahoo股市",
-      "group": "台灣",
-      "title": "輝達晶片偷渡案抓到了？美方跨海點名技嘉、華碩「這檔慘被外資狠砍40％目標價」網熱議：下一個會點名誰",
-      "body": "",
-      "src": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxONFZ0MlZHaF8zMjE3dWh1TXA2YS1IQUw4YURhYmRwYm1OTjdkbm5SSVp1Uk9ibFg5ang2S1VKNnByei1BM3NWTnpYdWlTM3Q2MUtfNmdEVDdBdlZlX2luV2F4NHZ5eGNqQmI1c0NIMkVuVllNeTdzR05LTWswdmJOdVNzWWZySy1mQUlfOGJKb2NCYjZsLTRFTlI2R0lIYTFBNmxsZE1jWXYteThSeFAzb3M1VDQxYVFnLUJQU3NxdVh1ZkVmMVJwM2xvYU9GTF90RGQ3bUFwbkV3aWlsUFFDaUJHb3JaUlZQMGhic3JrZGxlNEdDOXJwb200TFQzYWRBeVFuT29rQWpvV24wQml0RWJtbHdlbG8yYkhEVWVUNVYtMzllLVRaeVFnZUE2MVo0RV91YU5FVXRMWDhyUzRaSTU4WEp0SnNCSk5KZk1TMjU1Q0loUWxHdWhIc1AxbHJjcV9OVE5NelpPVjhOaUt4Tm5DRDhxZGJ6UUV6Q2NITUlDX2FNZ1lIdjN4T2tLOUxhd0JkWDFMYi1DZEVXbENGRWk5SkFXSnR0ZUFOb1lLYVg4STF3UEEyMFczMDFTNGR1aW52a245bUFLV1QyUktMcEdDWHJYWW8?oc=5",
-      "time": "12/27 13:37"
-    },
-    {
-      "tag": "Yahoo股市",
-      "group": "台灣",
-      "title": "台股封關前3劇本！小心殺千點 南電、欣興PCB止血4訊號",
-      "body": "",
-      "src": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQVXNjYmdna0Itc044VW94QjgxWXBMb1d2ZFNxcExROXJsZEkwaHNwXy1jSm1GbjN2MW9JR09YX1AzMUZaTS1Xd1phTnlzRVBfX3lJaVE5anpZS3plUjlacnpGZENIV0MyaUJvanlGZ013OG93dUVhaFVKNDBpa0poRWVRVjBxcHJrcnZGZHZxT0dtU0tzWjJMNXBRZm11S1E3bm42X3ZpODlJclNmcFpxRkFIcEtSWVlVWU93ZDJLNDFZS3NydXNsVlJ3SlhwYnNmMXVrR1lNRjk4NjZreWhHLXZuQkNMNlR3NW5McFNoT3hYNm5fdWxDM1BIRkFabGMtakl6ejloVmlZTTNaajlOdm1qMzd3aUpRWjMzTXNQV0RMWWpJN2J1aGd1cE1rclhxUEpNMHl6MW8tTExvV3F2c0V0SjJuQmpnOG5zX2FQVDFTNGdpUEE?oc=5",
-      "time": "12/27 12:55"
-    },
-    {
-      "tag": "Yahoo股市",
-      "group": "台灣",
-      "title": "記憶體價格迎血崩？集邦研調搖頭「DDR5跌12%、NAND Flash尋底」：買賣方缺乏共識",
-      "body": "",
-      "src": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQc1Y5QkVjb1FRb3hmLXRITU9jSy1oRFBHR3J6cFV6SXJ4d2NMMkNMN3BJYzhzY1JRZ2llS0RNaWt0aTBDNXBYTlA2ak9VOXQtaEd3V0UzRmFNTUFVUW80QktucllOVW5LbDF6LVROcVlZNHlaQU5STTdDYTNCSG9Ob3lNakh4ZS16VWEwdFNPbnY0NjRfLWNidlJ3TnVENklsNWNuQjdzOGw5Qi1XN25hOWhoMFNwUHNyRWJaWW5PZnQ0QXptTzJUcmowWDNGSjMzV01OdG9XajB6Ump1cEN3MXZIdFB1bWxXMmNrU0pQcXVfMXNJOWN4TFQ2QXBsbU9IREI2bFBSeW1qVF9SQ3ZmUl9xRjFnNWFZRGNxTGZaOXRaaUJPYkNBVVRZUzNST21zVnFmRVNuMGJWcFFTRWNTVg?oc=5",
-      "time": "12/27 12:12"
     },
     {
       "tag": "中央社財經",
@@ -565,22 +799,6 @@
       "time": "12/27 10:14"
     },
     {
-      "tag": "中央社財經",
-      "group": "台灣",
-      "title": "AI駭客掀數位大疫 企業「清零」無望、危機中練出資安韌性",
-      "body": "（中央社記者趙敏雅台北27日電）「AI代理（AI Agent）攻擊1秒完成3個指令，駭入網頁、植入後門、執行惡意程式，速度快到人類追不上。」安碁資訊總經理吳乙南說，駭客利用AI發動全年無休的自動化攻擊，沒有產業能置身事外，台灣企業的資安防禦正面臨考驗。",
-      "src": "https://www.cna.com.tw/news/afe/202612270028.aspx",
-      "time": "12/27 10:00"
-    },
-    {
-      "tag": "中央社財經",
-      "group": "台灣",
-      "title": "資安攻防進入速度戰 數發部以AI對抗AI力拚打造聯防網絡",
-      "body": "（中央社記者趙敏雅台北27日電）「10月、11月政府資安通報事件，較去年同期增加2倍，大部分是駭客用AI進行攻擊。」數發部資安署長蔡福隆接受中央社專訪時形容，AI降低網路攻擊的技術門檻與成本，「路上有機關槍，每個人都可以撿來打」。當駭客用AI發動攻擊，政府也把AI帶進防禦現場，攻防雙方展開一場速度競賽。",
-      "src": "https://www.cna.com.tw/news/afe/202612270027.aspx",
-      "time": "12/27 10:00"
-    },
-    {
       "tag": "華爾街日報市場",
       "group": "美國",
       "title": "Your Home Insurance Claim Was Denied. Here’s What to Do Next.",
@@ -601,56 +819,6 @@
       "body_zh": "科技巨擘重回領先地位，但情況有所不同。股票分析師看好亞馬遜與 Alphabet，但也看好 SpaceX 與甲骨文。"
     },
     {
-      "tag": "中央社財經",
-      "group": "台灣",
-      "title": "SK海力士開始生產HBM4E 迎戰三星追趕",
-      "body": "（中央社首爾27日綜合外電報導）韓國半導體大廠SK海力士（SK Hynix）今天表示，已開始生產新一代8層堆疊高頻寬記憶體（HBM）晶片HBM4E。",
-      "src": "https://www.cna.com.tw/news/afe/202612270025.aspx",
-      "time": "12/27 09:45"
-    },
-    {
-      "tag": "中央社財經",
-      "group": "台灣",
-      "title": "Coinbase證實遭駭竊企業資金 但客戶資產無損",
-      "body": "（中央社紐約26日綜合外電報導）美國加密貨幣交易所Coinbase 25日表示，駭客利用其平台一項漏洞，竊取公司少量企業資金。全球企業近期接連遭到網路攻擊，受害對象從銀行到雜貨零售商均有。",
-      "src": "https://www.cna.com.tw/news/aopl/202612270024.aspx",
-      "time": "12/27 09:36"
-    },
-    {
-      "tag": "紐約時報商業",
-      "group": "美國",
-      "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
-      "body": "X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s …",
-      "src": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
-      "time": "12/27 08:43",
-      "title_zh": "可能塑造美國科學未來的鮮為人知的聯邦計畫",
-      "body_zh": "X-Labs 為極具企圖心的構想提供研究人員大獎。儘管行政部門……，但有些科學家仍樂見有能改變現狀的替代方案。"
-    },
-    {
-      "tag": "東森新聞",
-      "group": "台灣",
-      "title": "4銀行跨年有錢領不出 最長停機近79小時",
-      "body": "",
-      "src": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hQW9CUk53X0pwZGJfempYZHBpUlNqdkp3VzJRX2xwV0VSMS1nR1k0QUxhZTUxRUY0M19RTXZHempoMjRHeVUzbUcwOHYteHVqOERCNkRfRQ?oc=5",
-      "time": "12/27 08:40"
-    },
-    {
-      "tag": "中央社 CNA",
-      "group": "台灣",
-      "title": "台灣超越中國成美國第3大進口來源近一年達9.7兆元| 產經",
-      "body": "",
-      "src": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9taENpaWFReHpTNDE1OWFoNGVIT2xsQ3FzT0ZoWXNWalNIaDF3RjFLalVuM0NET2RLWFpYbnp5ZjZicXpjd2YteVlteGJxV1VRcjZZWDhVSWxUa09xbFE?oc=5",
-      "time": "12/27 08:26"
-    },
-    {
-      "tag": "Yahoo新聞",
-      "group": "台灣",
-      "title": "美股迎今年最後交易週！2027年開局恐不平靜",
-      "body": "",
-      "src": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOLWpESWxBRFc5aWduM3JpbGpBcndkUlZzcUttUVdJVXREQllZem55Ulh2YUYyTWFOMFdQZzJRamM2N2VxWWdBLS1heVU1QVRBR1kwNGVLdXJmbHcxZGI0VGtPZS1KZXlFX0phbE9ZZW1LQjNHY01COVd1Qm16RUZGeU9YX1dMckh2cmJ3dUhRVzlGRFA0TFlta3N4dDFDZG1LMTlURmdHVDJnVEw4T0xPeXpoV3VIZ29RbGswQWg1RTZIZmlZSEdSTlpNRGRNLUNCSFBuWmRJZHBkMUF6S0RPMmhUMXBGbF9JcVZtb2tPMm1fUmVuSlhLN2xJR0p3cWRINWtRVi01VXZPRG1HR2x6R0xKeU5aVzV5NFFEdzM3QWdrZ180eEE?oc=5",
-      "time": "12/27 06:52"
-    },
-    {
       "tag": "CNBC",
       "group": "美國",
       "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
@@ -661,76 +829,6 @@
       "body_zh": "在美國官員考慮可能的軍事行動之際，郵輪乘客於平安夜在古巴外海發現一艘美國海軍艦艇。"
     },
     {
-      "tag": "MarketWatch",
-      "group": "美國",
-      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-      "body": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-      "src": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-      "time": "12/27 03:58",
-      "title_zh": "「隨著年紀增長，這棟房子感覺越來越不友善」：我們花了 3.5 萬美元，讓我們的「永久」家園成為安全的退休居所",
-      "body_zh": "我們住了 30 年的家並不適合我們在此安享晚年，但我們也負擔不起搬家的費用。"
-    },
-    {
-      "tag": "MarketWatch",
-      "group": "美國",
-      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-      "body": "“Her employer does not offer any retirement plan.”",
-      "src": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-      "time": "12/27 03:30",
-      "title_zh": "我的女兒 39 歲，收入 115,000 美元，免租金居住，並有 30,000 美元用於退休。追趕還來得及嗎？",
-      "body_zh": "“她的雇主不提供任何退休計劃。”"
-    },
-    {
-      "tag": "MarketWatch",
-      "group": "美國",
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "body": "“I cannot get my head around spending.”",
-      "src": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "time": "12/27 03:15",
-      "title_zh": "我 45 歲退休時有 500 萬美元，且沒有負債。為什麼我只能說服自己花大錢搭乘商務艙？",
-      "body_zh": "「我無法理解花錢這件事。」"
-    },
-    {
-      "tag": "MarketWatch",
-      "group": "美國",
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "body": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "src": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "time": "12/27 02:45",
-      "title_zh": "「這讓我徹夜難眠」：流氓人工智慧代理商會掏空我的銀行帳戶和畢生積蓄嗎？",
-      "body_zh": "美國國家安全局警告稱，人工智慧的自我改進能力可能會壓倒當前的安全防禦。"
-    },
-    {
-      "tag": "MarketWatch",
-      "group": "美國",
-      "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
-      "body": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
-      "src": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
-      "time": "12/27 02:38",
-      "title_zh": "如果使用這個旅遊妙招，現在預訂春假航班（是的，就是在假期期間）會很划算。",
-      "body_zh": "現在就鎖定 2027 年春季的航班可能感覺有點太早，但熱門航線的價格可能會很快上漲。以下是萬一機票價格下跌時，如何保護自己的方法。"
-    },
-    {
-      "tag": "MarketWatch",
-      "group": "美國",
-      "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-      "body": "“We’re both married, and over the decades we’ve raised children.”",
-      "src": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-      "time": "12/27 02:30",
-      "title_zh": "我認識 35 年的朋友對別人的房貸和房子很著迷。我應該結束這段友誼嗎？",
-      "body_zh": "「我們都已婚，而且幾十年來一直在養育孩子。」"
-    },
-    {
-      "tag": "MarketWatch",
-      "group": "美國",
-      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-      "body": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
-      "src": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-      "time": "12/27 02:15",
-      "title_zh": "我是一位不受歡迎的同事的秘密聖誕老人。我應該給他買一本 25 美元的《如何贏得朋友並影響他人》嗎？",
-      "body_zh": "“他所做的就是咕噥和呻吟，給人們側目和沈默的對待。”"
-    },
-    {
       "tag": "BBC Business",
       "group": "國際",
       "title": "Boxing Day sales footfall down 11% year on year",
@@ -739,14 +837,6 @@
       "time": "12/27 02:08",
       "title_zh": "節禮日 (Boxing Day) 的客流量較去年同期下降了 11%",
       "body_zh": "MRI Software 的數據顯示，英國所有零售場所的客流量比去年同期低了 11%。"
-    },
-    {
-      "tag": "UDN",
-      "group": "台灣",
-      "title": "十大投顧：台股2027年先抑後揚 樂觀情境衝6萬點",
-      "body": "",
-      "src": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MZG5KdlJrREwybzZuVHcyWUZrSDVCV3dGaUtLYW1oNENMN2NoMTF0cVBDemNBdDRMTHdoendFTU5NbU5sTENVZEtBcktKRXNK0gFWQVVfeXFMUEtJTTFqeWlheXlSc1JMaGl1Q3JGdElyVEw5VDFmcWZaTFJTV3M4U2Y0N3Z3RnJOaW1NNkNEb2NFdjBISUNFZnRjcWxNUjF3R043VVZnd0E?oc=5",
-      "time": "12/27 01:45"
     },
     {
       "tag": "華爾街日報國際",
@@ -819,14 +909,6 @@
       "body_zh": "Syz Group 的 2027 年 10 種市場情境包括央行網路攻擊、瑞銀集團遷往邁阿密以及減肥藥削減包裝食品需求"
     },
     {
-      "tag": "BBC",
-      "group": "台灣",
-      "title": "特朗普擬簽署晶片出口管制法案，中國警告將引發全球經濟混亂",
-      "body": "",
-      "src": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwTE5yWTYxN2xQYVhxX19xQ1RfOXFWM3JZUlZGdlN5ZlRWUE9zdU9WX0FKQWJ5cHQ2Z2FsMzVtRHBUT1ZURjFnQUIxSnp4bmdvQlg0aFlIVy1OdFViQ2QwNW1ITlVKUUXSAWxBVV95cUxOMzJkeE1Uclp0d3NfRk5ySFNNSW5zLXl6RUdQZkNFTEd4MXNKVkdJVU5NR0hiakt0eEdBbmNLd1EtX3pxQ3dBZFVxS1FBMU9ETkZYd2Jnb3h4bU1xWC0yN25LS2lxN0lNQkVueWc?oc=5",
-      "time": "12/26 13:58"
-    },
-    {
       "tag": "紐約時報商業",
       "group": "美國",
       "title": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
@@ -845,86 +927,6 @@
       "time": "12/26 11:00",
       "title_zh": "誰在實際統治古巴？這些都是需要了解的關鍵數據",
       "body_zh": "權力分散在島上的統治家族、共產黨高級官員以及掌管武裝部隊和安全部門的將軍手中。"
-    },
-    {
-      "tag": "華爾街日報國際",
-      "group": "國際",
-      "title": "Finland Says Russia Has Violated Its Airspace a Second Time This Week",
-      "body": "Officials say a Russian military aircraft breached its skies on Friday, after a cruise missile was shot down earlier in the week.",
-      "src": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews",
-      "time": "12/26 06:58",
-      "title_zh": "芬蘭表示，該國擊落了一枚侵犯北約領空的俄羅斯飛彈。",
-      "body_zh": "歐洲領導人警告，即使是意外入侵，也可能導致烏克蘭戰爭意外升級的嚴重風險。"
-    },
-    {
-      "tag": "紐約時報商業",
-      "group": "美國",
-      "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
-      "body": "Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
-      "src": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
-      "time": "12/26 05:05",
-      "title_zh": "高昂的住房成本正促使多代同堂的居住方式興起",
-      "body_zh": "無論是父母為成年子女騰出空間，還是成年子女接納年邁的父母，高昂的住房成本正推動著多代同堂的生活方式。"
-    },
-    {
-      "tag": "紐約時報商業",
-      "group": "美國",
-      "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
-      "body": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to…",
-      "src": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
-      "time": "12/25 23:34",
-      "title_zh": "伊朗無人機與美國政治考驗海灣地區的人工智慧野心",
-      "body_zh": "戰爭迫使阿拉伯聯合大公國和其他國家捍衛其新興的人工智慧基礎設施。現在，這些國家面臨著在取得……方面的政治轉變。"
-    },
-    {
-      "tag": "華爾街日報市場",
-      "group": "美國",
-      "title": "The Premium Card War Is Coming With a Steep Price Tag for American Express",
-      "body": "Card companies have stepped up their courtship of customers willing to pay $500 or more in annual fees.",
-      "src": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
-      "time": "12/25 23:19",
-      "title_zh": "頂級卡競爭即將來臨，美國運通將付出高昂代價",
-      "body_zh": "信用卡公司加大了對願意支付 500 美元或以上年費的客戶的吸引力度。"
-    },
-    {
-      "tag": "BBC Business",
-      "group": "國際",
-      "title": "China warns of global economic chaos over US chip law",
-      "body": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "src": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "time": "12/25 22:01",
-      "title_zh": "中國警告美國晶片法可能導致全球經濟混亂",
-      "body_zh": "川普承認，該立法「可能引發大規模貿易戰，甚至更糟」。"
-    },
-    {
-      "tag": "華爾街日報市場",
-      "group": "美國",
-      "title": "How Hedge Funds Built to Be Weatherproof Got Hit in the Market’s AI Storms",
-      "body": "Multimanager funds including Balyasny, Hudson Bay and Walleye were caught off guard in 2026 but tell investors they are responding.",
-      "src": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
-      "time": "12/25 18:30",
-      "title_zh": "今年的市場波動如此劇烈，即使是抗波動的避險基金也受到影響",
-      "body_zh": "包括 Balyasny、Hudson Bay 和 Walleye 在內的多管理人基金在 2026 年措手不及，但向投資人表示他們正在應對。"
-    },
-    {
-      "tag": "紐約時報商業",
-      "group": "美國",
-      "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
-      "body": "McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
-      "src": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
-      "time": "12/25 18:01",
-      "title_zh": "家族紛爭與財富：薯條千金將家族企業告上法庭",
-      "body_zh": "全球最大的炸薯條製造商麥凱恩食品公司 (McCain Foods) 深陷一場激烈的法律糾紛，該糾紛是由一位想要退出家族企業的女兒引發的。"
-    },
-    {
-      "tag": "紐約時報商業",
-      "group": "美國",
-      "title": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.",
-      "body": "Worries about energy, defense and transport infrastructure are mounting after a failed attack in Germany and a deadly blast in Serbia.",
-      "src": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
-      "time": "12/25 18:00",
-      "title_zh": "俄羅斯對歐洲的威脅正在上升。公司想要保衛自己。",
-      "body_zh": "在德國襲擊失敗和塞爾維亞發生致命爆炸後，人們對能源、國防和交通基礎設施的擔憂日益加劇。"
     }
   ],
   "technical": [
@@ -3572,7 +3574,7 @@
     "https://living.taronews.tw/2026/12/18/1212873/",
     "https://www.cna.com.tw/news/afe/202612180287.aspx"
   ],
-  "newsUpdated": "2026-12-27 18:05（台北時間）",
+  "newsUpdated": "2026-12-28 00:57（台北時間）",
   "quotes": {
     "000001.SS": {
       "p": 3557.737,
@@ -3600,7 +3602,7 @@
       "p": 73800.0,
       "c": -2.12,
       "w": -1.47,
-      "v": 166237,
+      "v": 177347,
       "av": 224352,
       "hi": 115900.0,
       "lo": 65000.0,
@@ -3611,7 +3613,7 @@
       "p": 111500.0,
       "c": 1.46,
       "w": 17.12,
-      "v": 846933,
+      "v": 899371,
       "av": 960858,
       "hi": 212500.0,
       "lo": 83800.0,
@@ -3655,7 +3657,7 @@
       "p": 1178000.0,
       "c": 0.09,
       "w": -3.76,
-      "v": 1819439,
+      "v": 1938128,
       "av": 3431616,
       "hi": 2987000.0,
       "lo": 625000.0,
@@ -3666,7 +3668,7 @@
       "p": 598000.0,
       "c": -0.17,
       "w": 6.41,
-      "v": 55289,
+      "v": 62238,
       "av": 110340,
       "hi": 757000.0,
       "lo": 419000.0,
@@ -3699,7 +3701,7 @@
       "p": 285500.0,
       "c": -0.87,
       "w": 13.29,
-      "v": 48984,
+      "v": 50777,
       "av": 78640,
       "hi": 792000.0,
       "lo": 226500.0,
@@ -3710,7 +3712,7 @@
       "p": 326500.0,
       "c": 3.16,
       "w": 23.21,
-      "v": 1327648,
+      "v": 1284936,
       "av": 658415,
       "hi": 783000.0,
       "lo": 240500.0,
@@ -3721,7 +3723,7 @@
       "p": 278000.0,
       "c": -0.36,
       "w": 2.96,
-      "v": 159938,
+      "v": 152711,
       "av": 225940,
       "hi": 542000.0,
       "lo": 239500.0,
@@ -3732,7 +3734,7 @@
       "p": 183700.0,
       "c": 1.6,
       "w": 2.63,
-      "v": 13599728,
+      "v": 12222643,
       "av": 17425434,
       "hi": 374500.0,
       "lo": 118200.0,
@@ -3743,7 +3745,7 @@
       "p": 122800.0,
       "c": -0.89,
       "w": 0.66,
-      "v": 15648,
+      "v": 14958,
       "av": 20022,
       "hi": 183800.0,
       "lo": 105900.0,
@@ -3754,7 +3756,7 @@
       "p": 427500.0,
       "c": -0.93,
       "w": -9.91,
-      "v": 344534,
+      "v": 330630,
       "av": 505936,
       "hi": 723000.0,
       "lo": 259000.0,
@@ -3765,7 +3767,7 @@
       "p": 940000.0,
       "c": 1.18,
       "w": -3.69,
-      "v": 254960,
+      "v": 243159,
       "av": 740749,
       "hi": 2417000.0,
       "lo": 251000.0,
@@ -3776,7 +3778,7 @@
       "p": 271500.0,
       "c": -0.73,
       "w": 12.42,
-      "v": 79322,
+      "v": 70226,
       "av": 184482,
       "hi": 488000.0,
       "lo": 212000.0,
@@ -3787,7 +3789,7 @@
       "p": 981000.0,
       "c": -8.32,
       "w": 0.72,
-      "v": 29193,
+      "v": 28042,
       "av": 20081,
       "hi": 2188000.0,
       "lo": 712000.0,
@@ -3798,7 +3800,7 @@
       "p": 95300.0,
       "c": -1.35,
       "w": 4.27,
-      "v": 135442,
+      "v": 127689,
       "av": 283697,
       "hi": 177100.0,
       "lo": 79500.0,
@@ -3809,7 +3811,7 @@
       "p": 460500.0,
       "c": 3.6,
       "w": 18.08,
-      "v": 381295,
+      "v": 368393,
       "av": 404448,
       "hi": 822000.0,
       "lo": 307000.0,
@@ -3820,7 +3822,7 @@
       "p": 737000.0,
       "c": -0.67,
       "w": 16.25,
-      "v": 75321,
+      "v": 69895,
       "av": 146425,
       "hi": 1655000.0,
       "lo": 567000.0,
@@ -3831,7 +3833,7 @@
       "p": 27250.0,
       "c": 0.37,
       "w": -0.91,
-      "v": 884789,
+      "v": 839480,
       "av": 1729482,
       "hi": 69500.0,
       "lo": 24200.0,
@@ -3853,7 +3855,7 @@
       "p": 306000.0,
       "c": 5.52,
       "w": 4.97,
-      "v": 757252,
+      "v": 729509,
       "av": 597444,
       "hi": 388500.0,
       "lo": 146100.0,
@@ -3864,7 +3866,7 @@
       "p": 18800.0,
       "c": 0.48,
       "w": 6.64,
-      "v": 393768,
+      "v": 367811,
       "av": 1157851,
       "hi": 29550.0,
       "lo": 17150.0,
@@ -3875,7 +3877,7 @@
       "p": 278000.0,
       "c": -0.89,
       "w": 6.11,
-      "v": 187958,
+      "v": 177276,
       "av": 293312,
       "hi": 516500.0,
       "lo": 151300.0,
@@ -3886,7 +3888,7 @@
       "p": 159200.0,
       "c": -2.09,
       "w": -1.0,
-      "v": 183969,
+      "v": 171206,
       "av": 327685,
       "hi": 201000.0,
       "lo": 139500.0,
@@ -3897,7 +3899,7 @@
       "p": 54900.0,
       "c": -1.79,
       "w": 12.5,
-      "v": 2162819,
+      "v": 2074862,
       "av": 2602470,
       "hi": 139200.0,
       "lo": 38400.0,
@@ -3908,7 +3910,7 @@
       "p": 7020.0,
       "c": 0.57,
       "w": 0.43,
-      "v": 1322073,
+      "v": 1270097,
       "av": 1849737,
       "hi": 17950.0,
       "lo": 6380.0,
@@ -3919,7 +3921,7 @@
       "p": 13520.0,
       "c": -0.29,
       "w": 1.5,
-      "v": 284186,
+      "v": 255170,
       "av": 542390,
       "hi": 19590.0,
       "lo": 13100.0,
@@ -3930,7 +3932,7 @@
       "p": 158500.0,
       "c": 1.08,
       "w": 6.23,
-      "v": 597430,
+      "v": 563532,
       "av": 693039,
       "hi": 304000.0,
       "lo": 144900.0,
@@ -3941,7 +3943,7 @@
       "p": 30900.0,
       "c": 0.65,
       "w": 6.74,
-      "v": 961018,
+      "v": 909464,
       "av": 1420519,
       "hi": 64500.0,
       "lo": 28300.0,
@@ -3963,7 +3965,7 @@
       "p": 237500.0,
       "c": -0.63,
       "w": -2.46,
-      "v": 21764,
+      "v": 19087,
       "av": 44580,
       "hi": 335500.0,
       "lo": 210000.0,
@@ -3974,7 +3976,7 @@
       "p": 262000.0,
       "c": -1.13,
       "w": -1.32,
-      "v": 98552,
+      "v": 90989,
       "av": 196513,
       "hi": 437500.0,
       "lo": 187800.0,
@@ -3985,7 +3987,7 @@
       "p": 86000.0,
       "c": 0.35,
       "w": 4.88,
-      "v": 327333,
+      "v": 289098,
       "av": 1070957,
       "hi": 116500.0,
       "lo": 74600.0,
@@ -3996,7 +3998,7 @@
       "p": 177800.0,
       "c": 5.52,
       "w": 10.09,
-      "v": 1033863,
+      "v": 1014499,
       "av": 775309,
       "hi": 438000.0,
       "lo": 86600.0,
@@ -4007,7 +4009,7 @@
       "p": 212000.0,
       "c": -1.85,
       "w": -0.7,
-      "v": 300602,
+      "v": 265520,
       "av": 492441,
       "hi": 239047.62,
       "lo": 158500.0,
@@ -4018,7 +4020,7 @@
       "p": 98800.0,
       "c": -1.59,
       "w": 4.66,
-      "v": 14572,
+      "v": 13690,
       "av": 33279,
       "hi": 198500.0,
       "lo": 90400.0,
@@ -4040,7 +4042,7 @@
       "p": 149200.0,
       "c": 0.95,
       "w": 9.06,
-      "v": 149207,
+      "v": 138712,
       "av": 271173,
       "hi": 300500.0,
       "lo": 114000.0,
@@ -4051,7 +4053,7 @@
       "p": 113600.0,
       "c": 0.71,
       "w": 6.27,
-      "v": 243797,
+      "v": 212749,
       "av": 988618,
       "hi": 142500.0,
       "lo": 91000.0,
@@ -4073,7 +4075,7 @@
       "p": 134800.0,
       "c": -2.11,
       "w": -2.39,
-      "v": 68290,
+      "v": 63731,
       "av": 178564,
       "hi": 169000.0,
       "lo": 94000.0,
@@ -4084,7 +4086,7 @@
       "p": 92300.0,
       "c": -1.49,
       "w": 0.76,
-      "v": 277713,
+      "v": 261985,
       "av": 423893,
       "hi": 165400.0,
       "lo": 87700.0,
@@ -4095,7 +4097,7 @@
       "p": 185300.0,
       "c": -1.38,
       "w": 1.87,
-      "v": 29095,
+      "v": 27828,
       "av": 44343,
       "hi": 252000.0,
       "lo": 168600.0,
@@ -4117,7 +4119,7 @@
       "p": 143500.0,
       "c": 0.56,
       "w": 4.52,
-      "v": 320718,
+      "v": 272056,
       "av": 962014,
       "hi": 194500.0,
       "lo": 121400.0,
@@ -4172,7 +4174,7 @@
       "p": 443500.0,
       "c": -1.0,
       "w": -4.11,
-      "v": 35821,
+      "v": 34677,
       "av": 76886,
       "hi": 647000.0,
       "lo": 302000.0,
@@ -4216,7 +4218,7 @@
       "p": 133500.0,
       "c": -1.33,
       "w": 7.57,
-      "v": 104139,
+      "v": 96895,
       "av": 213725,
       "hi": 149800.0,
       "lo": 98000.0,
@@ -4304,7 +4306,7 @@
       "p": 64000.0,
       "c": -0.16,
       "w": -0.31,
-      "v": 17999,
+      "v": 16525,
       "av": 22965,
       "hi": 98100.0,
       "lo": 56100.0,
@@ -5833,7 +5835,7 @@
       "p": 70.44,
       "c": -0.4,
       "w": 1.32,
-      "v": 208997,
+      "v": 210225,
       "av": 1661962,
       "hi": 77.82,
       "lo": 53.3,
@@ -5866,7 +5868,7 @@
       "p": 482.6,
       "c": 1.58,
       "w": 7.22,
-      "v": 523243,
+      "v": 526256,
       "av": 606316,
       "hi": 485.0,
       "lo": 338.8,
@@ -5987,7 +5989,7 @@
       "p": 50.15,
       "c": 0.42,
       "w": 2.5,
-      "v": 1383143,
+      "v": 1383235,
       "av": 1861831,
       "hi": 56.56,
       "lo": 43.33,
@@ -5998,7 +6000,7 @@
       "p": 55.84,
       "c": 0.72,
       "w": 1.42,
-      "v": 1424575,
+      "v": 1431384,
       "av": 2653769,
       "hi": 58.58,
       "lo": 32.96,
@@ -6020,7 +6022,7 @@
       "p": 62.7,
       "c": 2.28,
       "w": 6.92,
-      "v": 1007299,
+      "v": 1034447,
       "av": 1756731,
       "hi": 97.3,
       "lo": 51.98,
@@ -6083,15 +6085,15 @@
       "t": 1798137899
     },
     "CNY=X": {
-      "p": 6.6808,
-      "c": 0.17,
-      "w": -0.36,
+      "p": 6.6803,
+      "c": 0.16,
+      "w": -0.37,
       "v": 0,
       "av": null,
       "hi": 7.028,
       "lo": 6.648,
       "cur": "CNY",
-      "t": 1798342235
+      "t": 1798387930
     },
     "COP": {
       "p": 136.24,
@@ -6108,7 +6110,7 @@
       "p": 48.73,
       "c": 0.47,
       "w": 5.04,
-      "v": 385814,
+      "v": 391189,
       "av": 3240902,
       "hi": 48.75,
       "lo": 36.55,
@@ -6284,7 +6286,7 @@
       "p": 49.22,
       "c": 1.12,
       "w": 8.92,
-      "v": 3164333,
+      "v": 3170760,
       "av": 4503707,
       "hi": 88.83,
       "lo": 35.78,
@@ -6317,7 +6319,7 @@
       "p": 59.7,
       "c": 0.44,
       "w": 2.51,
-      "v": 245168,
+      "v": 246155,
       "av": 1792609,
       "hi": 60.8,
       "lo": 48.29,
@@ -6377,7 +6379,7 @@
       "hi": 1587.7,
       "lo": 1308.56,
       "cur": "KRW",
-      "t": 1798259478
+      "t": 1798387973
     },
     "LIN": {
       "p": 508.25,
@@ -6405,7 +6407,7 @@
       "p": 715.0,
       "c": 0.96,
       "w": 1.74,
-      "v": 82107,
+      "v": 82105,
       "av": 141128,
       "hi": 722.4,
       "lo": 454.6,
@@ -6427,7 +6429,7 @@
       "p": 39.78,
       "c": 1.96,
       "w": 8.66,
-      "v": 2443753,
+      "v": 2448600,
       "av": 2948872,
       "hi": 62.34,
       "lo": 35.915,
@@ -6537,7 +6539,7 @@
       "p": 595.8,
       "c": 0.98,
       "w": 4.27,
-      "v": 184376,
+      "v": 184450,
       "av": 255304,
       "hi": 602.8,
       "lo": 437.4,
@@ -6735,7 +6737,7 @@
       "p": 10.74,
       "c": 1.0,
       "w": 5.6,
-      "v": 2938477,
+      "v": 3037573,
       "av": 24461939,
       "hi": 13.12,
       "lo": 8.938,
@@ -6757,7 +6759,7 @@
       "p": 189.72,
       "c": 1.2,
       "w": 5.94,
-      "v": 1561156,
+      "v": 1562353,
       "av": 2358779,
       "hi": 219.65,
       "lo": 127.5,
@@ -6801,7 +6803,7 @@
       "p": 263.55,
       "c": 1.48,
       "w": 7.33,
-      "v": 899137,
+      "v": 899170,
       "av": 1023868,
       "hi": 291.7,
       "lo": 198.0,
@@ -6861,7 +6863,7 @@
       "hi": 33.299,
       "lo": 31.1187,
       "cur": "TWD",
-      "t": 1798259478
+      "t": 1798387973
     },
     "UBSG.SW": {
       "p": 37.8,
@@ -7109,7 +7111,7 @@
       "p": 418.6,
       "c": 0.82,
       "w": 4.39,
-      "v": 20254,
+      "v": 20226,
       "av": 38172,
       "hi": 427.6,
       "lo": 301.2,
@@ -7117,5 +7119,5 @@
       "t": 1798043504
     }
   },
-  "pricesUpdated": "2026-12-27 18:05（台北時間）"
+  "pricesUpdated": "2026-12-28 00:57（台北時間）"
 }
