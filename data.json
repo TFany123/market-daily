@@ -8,8 +8,8 @@
     {
       "region": "台灣",
       "name": "加權指數",
-      "value": 37891.01,
-      "chg": -0.39,
+      "value": 37870.34,
+      "chg": -0.45,
       "note": "盤中高 39,409、低 38,131，成交約 1.02 兆元",
       "src": "https://living.taronews.tw/2026/12/18/1212873/",
       "sym": "^TWII"
@@ -44,8 +44,8 @@
     {
       "region": "日本",
       "name": "日經 225",
-      "value": 60009.59,
-      "chg": -0.39,
+      "value": 59947.27,
+      "chg": -0.49,
       "note": "週漲 5.07%，日銀升息至 1.5%",
       "src": "https://edgeconsultancykw.com/asia-market-wrap-18-december-2026/",
       "sym": "^N225"
@@ -61,8 +61,8 @@
     {
       "region": "韓國",
       "name": "KOSPI",
-      "value": 5191.3,
-      "chg": -1.05,
+      "value": 5139.09,
+      "chg": -2.05,
       "note": "外資持續賣超韓股",
       "src": "https://edgeconsultancykw.com/asia-market-wrap-18-december-2026/",
       "sym": "^KS11"
@@ -70,8 +70,8 @@
     {
       "region": "中國",
       "name": "上證綜指",
-      "value": 3559.82,
-      "chg": 0.06,
+      "value": 3553.67,
+      "chg": -0.11,
       "note": "",
       "src": "https://edgeconsultancykw.com/asia-market-wrap-18-december-2026/",
       "sym": "000001.SS"
@@ -79,8 +79,8 @@
     {
       "region": "中國",
       "name": "深證成指",
-      "value": 10335.71,
-      "chg": 0.25,
+      "value": 10274.88,
+      "chg": -0.34,
       "note": "",
       "src": "https://edgeconsultancykw.com/asia-market-wrap-18-december-2026/",
       "sym": "399001.SZ"
@@ -88,8 +88,8 @@
     {
       "region": "香港",
       "name": "恒生指數",
-      "value": 22505.67,
-      "chg": -0.84,
+      "value": 22383.55,
+      "chg": -1.38,
       "note": "週線仍收黑",
       "src": "https://edgeconsultancykw.com/asia-market-wrap-18-december-2026/",
       "sym": "^HSI"
@@ -97,8 +97,8 @@
     {
       "region": "歐洲",
       "name": "STOXX 600",
-      "value": 658.61,
-      "chg": 1.24,
+      "value": 659.15,
+      "chg": 0.08,
       "note": "科技類股 +1.9% 領漲",
       "src": "https://edgeconsultancykw.com/europe-market-wrap-18-december-2026/",
       "sym": "^STOXX"
@@ -106,8 +106,8 @@
     {
       "region": "歐洲",
       "name": "德國 DAX",
-      "value": 26305.62,
-      "chg": 1.41,
+      "value": 26335.14,
+      "chg": 0.11,
       "note": "",
       "src": "https://edgeconsultancykw.com/europe-market-wrap-18-december-2026/",
       "sym": "^GDAXI"
@@ -124,8 +124,8 @@
     {
       "region": "歐洲",
       "name": "法國 CAC 40",
-      "value": 8382.2,
-      "chg": 0.32,
+      "value": 8392.28,
+      "chg": 0.12,
       "note": "",
       "src": "https://edgeconsultancykw.com/europe-market-wrap-18-december-2026/",
       "sym": "^FCHI"
@@ -135,18 +135,18 @@
     {
       "name": "黃金（期貨）",
       "unit": "美元/盎司",
-      "value": 3614.6,
-      "chg": -0.88,
-      "week": -1.72,
+      "value": 3616.0,
+      "chg": -0.84,
+      "week": -1.68,
       "src": "https://financefeeds.com/gold-price-today-gold-ends-week-near-3658-as-fed-hike-bets-threaten-christmas-recovery/",
       "sym": "GC=F"
     },
     {
       "name": "布蘭特原油",
       "unit": "美元/桶",
-      "value": 88.45,
-      "chg": 0.26,
-      "week": -1.74,
+      "value": 88.28,
+      "chg": 0.07,
+      "week": -1.93,
       "src": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/",
       "sym": "BZ=F",
       "note": "近月期貨"
@@ -154,9 +154,9 @@
     {
       "name": "WTI 原油",
       "unit": "美元/桶",
-      "value": 81.18,
-      "chg": 0.31,
-      "week": -0.09,
+      "value": 80.86,
+      "chg": -0.09,
+      "week": -0.48,
       "src": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/",
       "sym": "CL=F"
     },
@@ -173,43 +173,43 @@
   "fx": [
     {
       "pair": "美元 / 新台幣",
-      "value": 33.045,
+      "value": 33.056,
       "note": "升 1.5 分，週線連 3 黑",
       "src": "https://www.cna.com.tw/news/afe/202612180199.aspx",
       "sym": "TWD=X",
-      "chg": 0.19
+      "chg": 0.22
     },
     {
       "pair": "美元 / 日圓",
-      "value": 162.099,
+      "value": 162.71,
       "note": "盤中報價；日銀升息後日圓仍弱",
       "src": "https://edgeconsultancykw.com/asia-market-wrap-18-december-2026/",
       "sym": "JPY=X",
-      "chg": 0.18
+      "chg": 0.56
     },
     {
       "pair": "美元 / 韓元",
-      "value": 1334.08,
+      "value": 1339.22,
       "note": "韓元連 2 日走升",
       "src": "https://en.sedaily.com/economy/2026/12/18/won-closes-at-1338-as-euro-and-yen-strength-weakens-dollar",
       "sym": "KRW=X",
-      "chg": 0.1
+      "chg": 0.48
     },
     {
       "pair": "歐元 / 美元",
-      "value": 1.0691,
+      "value": 1.0687,
       "note": "趨勢偏弱，支撐 1.0663",
       "src": "https://nordfx.com/market-news/forex-cryptocurrency-forecast-december-21-25-2026",
       "sym": "EURUSD=X",
-      "chg": -0.13
+      "chg": -0.16
     },
     {
       "pair": "美元 / 人民幣",
-      "value": 6.683,
+      "value": 6.6718,
       "note": "人行中間價約 6.70–6.72",
       "src": "https://www.newsquawk.com/headlines/pboc-set-usdcny-midpoint-at-67060-vs-exp-67015-prev-67087",
       "sym": "CNY=X",
-      "chg": 0.18
+      "chg": 0.01
     }
   ],
   "cpi": [
@@ -375,28 +375,396 @@
   ],
   "news": [
     {
-      "tag": "自由財經",
-      "group": "台灣",
-      "title": "美歐貨幣政策分歧擴大！歐元恐創2015年來最大年度跌幅 日圓面臨干預風險",
-      "body": "〔財經頻道／綜合報導〕全球主要貨幣走勢持續受到美歐貨幣政策分歧影響，美元維持強勢，歐元則可能創下2015年以來最差年度表現。另一方面，日圓兌美元匯率逼近162的重要關卡，再度引發市場對日本政府可...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5685541",
-      "time": "12/28 10:32"
+      "tag": "華爾街日報市場",
+      "group": "美國",
+      "title": "Trump’s Military Attack on Cuba",
+      "body": "Plus, skyrocketing health costs hit jobs and pay, and Trump warns a Chinese attack on Taiwan could be ‘inevitable’ due to a chip export bill",
+      "src": "https://www.wsj.com/finance/investing/trumps-military-attack-on-cuba-e0fd3336?mod=rss_markets_main",
+      "time": "12/28 19:01",
+      "title_zh": "川普對古巴的軍事攻擊",
+      "body_zh": "此外，飆升的醫療成本打擊了就業和薪資，川普警告稱，由於晶片出口法案，中國對台灣的攻擊可能是“不可避免的”"
     },
     {
       "tag": "自由財經",
       "group": "台灣",
-      "title": "晶片管制利空台股失守3萬8 法人呼籲避免情緒性追高殺低",
-      "body": "美國晶片出口管制政策再掀波瀾，台股年底行情遭遇亂流！今（28）日台股早盤一度重挫逾800點，跌破3萬8千點整數關卡，台積電及大型電子權值股同步走弱，市場賣壓湧現。法人分析...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5685531",
-      "time": "12/28 10:31"
+      "title": "吳乃仁主張債務分攤 台糖：持續協商並向外說明",
+      "body": "針對媒體報導台糖前董事長吳乃仁主張債務分攤一事，台糖今（28）日表示，針對4位債務人，台糖陸續採取各項法律行動，包括依法向法院聲請強制執行，聲請法院查調4位債務人財產狀況...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5686172",
+      "time": "12/28 18:54"
+    },
+    {
+      "tag": "CNBC",
+      "group": "美國",
+      "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+      "body": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensiv…",
+      "src": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+      "time": "12/28 18:52",
+      "title_zh": "川普稱美國對古巴發動“精確打擊”",
+      "body_zh": "川普表示，古巴的一處軍事設施被用來建造可能威脅美國的攻擊無人機，並警告說，如果古巴發動進攻，美國將做出更嚴厲的反應。"
+    },
+    {
+      "tag": "CNBC",
+      "group": "美國",
+      "title": "Stock futures fall at start of final trading week of 2026 as traders weigh Cuba strike: Live updates",
+      "body": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the top two economies.",
+      "src": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+      "time": "12/28 18:47",
+      "title_zh": "由於交易員權衡古巴罷工，股票期貨在 2026 年最後一個交易週開始下跌：即時更新",
+      "body_zh": "通膨擔憂繼續令美國市場承壓，而加強對中國科技限制的立法可能會加劇兩大經濟體之間的緊張關係。"
     },
     {
       "tag": "自由財經",
       "group": "台灣",
-      "title": "中國若攻台恐付出代價！台灣「3張王牌」曝光",
-      "body": "〔財經頻道／綜合報導〕美國部分高層官員將2027年視為台灣安全局勢的關鍵年份，台海情勢再受關注。儘管美國情報界評估中國並未計畫在2027年攻台，也沒有設定明確時間表，但對台動武的威脅仍存在。外媒...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5685469",
-      "time": "12/28 10:29"
+      "title": "穩懋、華星光爆違約交割 金額合計2560.15萬元",
+      "body": "近期台股波動劇烈，今日櫃買中心公告2筆違約交割，穩懋（3105）、華星光（4979）達違約交割資訊揭露標準，合計金額逾2560.15萬元。 穩懋違約交割1482.5萬...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5686163",
+      "time": "12/28 18:46"
+    },
+    {
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "矽光子力拚「兆元產業」！經長：2031年全球市占要衝5成",
+      "body": "經濟部長龔明鑫今（28）日表示，目前經濟部已攜手20家台廠開發出與國際同步的3.2 Tbps（兆位元／秒）的矽光子光電模組，未來將力拚2029年完成領先國際的12.8 T...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5686138",
+      "time": "12/28 18:41"
+    },
+    {
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "政府資安演練揪近400個漏洞！「存取控管」問題最多",
+      "body": "數位發展部資通安全署今（28）日公布115年政府網路攻防演練成果，今年針對中央及地方政府共72個機關、以及關鍵基礎設施提供者進行實兵檢測，亦將物聯網設備（IoT）納入重點...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5686123",
+      "time": "12/28 18:38"
+    },
+    {
+      "tag": "Yahoo股市",
+      "group": "台灣",
+      "title": "又有韭菜翻車！穩懋、華星光爆違約交割2560萬元 穩懋今年第5度上榜",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMiswNBVV95cUxORjdOWTYwTWNVczlrN2RqQ09WS2ZHcmdfZERXZ2FnUWpXMTU0a0VJTWJIUXRZdnd4a3lpNlA4bldjTVRZVmJsYmVXeUhrMTRXUFpYNDIyY2ZnM1RtOTJsNms3eTJnMkJaaExwaFJLZDhJamRoY2wtTmNONGIzQnIzcVhfR3hTa1lmRVg5ZnFnN01lT0ctelFoWTF5YV9XRHB6TlVkdkVmRFVGdWtLTnpvWFg5eUlvZkRoVVhHSFJtY0lUdmNtTVJPS3hlNUNhZks1eldJQ281V1lZQnV0YmRXel95WVJkckJNdHJ3MFVRZnFsdlF4aF9lYnU5dmkwdkk2TGo3ZEJXYVRnQThVdzg0OFdhaWhSeWZWZUxLWnhuY1ZNVFJPUDJ2ZHpfQVJCZUt3b3JYZ1FnUFRoVlVKMTlLcVFrX2xFTGRTdWdWZXdMb3JMVUFmNjl0cDFFb0hjbVVoa3BCelNRa2Y3c0EzZGFLS0xPR2EzQXZQVzI2QTBCQUVMRGN0NmpJa3RoUmRhTFlqeDFYNXNDVVUyUHRFQ2ZvYWRLQ1BLR2VvNTRuMDE1c19lVlk?oc=5",
+      "time": "12/28 18:35"
+    },
+    {
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "央行升息半碼效應！銀行準備金乙戶利率今起調升",
+      "body": "中央銀行17日決議升息半碼（0.125個百分點）後，銀行業陸續調整存款牌告利率。為反映銀行存款利率調升，央行宣布，自12月28日起，同步調整金融機構存放央行準備金乙戶存款...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5686122",
+      "time": "12/28 18:34"
+    },
+    {
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "台達電深化泰國布局 砸11億元向致茂採購設備",
+      "body": "電源大廠台達電（2308）持續強化東南亞營運布局，旗下泰達電今年8月底迄今，累計向致茂（2360）取得3340萬美元（約新台幣11.05億元）營業用設備，因應AI資料中心...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5686110",
+      "time": "12/28 18:31"
+    },
+    {
+      "tag": "MarketWatch",
+      "group": "美國",
+      "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+      "body": "“He has given them until March 2027 to move out.”",
+      "src": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "time": "12/28 18:30",
+      "title_zh": "我哥哥收留了我們的父親──現在他要把我的姊妹趕出我們家。我能做些什麼？",
+      "body_zh": "“他要求他們在 2027 年 3 月之前搬出去。”"
+    },
+    {
+      "tag": "華爾街日報市場",
+      "group": "美國",
+      "title": "The Investing Calls I Got Right—and Wrong—and What It Means for the Year Ahead",
+      "body": "Three big investment calls mattered in 2026: Recognize the AI bubble, recognize the gold bubble and buy the dollar.",
+      "src": "https://www.wsj.com/finance/stocks/the-investing-calls-i-got-rightand-wrongand-what-it-means-for-the-year-ahead-bbb0361f?mod=rss_markets_main",
+      "time": "12/28 18:30",
+      "title_zh": "我的正確和錯誤的投資判斷及其對未來一年的意義",
+      "body_zh": "2026 年三大投資呼籲至關重要：認識到人工智慧泡沫、認識到黃金泡沫和買入美元。"
+    },
+    {
+      "tag": "華爾街日報市場",
+      "group": "美國",
+      "title": "These Chip Stocks Offer AI Rewards Without All the Risk",
+      "body": "The use of old-school, analog chips is growing fast in cars, medical devices and smartphones.",
+      "src": "https://www.wsj.com/tech/these-chip-stocks-offer-ai-rewards-without-all-the-risk-d2676836?mod=rss_markets_main",
+      "time": "12/28 18:30",
+      "title_zh": "這些晶片股提供人工智慧回報而無需承擔所有風險",
+      "body_zh": "老式類比晶片在汽車、醫療設備和智慧型手機的使用正在快速成長。"
+    },
+    {
+      "tag": "華爾街日報市場",
+      "group": "美國",
+      "title": "Munis Are Now Offering Stock-Like Returns—at a Fraction of the Risk",
+      "body": "Yields are the highest in nearly 20 years, offering returns rivaling the stock market.",
+      "src": "https://www.wsj.com/finance/investing/munis-are-now-offering-stock-like-returnsat-a-fraction-of-the-risk-ecb7af88?mod=rss_markets_main",
+      "time": "12/28 18:30",
+      "title_zh": "市政債券現在提供類似股票的回報——風險僅為股票的一小部分",
+      "body_zh": "收益率達到近20年來的最高水平，提供的回報可與股票市場相媲美。"
+    },
+    {
+      "tag": "華爾街日報國際",
+      "group": "國際",
+      "title": "Mexico’s Drug Lords Can’t Shake Their Cute Nicknames",
+      "body": "Aliases often last a lifetime in the criminal underworld. That’s bad news for ‘La Barbie’ and ‘El Winnie Pooh.’",
+      "src": "https://www.wsj.com/world/americas/mexicos-drug-lords-nicknames-el-chapo-64813307?mod=rss_worldnews",
+      "time": "12/28 18:30",
+      "title_zh": "墨西哥毒梟無法擺脫他們可愛的綽號",
+      "body_zh": "化名往往在黑社會中持續一生。這對「芭比娃娃」和「小熊維尼」來說是個壞消息。"
+    },
+    {
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "大手筆! 長榮海斥資56億向榮運租7.9萬只貨櫃7年",
+      "body": "繼今年3月長榮斥資4730.45萬美元、約台幣15.12億元向榮運子公司立盛企業租2.5萬只貨櫃、7年合約後，長榮今（13）日再宣布，子公司長榮亞洲因應營運需要，擬向關係...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5686099",
+      "time": "12/28 18:29"
+    },
+    {
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "00929成分股16進16出 台積電入列、鴻海遭刪",
+      "body": "（中央社記者何秀玲台北28日電）台灣指數公司今天公告指數定期審核結果，高股息ETF復華台灣科技優息（00929）所追蹤的「台灣指數公司特選台灣上市上櫃科技優息指數」，成分股16進16出，包括台積電、宏碁等16檔新入列；鴻海、聯電等16檔遭刪除。",
+      "src": "https://www.cna.com.tw/news/afe/202612280241.aspx",
+      "time": "12/28 18:29"
+    },
+    {
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "2026年話題韓劇 《鐵拳教育》對應社會問題奪冠",
+      "body": "AI軟體服務廠商意藍資訊（6925）旗下的「Social Lab社群實驗室」今日透過意藍產品「OpView社群口碑資料庫」追蹤，發布2026年的年度話題韓劇排行，因反映現...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5686080",
+      "time": "12/28 18:27"
+    },
+    {
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "傳吳乃仁主張4人分攤賠償 台糖：依法追討雙方持續協商",
+      "body": "（中央社記者梁家柔台北28日電）台糖前董事長吳乃仁因台糖土地案，需賠償台糖新台幣1.8億元，有媒體報導吳乃仁主張4人債務分攤，對此台糖今天表示，先前立法院審查台糖預算時，經濟部已承諾督導台糖於2個月內盡量來處理，雙方持續進行討論，將會持續協商，並適時向外說明。",
+      "src": "https://www.cna.com.tw/news/afe/202612280237.aspx",
+      "time": "12/28 18:18"
+    },
+    {
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "封關倒數成交量急凍 新台幣小升收33.031元",
+      "body": "（中央社記者潘姿羽台北28日電）2026年封關進入倒數，匯市成交量能急凍，新台幣兌美元今天收盤收33.031元，小升1.2分，匯價連3升，不過台北及元太外匯市場總成交金額萎縮至13.875億美元，為今年以來次低紀錄。",
+      "src": "https://www.cna.com.tw/news/afe/202612280236.aspx",
+      "time": "12/28 18:14"
+    },
+    {
+      "tag": "紐約時報商業",
+      "group": "美國",
+      "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+      "body": "The city-state is under mounting pressure to demonstrate that it is not a conduit for advanced American technology that Washington is trying to keep out of Chi…",
+      "src": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+      "time": "12/28 18:11",
+      "title_zh": "新加坡就 Nvidia 晶片轉移案向 Megaspeed 收取費用",
+      "body_zh": "這個城邦面臨越來越大的壓力，需要證明它不是華盛頓試圖阻止美國先進技術進入中國的管道…"
+    },
+    {
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "仁寶台大聯合研發中心揭牌 聚焦前瞻量子計算與異質混合運算",
+      "body": "（中央社記者吳家豪台北28日電）代工廠仁寶電腦今天宣布，與國立台灣大學電機資訊學院成立聯合研發中心，聚焦前瞻量子計算與量子通訊系統、關鍵控制模組開發，以及HPC-AI-QPU異質混合運算架構，加速量子科技從實驗室走向可規模化部署的商業解決方案。",
+      "src": "https://www.cna.com.tw/news/afe/202612280233.aspx",
+      "time": "12/28 18:07"
+    },
+    {
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "景氣燈號連12紅創紀錄 國發會估明年成長溫和穩健",
+      "body": "（中央社記者潘姿羽台北28日電）國發會今天公布的11月景氣燈號連續第12個月亮出代表「熱絡」的紅燈，續寫史上最長紅燈紀錄。國發會經濟發展處處長陳美菊表示，儘管美中科技角力、出口管制等因素影響金融面表現，實質經濟依舊穩健，預期明年將呈現溫和穩健成長。",
+      "src": "https://www.cna.com.tw/news/afe/202612280232.aspx",
+      "time": "12/28 18:07"
+    },
+    {
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "美國連45季居國銀最大曝險國 美中曝險差距再創新高",
+      "body": "（中央社記者梁家柔台北28日電）中央銀行今天公布9月底國家風險統計，依直接交易對手基礎統計的外國債權，美國已經連續45季蟬聯國銀最大曝險國，金額續創歷史新高；對中曝險金額則季減13.72億美元，排名維持第3，而國銀對美中曝險的差距也持續擴大，連續14季突破千億美元規模，也再創新高紀錄。",
+      "src": "https://www.cna.com.tw/news/afe/202612280230.aspx",
+      "time": "12/28 18:05"
+    },
+    {
+      "tag": "MarketWatch",
+      "group": "美國",
+      "title": "Check out the holiday decor of Jonathan Scott’s and Zooey Deschanel’s $9.5 million L.A. home",
+      "body": "“Property Brothers” star Jonathan Scott has opened the doors of the Los Angeles home he shares with fiancé, Zooey Deschanel, to show off the couple’s lavish Ch…",
+      "src": "https://www.marketwatch.com/story/check-out-the-holiday-decor-of-jonathan-scotts-and-zooey-deschanels-9-5-million-l-a-home-4aa5e4e8?mod=mw_rss_topstories",
+      "time": "12/28 18:02",
+      "title_zh": "看看喬納森·斯科特 (Jonathan Scott) 和佐伊·丹斯切爾 (Zooey Deschanel) 在洛杉磯價值 950 萬美元的住宅中的節日裝飾",
+      "body_zh": "《地產兄弟》明星喬納森·斯科特打開了他與未婚夫佐伊·丹斯切爾在洛杉磯的家的大門，展示了這對夫婦的奢華生活…"
+    },
+    {
+      "tag": "紐約時報商業",
+      "group": "美國",
+      "title": "How One Trader Tried to Ride Out the Nvidia Storm",
+      "body": "Retail investors like Daniel Clay have poured into the stock market in recent years. Some have been getting a harsh lesson in the risks that come with that.",
+      "src": "https://www.nytimes.com/2026/12/28/business/nvidia-retail-investors.html",
+      "time": "12/28 18:01",
+      "title_zh": "一位交易員如何試圖安然渡過 Nvidia 風暴",
+      "body_zh": "近年來，像丹尼爾·克萊這樣的散戶投資者紛紛湧入股市。有些人已經從隨之而來的風險中得到了慘痛的教訓。"
+    },
+    {
+      "tag": "MarketWatch",
+      "group": "美國",
+      "title": "Singer James Taylor reveals likely cause of fire that destroyed his Massachusetts home",
+      "body": "Legendary singer James Taylor has revealed what he believes sparked the devastating fire that reduced his longtime Massachusetts home to ashes earlier this mon…",
+      "src": "https://www.marketwatch.com/story/singer-james-taylor-reveals-likely-cause-of-fire-that-destroyed-his-massachusetts-home-6188b72b?mod=mw_rss_topstories",
+      "time": "12/28 17:58",
+      "title_zh": "歌手詹姆斯泰勒透露了他在馬薩諸塞州的家被燒毀的可能原因",
+      "body_zh": "傳奇歌手詹姆斯泰勒透露了他認為引發毀滅性大火的原因，這場大火將他在馬薩諸塞州的長期住所化為灰燼。"
+    },
+    {
+      "tag": "華爾街日報市場",
+      "group": "美國",
+      "title": "Stock Market Today: Stock Futures Drop After U.S. Strikes Cuba",
+      "body": "Trump's decision not to veto chip bill weighs on semiconductor stocks",
+      "src": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026?mod=rss_markets_main",
+      "time": "12/28 17:45",
+      "title_zh": "今日股市：美國攻擊古巴後股票期貨下跌",
+      "body_zh": "川普決定不否決晶片法案令半導體股承壓"
+    },
+    {
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "憂美晶片管制法衝擊亞股挫低 美打擊古巴美指期下跌",
+      "body": "（中央社香港28日綜合外電報導）美國總統川普昨天表示，他不會簽署美國國會通過的加強晶片出口管制法案，但會讓法案自動生效，亞洲股市今天大多收低。川普深夜宣布已對古巴發動打擊，美股指數期貨應聲跌。",
+      "src": "https://www.cna.com.tw/news/afe/202612280216.aspx",
+      "time": "12/28 17:32"
+    },
+    {
+      "tag": "Yahoo股市",
+      "group": "台灣",
+      "title": "美國打古巴！國銀對美曝險破2337億美元 連45季最大國",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPNmZlZE9wN2pfS0w1dDJ3N0tCbzdMZ3dSZHBpaC16VjQtU3MtU3BpT0E0WjB0NmZhTTEzSnpfQzU2S0dfbFZwOWJhSkt6QXUtaUZMLXppNnllOFp1THJHZkNPVXJmQVRLQXR4UGh5YXdudjdzb3BVdU9kcUt6QUNJR21Kb0FUOE53SXpHLUl3bXV0SXlGX1g4bWRNdkNWZWc1YlBwRGFUbUx5LUNhUlVidklVSUJjdVlIc1BtSDA2QmNHbEozODBuS3JTZnpLY1RqN1VFQmJ3N1BFWnlzUUFySFRlRldLNHFCNHRFUks3SmxDd1FPaU82cjJWUU5IbUhLbU5fVnJVR0w4enRDZVpoVUtEejBlZkljX3B1ZkJfSndsenJ4eEVsemJodUlIa0hlUXFWbFY5MFNCLVpCcmJsbXE1MGhDcTRVMmU3TWh0bHJ2a29EeDB6MXRMOEJsWVBy?oc=5",
+      "time": "12/28 17:30"
+    },
+    {
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "華新科看好明年3大成長引擎 AI業績占比拚3成",
+      "body": "（中央社記者鍾榮峰台北28日電）PSA華科事業群旗下被動元件廠華新科下午表示，人工智慧（AI）基礎建設、車用電子、低軌衛星為2027年3大成長動能，預估明年AI相關業務比重可提升至25%至30%。",
+      "src": "https://www.cna.com.tw/news/afe/202612280213.aspx",
+      "time": "12/28 17:26"
+    },
+    {
+      "tag": "BBC Business",
+      "group": "國際",
+      "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+      "body": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+      "src": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+      "time": "12/28 17:25",
+      "title_zh": "「我不是 10 號！」 - 您退回聖誕禮物的權利",
+      "body_zh": "消費者擁有各種退貨、換貨或退款的權利，但商店在每年的這個時候往往會加倍努力。"
+    },
+    {
+      "tag": "Yahoo股市",
+      "group": "台灣",
+      "title": "【Follow法人】外資連3買近372億元！加碼中信金逾7.5萬張 卻砍台新新光金逾2.7萬張",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxNeHNnU3k5OFJsV0J2TzNmckFGNmdnTGtBSWl4MHlvOEZQMzZNektNbmd2OFVwUjJGWG9FXzZxZTU1SEluN3dNdFJYZ3ZPUkplQ3RrdmtFTGJma090elJBZWVYdFVUWUtxeEZfNFZZOFBNUlpBNmVLSTBHem5obTV4N3EyNENZUExpZkMzek42aGQtSTlPeDU1VS12QzVCQm5QNDU3NHBtUWZRX3I0TXBJSGNZNGowSzl5dmQ5WXVhMkdqWHRCNUhhTk1MazhDSzBUX3laWEU3NDlYT1ZydXdxWUZIS2ZtN2ZEb25JSThGMmZsNXlmZ1dBd2NXRkFGTDJDTjhSTk5fSGRsUFlYYjhRcUZDZnNaVzVnZk9sVks1b0I0OWNqSFFaTnpjZ0Q0VHJhMHNRWUQwSHZYMkVQZVRSM0hTbUxNTnhVVUIyQldGOUxmOXVBaEZnOXBKYzcwamRNQjhzVXAzOWxVVmh4QmdYczZ0TE9iZjZ6V003NWo2WkRjWTlUMFltc0Y4V1FITWRFYjFfU19UcV96bDN2QkFSWjRxeWkwLWVHMEVyUXVfQXB0dWt0SnNyOWZvWDA1amkzNzhpVmo1TXltZ3dIcGRfa2NRRlJ2eHM?oc=5",
+      "time": "12/28 16:40"
+    },
+    {
+      "tag": "BBC Business",
+      "group": "國際",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "body": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "src": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "time": "12/28 16:29",
+      "title_zh": "川普表示他不會簽署嚴格限制人工智慧晶片出口的法案",
+      "body_zh": "唐納德·川普表示，該法案將損害美國與中國的關係，但他仍將允許該法案在沒有他簽署的情況下繼續前進。"
+    },
+    {
+      "tag": "Yahoo股市",
+      "group": "台灣",
+      "title": "台股5萬點還來嗎？國泰證期名師估：最樂觀6萬點、最慘恐剩3萬3",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMipANBVV95cUxNWFRQRUlRVFVMc3RsWEluMnJLSjQyVm1NaEU0d3pSaVlrT2FoaVFaazh5RDR2RFRBbGtJUG5TN2swNGx5aDhlRTZaaldacVQ1SnNmNGJzdjZUM2hFOFlxZFllTHhOYmF6d3A0SkJ0cS01Snl2NWFLbTVmX241eHJaRDk1VEJZQThERWd4NHdTTURWMHhvQTZTS1VBU2xWck9PclFaZ21jNVE3Tk5vUUI5MU9FM3k2Q3RvZ1JjRmZIRGxMaUhkNG1hX0kxWWUydWhpSS1Lek5QZWdnYU05WEJ1a0JrZ21OWjItU2hQNlNRQW9UOGFUUmFNWU5Dci16c2h6dGpfcW15cXRUQk1MN1BFNlNXbE9oUmw2YURrQzZqRHNfZEJIdEJ0TmJsbkxURmR4RFF3M0NqZC1qUnp1aXFjdGxta1NVZHA1QnBwMmlPWG1Id0V3bnQ1Um1kTWl6b3ZnUG43RVRGbkhGSEpKZTduSHJMVUdoaUthcFhOeUtnZjIySXJuUG9lU21aU0tMNGxzVldpbW81b1VrSEZMUEJJMVR5ek8?oc=5",
+      "time": "12/28 16:17"
+    },
+    {
+      "tag": "聯合新聞網",
+      "group": "台灣",
+      "title": "新加坡起訴Megaspeed！涉非法轉移53億伺服器 包含華碩設備",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85UmZEWTYtNk5IaTJSOUpQaFowQk5RRlNkY1dQcjJjWlVjcjRibVMzMG5neXhyVW81VC1yZTlFb3BUZzZZNHhJc21RbmdxYURQ0gFWQVVfeXFMTktxMXBCbnBoTXJWdG5NRTBsLXc3a3JfS1VwbGs4MHhUZnhDSk1BNW1lSXo4b2VienVWeTc2Uk5JaU5WNEZFZXQ5NVZqeTZTVEFLVndCTEE?oc=5",
+      "time": "12/28 15:11"
+    },
+    {
+      "tag": "Yahoo股市",
+      "group": "台灣",
+      "title": "抽中一張有望賺4萬元！Buffet龍頭饗賓申購凍結市場資金137億元 中籤率僅1.83%",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMivgNBVV95cUxOU1U1Z2xNSEZuZXhmWXNOSTQ5OFA4TkpzQ1B0WnpVanAyMFBQWjJmQnNqUUluV1NoSkYzTTFWbEpDVGhTNENFMzg1VWVybWZlY3g5cUw2emJraFdKeFdkVUJlYTNXR2FxUWVVYm9DaGVvT2dpQjBOaTlrSF9NQ25PWWN1VE45ZE81RnBfYTJkaGdDQUluSmpKTnFPb3oyN1RCV3g0eEZIcDVqMWg0VkpLOFh3Tm5hOTduTEJZTVBxWENINWpWTWZiTlpVMDZQcW1sa0lXb0Q1X0phbGlMR1l1VnR4V3lkVUNtOEJTSlM2eF81QWxoMkdpUUdDQ0h4YzZHcHgyV1laalR6NVFURmVIcUJqVmtHMkw4QjdKNTQ3TVpVbDNMYTBMT1VfNGlMLVNiX0dwUHZQV3NJTTloeG1hX2pTZHZzcGJFWWlhbG84TnhBV3VmVThwclRFNzdWakxoTUo2YTdKYWFDNm5qUHg0ampEZ3E4VE9UUl9aazZlenZQeV80bGNubnU5RG5LMmlrM2ctRUlvMEJOdk8wU3MtSURnNS1kMWRGZkZiX0dTdTZMRTVCVXNNRExFQVJKdw?oc=5",
+      "time": "12/28 15:10"
+    },
+    {
+      "tag": "華爾街日報國際",
+      "group": "國際",
+      "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+      "body": "Authorities said the company whose executive had an affair with Jensen Huang conspired to illegally transfer nearly $162 million worth of servers.",
+      "src": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews",
+      "time": "12/28 14:07",
+      "title_zh": "新加坡對採用 Nvidia AI 晶片的伺服器傳輸收取 Megaspeed 費用",
+      "body_zh": "當局稱，其高管與黃仁勳有染的公司合謀非法轉讓價值近 1.62 億美元的伺服器。"
+    },
+    {
+      "tag": "華爾街日報國際",
+      "group": "國際",
+      "title": "Trump Warns Chinese Attack on Taiwan ‘Inevitable’ Due to Chip Bill",
+      "body": "Trump said the export control legislation Congress passed could lead to “World War III” but will allow the measure to become law",
+      "src": "https://www.wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4?mod=rss_worldnews",
+      "time": "12/28 13:43",
+      "title_zh": "川普警告稱，由於晶片法案，中國對台灣的攻擊“不可避免”",
+      "body_zh": "川普表示，國會通過的出口管制立法可能導致“第三次世界大戰”，但將允許該措施成為法律"
+    },
+    {
+      "tag": "CNBC",
+      "group": "美國",
+      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "body": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+      "src": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "time": "12/28 12:04",
+      "title_zh": "新加坡指控 Nvidia 前客戶 Megaspeed 涉嫌犯罪所得逾 1.62 億美元",
+      "body_zh": "Megaspeed 被指控密謀轉讓 576 台 Nvidia 驅動的伺服器，價值 1.6184 億美元，檢察官稱這些伺服器是犯罪所得。"
+    },
+    {
+      "tag": "BBC Business",
+      "group": "國際",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "body": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "src": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "time": "12/28 11:37",
+      "title_zh": "新加坡成為第一個就 Nvidia 晶片醜聞指控 Megaspeed 的國家",
+      "body_zh": "該公司因涉嫌晶片走私以及前高管與黃仁勳的婚外情而受到審查。"
+    },
+    {
+      "tag": "Yahoo股市",
+      "group": "台灣",
+      "title": "台股年底行情泡湯？晶片禁令元旦上路 專家揭台積電、輝達變數",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPT2hZSkttUDNwRnRJcmQzVzUxOHowbmdvLUc0UTctNnNTcVdfS2lZRWNSNVhnZ05kYVpfbUVsTHNZbVR1SGhIMGZ2NHl1WmE4YnBaLVpna3NjUVR5TmgzT2NMZlhhMUo3bThCX0IzRmJxTUxUS2YwUWc2U2d0cFg4Mkw3UjVzYmJ6NnBsWVBQdHdEYWVvSXE2NFdqVVc1REx5bFZLYW1aUnNWRVRvTFhsSG1MLUVFeEdjT210V2VfX25QX3lHNi0yVmlaRXRnYW9EVDY3a09ZRnhCbElXUlFnaGVBUGJLUkVZeG1jQlhQZTE5QkF4c2k3dXF0ZUtSeWRIRFk1RkJfT1l2SzhCSkJVT1N2QXhtLTc4MzB2cmVLTGxUSFRyWFE3Rl9MY0JScDcxMFBaUGZJRTFvUWw0MXRjNDEwSWtaSm9KeERGNjRfaDh6ZEdMV0YzOEswWG9NekVZTFZQUGJSU2N4T2JGOWJnS0lpbndvWFdHX1F0azljWGdGU2szaTY0blpuR2kyc0djV2s3ZlFXcw?oc=5",
+      "time": "12/28 11:21"
+    },
+    {
+      "tag": "BBC",
+      "group": "台灣",
+      "title": "特朗普稱不會簽署晶片出口管制法案「免損中美關係」",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GMHV0RHNDaDdnOVdmZEhBcTZwREJ2VzdaSm9CdldZZFNpUWZycmxBU2JPU0ZFa0k1SVZyZDVLenI2QWFLbHotYklnQUNIN0hqWENQTm55SEdmd1ZUd0I0UFVaVUlRN2PSAWxBVV95cUxNMnFQQlhoVFNtTDlsVHU3TzlXV1RtdDBIQ1B3N0dnNmMyM05nNDVoNnpGY1JVQ0puY0JSWm1TZXhIVUJ5ZkJLUWpUd2JmeXljY082R1dRLXZyay1nUzA1alFtWElQb0tBakFBM3M?oc=5",
+      "time": "12/28 11:04"
+    },
+    {
+      "tag": "華爾街日報國際",
+      "group": "國際",
+      "title": "China Has Edge Over U.S. as It Races to Bring Robots to Battlefield",
+      "body": "The country is harnessing its expertise as it experiments with robots across a range of applications.",
+      "src": "https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb?mod=rss_worldnews",
+      "time": "12/28 11:00",
+      "title_zh": "中國競相將機器人帶入戰場，比美國更具優勢",
+      "body_zh": "該國正在利用其專業知識在一系列應用中對機器人進行實驗。"
     },
     {
       "tag": "CNBC",
@@ -404,47 +772,9 @@
       "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
       "body": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
       "src": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-      "time": "12/28 10:29"
-    },
-    {
-      "tag": "自由財經",
-      "group": "台灣",
-      "title": "中國2027攻台期限是真的嗎？美國情報揭開背後真相",
-      "body": "〔財經頻道／綜合報導〕美國總統川普近日警告國會議員，晶片出口管制法案可能使中國攻打台灣「不可避免」，但美國國家情報總監辦公室今年3月發布的《2026年度威脅評估報告》稱，中國領導人目前沒有在2...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5685423",
-      "time": "12/28 10:23"
-    },
-    {
-      "tag": "自由財經",
-      "group": "台灣",
-      "title": "台積電2027年股價怎麼走？歷史數據太驚人",
-      "body": "〔財經頻道／綜合報導〕台積電（TSMC）股價近年1月表現相當強勢，從2021年至2026年已連續6年開紅盤，平均漲幅達約10%，2027年有望挑戰連7年上漲紀錄。不過，外媒分析歷史數據發現，台積...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5685466",
-      "time": "12/28 10:23"
-    },
-    {
-      "tag": "自由財經",
-      "group": "台灣",
-      "title": "黃仁勳風波只是前奏！輝達2027年3大危機曝光",
-      "body": "〔財經頻道／綜合報導〕輝達（Nvidia）2026年靠著AI晶片技術突破與營收創新高，持續穩坐AI市場龍頭，但亮眼成績背後，外部壓力也逐漸升高。從執行長黃仁勳捲入爭議、美國加強晶片出口管制，到微...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5685434",
-      "time": "12/28 10:21"
-    },
-    {
-      "tag": "自由財經",
-      "group": "台灣",
-      "title": "2027年租金補貼新規上路 每戶租賃面積需達2坪以上才能申請",
-      "body": "2027年租金補貼新規上路，新增每戶租屋面積至少要2坪的申請規定，內政部國土署指出，目前正在領取租金補貼核准戶，暫時還不會受到最小租賃面積限制，不過，租約期滿後、重...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5685522",
-      "time": "12/28 10:20"
-    },
-    {
-      "tag": "自由財經",
-      "group": "台灣",
-      "title": "台灣遭網攻次數居亞太之冠！資安業者點名5大產業高於全球平均",
-      "body": "網路安全解決方案業者Check Point發布的全球資安威脅調查指出，2026年11月，全球組織平均每週遭受2,332次網路攻擊，較去年同期增加16%。當月共通報1,12...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5685517",
-      "time": "12/28 10:16"
+      "time": "12/28 10:29",
+      "title_zh": "川普稱美聯儲是美國“最危險的敵人”，呼籲降低利率",
+      "body_zh": "川普：“美聯儲，而不是中國、俄羅斯或其他任何人，是我們國家最大、最危險的敵人”"
     },
     {
       "tag": "華爾街日報國際",
@@ -452,63 +782,9 @@
       "title": "Europe Hasn’t Made This Many Weapons Since the Cold War. It’s Still Not Enough.",
       "body": "The region is outpacing the U.S. in defense production growth for the first time in a generation.",
       "src": "https://www.wsj.com/world/europe/europe-hasnt-made-this-many-weapons-since-the-cold-war-its-still-not-enough-79db3f63?mod=rss_worldnews",
-      "time": "12/28 10:00"
-    },
-    {
-      "tag": "CNBC",
-      "group": "美國",
-      "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
-      "body": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
-      "src": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
-      "time": "12/28 09:54"
-    },
-    {
-      "tag": "CNBC",
-      "group": "美國",
-      "title": "Stock futures are slightly lower ahead of final trading week of 2026: Live updates",
-      "body": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the world's top two econo…",
-      "src": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
-      "time": "12/28 09:50"
-    },
-    {
-      "tag": "Yahoo股市",
-      "group": "台灣",
-      "title": "【Yahoo早盤】台股3萬8又失守！黑翻紅後急墜逾千點...分析師陳石輝：震盪盤勿追高",
-      "body": "",
-      "src": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxPb2NjTTg2MlhCZ0h2Mnp4SU5lNlljUHpRaWRvQm5ESDRBeWFTME5hWXV4cDZxTmdSa1dYRFpDVEZVM2ExZGNiRnk4Mlk2ejN2QUZpbnZxU3hnUDNpOExGWERydDhUNDhuVUpRaFRqM191V1dHNWVGaXY5Q2VnNnJWVFFpY0FpUVhzc3RRT19Va1lqUm8tLWRhQ0VYdUVoMFlMWjZxbzk5RlZmWV9DMFF0TW5QMUR4V2tCYnlLSHRxa0FEVC1yRWU2ZkxnN3JDMm5fTW5ORS1lelVLMEhXYUJGRUt0NHJwdHR4TGVmRlhWSTJrcnRrUjZhcmZVVHdaM094OXBwTDM2dmdpNWlUVGdON0wtQk5JV09ObjNId0FaS294Vi03WUppbUFJM0hGZENyZ0pscDdOWDFOWG5FMHhGY29GU2pTbDc0ZVNfMnVNODdoSFNPbDd5UHhEeGdMbzBMM0IwTXdVTnI1UzdFRHRZeWU4a2VheS16RXd2NzFjVVRyU3ZIcWVBU3ZlUzc3MFdZWm00YU02NVRTTTVoMEhMQnRsYy16Szl1Q3VDNG80dGNrb3I1Y1hocVZTbFpUSEVOcndYaFczVTM0NjQ1QU1jTWdjeXktdlFFdTRHaFlia2FjUVlNQU9WOE1hYmNUajZ4?oc=5",
-      "time": "12/28 09:36"
-    },
-    {
-      "tag": "中央社財經",
-      "group": "台灣",
-      "title": "台股早盤跌780點 科技股領跌",
-      "body": "（中央社記者張建中台北28日電）美股24日主要指數多數收高，與台股連動性高的費城半導體指數下跌88.01點，跌幅約0.9%，台指期夜盤下跌299點，台股今天早盤走勢震盪，最低滑落至37255點，約跌780點，電子股表現疲弱。",
-      "src": "https://www.cna.com.tw/news/afe/202612280025.aspx",
-      "time": "12/28 09:32"
-    },
-    {
-      "tag": "中央社財經",
-      "group": "台灣",
-      "title": "憂AI產業財務惡化 超大雲端業者違約避險成本飆新高",
-      "body": "（中央社倫敦27日綜合外電報導）由於市場擔憂人工智慧（AI）產業財務狀況恐將惡化，防範超大雲端業者債務違約的信用違約交換（CDS）避險成本今年飆升至歷史新高，相關交易量也大幅暴增。",
-      "src": "https://www.cna.com.tw/news/afe/202612280022.aspx",
-      "time": "12/28 09:14"
-    },
-    {
-      "tag": "中央社財經",
-      "group": "台灣",
-      "title": "新台幣開盤升0.3分 為32.04元",
-      "body": "（中央社台北28日電）台北外匯市場新台幣兌美元匯率今天以32.04元開盤，升0.3分。",
-      "src": "https://www.cna.com.tw/news/afe/202612280020.aspx",
-      "time": "12/28 09:06"
-    },
-    {
-      "tag": "中央社財經",
-      "group": "台灣",
-      "title": "台股開盤跌74.31點",
-      "body": "（中央社台北28日電）台北股市今天開盤跌74.31點，加權股價指數為37965.71點，成交金額新台幣29.88億元。1151228",
-      "src": "https://www.cna.com.tw/news/afe/202612280018.aspx",
-      "time": "12/28 09:05"
+      "time": "12/28 10:00",
+      "title_zh": "自冷戰以來，歐洲還沒有製造過這麼多武器。這還不夠。",
+      "body_zh": "該地區的國防生產成長在一代人中首次超過美國。"
     },
     {
       "tag": "MarketWatch",
@@ -516,7 +792,9 @@
       "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
       "body": "“I have no other income beyond Social Security, which I started receiving at 62.”",
       "src": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-      "time": "12/28 09:02"
+      "time": "12/28 09:02",
+      "title_zh": "「我不是華倫巴菲特」：我剛剛以 250 萬美元的價格出售了一處房產。我該如何取代每年15萬美元的租金收入？",
+      "body_zh": "“除了社會安全保障之外，我沒有其他收入，我從 62 歲開始領取社會安全保障。”"
     },
     {
       "tag": "MarketWatch",
@@ -529,52 +807,14 @@
       "body_zh": "美國國家安全局警告稱，人工智慧的自我改進能力可能會壓倒當前的安全防禦。"
     },
     {
-      "tag": "中央社財經",
-      "group": "台灣",
-      "title": "華邦電資訊系統遭駭 資料是否外洩在調查評估中",
-      "body": "（中央社記者張建中新竹28日電）記憶體廠華邦電今天公告，12月27日發現部分資訊系統遭不明人士未經授權存取情形，立即啟動資安事件應變程序，截至目前對營運與財務無重大影響，至於是否涉及資料外洩、相關資料內容及實際影響程度，仍在進一步調查及評估中。",
-      "src": "https://www.cna.com.tw/news/afe/202612280015.aspx",
-      "time": "12/28 08:23"
-    },
-    {
       "tag": "MarketWatch",
       "group": "美國",
       "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
       "body": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
       "src": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-      "time": "12/28 08:15"
-    },
-    {
-      "tag": "華爾街日報國際",
-      "group": "國際",
-      "title": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ Due to Chip Bill",
-      "body": "Trump said the export control legislation Congress passed could lead to “World War III” but will allow the measure to become law",
-      "src": "https://www.wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4?mod=rss_worldnews",
-      "time": "12/28 08:10"
-    },
-    {
-      "tag": "自由財經",
-      "group": "台灣",
-      "title": "川普不簽署也不否決 晶片管制法案逾「10天期限」將自動生效",
-      "body": "",
-      "src": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DZ1hjR2JRRXZiOVBHeUxQQzFLR19FYU5pTnQwM0dSOTZXdi1PTm5EUDRTTEhSZjRpaHNiY25US1owU0RZZ3djLWRYLUo5VlNubW5mdzlWc0xtejV1bExJ0gFkQVVfeXFMUG9wRkpjX0RNbm02SWE5SHNMbkZ1eW0yOWFBYnNOU25BTEZPUlFmWTJCMDRyUmEtZlhCY1dLb25vSVRSdHNXdHUwTFo5UTNpYVdIMVJvM0xvc2hpSzRKQ1Bidkx6Zw?oc=5",
-      "time": "12/28 08:01"
-    },
-    {
-      "tag": "Yahoo新聞",
-      "group": "台灣",
-      "title": "DeepSeek攜手華為 中國AI加速擺脫輝達依賴",
-      "body": "",
-      "src": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOVl9ubURlbG0tQ3MwMGhvQm5TbzBVTHBFYWZZODl1djhCRm9sVTNXRWVFMnpiT3Z3NHNYV0xuSG9zamlvVmhkaEU4Ry1lT1o1TlJhbVpkOVBPRzhweEppMjlkZ1lick9lTWxLNmFxd2xVNU44TFlJbjEtWGRCbzZPUVF6cEZMdjFyQ09lRlZKZmhHSE9jdVI1YXR2M1ZQazJsNVpCWFBGSEZSdHlwdmpfc1h3ZHpmbnVZajZiamN5Q3Q1QUZJa3pOR2VZajZYUUlWRTB0RjhXdnNKMDVPclF1dW9Qa1F0bjB1czRIa3pWWTN6NXNPQVdhc2pUd0k5YjRfa0dJNkgwS3BsZw?oc=5",
-      "time": "12/28 07:47"
-    },
-    {
-      "tag": "中央社財經",
-      "group": "台灣",
-      "title": "法人：台股2026年封關倒數 年底作帳行情受關注",
-      "body": "（中央社記者張建中台北28日電）美股24日主要指數多數收高，道瓊工業指數上漲432.69點，不過，費半指數下跌88.01點，台指期夜盤下跌299點。法人表示，台股距2026年封關步入倒數計時階段，市場關注年底集團與法人作帳行情。",
-      "src": "https://www.cna.com.tw/news/afe/202612280011.aspx",
-      "time": "12/28 07:44"
+      "time": "12/28 08:15",
+      "title_zh": "「我厭倦了被騙」：購買 SUV 可以打破我的“費率鎖定”，並使我 1,700 美元的汽車保險翻倍。我能做些什麼？",
+      "body_zh": "“幾年來，我們一直與一家大型汽車保險公司處於利率鎖定狀態。”"
     },
     {
       "tag": "華爾街日報國際",
@@ -582,15 +822,9 @@
       "title": "How Ukraine’s Invisible Infantry Is Forging a New Way of War as ‘Living Sensors’",
       "body": "Ukraine’s foot soldiers hide from Russian drones for months at a time, listening for enemy movements and fighting to stay alive.",
       "src": "https://www.wsj.com/world/how-ukraines-invisible-infantry-is-forging-a-new-way-of-war-as-living-sensors-925db4ea?mod=rss_worldnews",
-      "time": "12/28 07:00"
-    },
-    {
-      "tag": "Yahoo新聞",
-      "group": "台灣",
-      "title": "2027房市變局3／等新屋降價恐落空 建商董座示警：蛋黃區這類老屋也會跌",
-      "body": "",
-      "src": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPMWN5d1Rxakl3RUxTODZwZTI2dzZPNG01WVZQckpla29YZkVBUkkyUmszM0RWVHl6VERWR2cxQkQtYTFkZnNXaExyam54R1MyekdQOHVGeHV3ODdKb2tiUXhmTEVKX19KVW96aE5ycEVkMmpTdmlFSWZGOS1uYW1SQ254MGNfcGx4VnhyeDlJVm5pRWlIRnJubnJ5bkpEcW5mTUpBV0djakVmeW93NWZ5NzJZVDFCbnpJTmhERVJUNzFQYVVmOEw5MVF0V01WdXUzM0x5YVJ6U09qcUVrRkw1MFV1MThnaUdUZldBTUR3VUFjWTNCRTZ5YWpVY2lPV2lGenhxZzF5TlJIUzBhRVhzcWhaMGdMcU1GSGtzVHczaHJHaXFkWGhnTW9VZXhXaXJsNl9DWHNuNkpvQkxsT29HRUJpV2RTYVl4OHlHWlRBNHZGY2FZSDhHMXluV0ZOck5RX1dZcFl0dy13dzI5MW1LZjQ5bHFOcEZxT3JMT3BPX1QtcEEzS0lER05HQUtEdWNCQU95cG1kd1R6TWlHekpySEowd080SlZXV2JtZkd3?oc=5",
-      "time": "12/28 06:58"
+      "time": "12/28 07:00",
+      "title_zh": "烏克蘭隱形步兵如何打造「活體感測器」的新戰爭方式",
+      "body_zh": "烏克蘭的步兵一次要躲避俄羅斯無人機數月，監聽敵人的動向並為生存而戰。"
     },
     {
       "tag": "CNBC",
@@ -598,15 +832,9 @@
       "title": "Trump says he will let export-control bill become law without his signature",
       "body": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
       "src": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-      "time": "12/28 06:58"
-    },
-    {
-      "tag": "BBC Business",
-      "group": "國際",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "body": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
-      "src": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "time": "12/28 06:57"
+      "time": "12/28 06:58",
+      "title_zh": "川普表示，他將讓出口管制法案在沒有他簽署的情況下成為法律",
+      "body_zh": "如果川普在收到該法案後10天內既沒有簽署晶片出口法案也沒有否決該法案，那麼該法案將自動成為法律。"
     },
     {
       "tag": "MarketWatch",
@@ -614,23 +842,9 @@
       "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
       "body": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
       "src": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-      "time": "12/28 06:56"
-    },
-    {
-      "tag": "CNBC",
-      "group": "美國",
-      "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
-      "body": "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.",
-      "src": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
-      "time": "12/28 06:45"
-    },
-    {
-      "tag": "Yahoo股市",
-      "group": "台灣",
-      "title": "《貴金屬》回吐去年漲幅 貴金屬今年翻跌",
-      "body": "",
-      "src": "https://news.google.com/rss/articles/CBMingJBVV95cUxNSmRpbzJHUTY2V2xuY0swSk85RjBsOXJrdmNERlZuLXA1ZUZMcmpYa19icURaejdMdjRDZUdCZE1hVUVtN1BvdW5rUFRLeEZHVll0djYxTElXZWxaT1ByeXJNbnlhTUh0SE9iRkFkWjZVb1Y4OUdHeVJPX3dBbWlGREtjMDQtRWRKZVVJX3RYaGQ1UlBxZ1l0aWhVUnZIOEY5V2FuT0pWc1pMT1FzSE9RZWZPMkRHYlhzbVVrVXJCM2JxdTF4eUR5VXphV3BaWHMySlNLYmJKbkdhbG9UT2RiT3QwQnVwQ3JXOWVZbmxQU0xEVVRzdUpuVU0yRDR0RGtIcUNxY2xBY0lma1NJVTFrMy0wNmthbWlIb3lVQUpR?oc=5",
-      "time": "12/28 06:19"
+      "time": "12/28 06:56",
+      "title_zh": "準備好退休了嗎？回答這 5 個問題，確保您下班後的生活是幸福的。",
+      "body_zh": "幾十年來，薪水讓你起床。現在，你需要一個新的理由。"
     },
     {
       "tag": "MarketWatch",
@@ -638,17 +852,9 @@
       "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
       "body": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
       "src": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-      "time": "12/28 05:54"
-    },
-    {
-      "tag": "紐約時報商業",
-      "group": "美國",
-      "title": "A Father, a Son and the Stick Shift That Thawed Their Icy Relationship",
-      "body": "The devotion of stick-shift holdouts takes many forms in a country where a tiny fraction of new cars sold have manual transmissions — so few that they are not-…",
-      "src": "https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html",
-      "time": "12/28 03:20",
-      "title_zh": "一位父親、一位兒子和一輛手排車，融化了他們冷若冰霜的關係",
-      "body_zh": "在一個售出的新車中只有極少數配備手排變速器的國家，手排變速器愛好者的熱情以多種形式展現——少到它們甚至不……"
+      "time": "12/28 05:54",
+      "title_zh": "「隨著年齡的增長，房子變得充滿敵意」：我們花了 35,000 美元為我們的退休生活打造「永遠」的安全之家",
+      "body_zh": "我們居住了 30 年的家並不適合在原處安老，但我們也無法離開它。"
     },
     {
       "tag": "BBC Business",
@@ -666,7 +872,9 @@
       "title": "Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her",
       "body": "The legal team withdrew counsel for the Theranos founder days before a scheduled hearing over her claim that the government hid evidence in her fraud convictio…",
       "src": "https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html",
-      "time": "12/28 03:07"
+      "time": "12/28 03:07",
+      "title_zh": "伊麗莎白·霍姆斯的長期律師將不再代表她",
+      "body_zh": "就在希拉洛斯創始人聲稱政府在她的欺詐定罪中隱瞞證據的聽證會前幾天，法律團隊撤回了她的律師…"
     },
     {
       "tag": "紐約時報商業",
@@ -674,23 +882,9 @@
       "title": "‘Avengers: Doomsday’ Is Again No. 1 at Box Office Despite Slowing Sales",
       "body": "The Marvel sequel held onto the No. 1 spot in North America, with $118 million in ticket sales, but had the steepest second-weekend drop in the “Avengers” seri…",
       "src": "https://www.nytimes.com/2026/12/27/business/media/avengers-doomsday-movies-box-office-sales.html",
-      "time": "12/28 02:38"
-    },
-    {
-      "tag": "MarketWatch",
-      "group": "美國",
-      "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-      "body": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
-      "src": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
-      "time": "12/28 02:29"
-    },
-    {
-      "tag": "MarketWatch",
-      "group": "美國",
-      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-      "body": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-      "src": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "time": "12/28 01:00"
+      "time": "12/28 02:38",
+      "title_zh": "儘管銷售放緩，《復仇者聯盟：世界末日》仍蟬聯票房第一",
+      "body_zh": "漫威續集以 1.18 億美元的票房收入穩坐北美第一的位置，但第二週末的跌幅卻是《復仇者聯盟》系列中最大的…"
     },
     {
       "tag": "華爾街日報市場",
@@ -703,38 +897,14 @@
       "body_zh": "此外，還有民主黨的移民困境，以及將一系列歐洲災難與破壞行為聯繫起來的線索。"
     },
     {
-      "tag": "MarketWatch",
-      "group": "美國",
-      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-      "body": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-      "src": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-      "time": "12/28 00:45",
-      "title_zh": "「我從事全職工作」：我每個月的收入是 4,000 美元，負債 14 萬 6,000 美元。69 歲的我該如何擺脫困境？",
-      "body_zh": "「我的房屋有 16 萬 4,000 美元的淨值，還擁有一塊價值 6 萬美元的土地。」"
-    },
-    {
       "tag": "BBC Business",
       "group": "國際",
       "title": "Historic Paris BHV department store closes after 170 years",
       "body": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
       "src": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-      "time": "12/28 00:09"
-    },
-    {
-      "tag": "中央社財經",
-      "group": "台灣",
-      "title": "忘了科技7雄 華爾街看好明年股市由超大型雲端業者占鰲頭",
-      "body": "（中央社紐約27日綜合外電報導）近期美國股市再度由一批科技業巨擘領漲，但非曾經風光的「科技7雄」，而是超大型雲端服務商（hyperscaler），分析師看好它們受惠人工智慧（AI）熱潮，將主導明年股市走勢。",
-      "src": "https://www.cna.com.tw/news/aopl/202612270174.aspx",
-      "time": "12/27 23:43"
-    },
-    {
-      "tag": "中央社財經",
-      "group": "台灣",
-      "title": "以色列央行總裁請辭 稱留任至2027年3月以利交接",
-      "body": "（中央社耶路撒冷27日綜合外電報導）以色列銀行（Bank of Israel，央行）總裁雅隆（Amir Yaron）今天宣布請辭，表示將留任至2027年3月，使政府有時間任命繼任者並確保業務順利交接。",
-      "src": "https://www.cna.com.tw/news/aopl/202612270173.aspx",
-      "time": "12/27 23:29"
+      "time": "12/28 00:09",
+      "title_zh": "歷史悠久的巴黎 BHV 百貨公司在 170 年後關閉",
+      "body_zh": "這家於 1856 年開業的著名商店在經歷了多年的困難和最近的收購失敗後最終被關閉。"
     },
     {
       "tag": "華爾街日報國際",
@@ -755,138 +925,6 @@
       "time": "12/27 21:42",
       "title_zh": "伊朗原子能組織負責人表示，伊朗的核活動「比以往更強大」。",
       "body_zh": "伊朗原子能組織負責人表示，該國沒有計劃允許國際檢查人員入境。"
-    },
-    {
-      "tag": "紐約時報商業",
-      "group": "美國",
-      "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
-      "body": "X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s …",
-      "src": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
-      "time": "12/27 21:25",
-      "title_zh": "可能塑造美國科學未來的鮮為人知的聯邦計畫",
-      "body_zh": "X-Labs 為極具企圖心的構想提供研究人員大獎。儘管行政部門……，但有些科學家仍樂見有能改變現狀的替代方案。"
-    },
-    {
-      "tag": "華爾街日報市場",
-      "group": "美國",
-      "title": "Luxury’s Hottest Growth Trend Is Off-Limits to Investors",
-      "body": "Demand for clothing and handbags from luxury brands’ old collections is stronger than for their new ones.",
-      "src": "https://www.wsj.com/finance/investing/luxurys-hottest-growth-trend-is-off-limits-to-investors-27da6fdb?mod=rss_markets_main",
-      "time": "12/27 18:30",
-      "title_zh": "奢侈品最炙手可熱的成長趨勢對投資者來說是禁區",
-      "body_zh": "對奢侈品牌舊款服裝和手袋的需求，高於對新款的需求。"
-    },
-    {
-      "tag": "華爾街日報市場",
-      "group": "美國",
-      "title": "Private Credit Wants to Back Cult Movies, Garbage Trucks and Whiskey",
-      "body": "Asset-backed lending is private-credit’s recent growth engine and it’s putting these shadow banks in some obscure niche industries.",
-      "src": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e?mod=rss_markets_main",
-      "time": "12/27 18:30",
-      "title_zh": "私人信貸希望為邪典電影、垃圾車和威士忌提供資金支援",
-      "body_zh": "資產擔保貸款是私人信貸近期的成長引擎，它正將這些影子銀行推向一些鮮為人知的利基產業。"
-    },
-    {
-      "tag": "紐約時報商業",
-      "group": "美國",
-      "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
-      "body": "Warm weather disrupted Peru’s potato harvests before Christmas, forcing Lima’s chicken restaurants to alter or ration their fries.",
-      "src": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
-      "time": "12/27 18:01",
-      "title_zh": "溫暖的天氣影響祕魯的馬鈴薯收成，迫使餐廳實施配額制",
-      "body_zh": "溫暖的天氣在聖誕節前打亂了祕魯的馬鈴薯收成，迫使利馬的炸雞店改變或限量供應薯條。"
-    },
-    {
-      "tag": "紐約時報商業",
-      "group": "美國",
-      "title": "Emma Grede Is Not a ‘People Pleaser’",
-      "body": "The entrepreneur, who started Skims and Good American with members of the Kardashian family, has gained fame for blunt and at times contentious business advice.",
-      "src": "https://www.nytimes.com/2026/12/27/business/emma-grede-skims-good-american.html",
-      "time": "12/27 18:01",
-      "title_zh": "Emma Grede 不是「討好別人」的人",
-      "body_zh": "這位企業家與卡達夏 (Kardashian) 家族成員共同創立了 Skims 和 Good American，因其直言不諱、有時甚至頗具爭議的商業建議而聲名大噪。"
-    },
-    {
-      "tag": "紐約時報商業",
-      "group": "美國",
-      "title": "Writers Facing a Shrinking TV Industry Find a New Home: Advertising",
-      "body": "As streaming and consolidation squeeze TV jobs, Hollywood writers turn to brainstorming ads for appliance and app makers.",
-      "src": "https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html",
-      "time": "12/27 18:00",
-      "title_zh": "面臨電視產業萎縮的編劇找到新出路：廣告業",
-      "body_zh": "隨著串流與整合壓縮了電視業的就業機會，好萊塢的編劇開始為家電與應用程式開發商構思廣告創意。"
-    },
-    {
-      "tag": "Yahoo股市",
-      "group": "台灣",
-      "title": "台積電2027還會漲？陳重銘看好「衝3字頭」有機會",
-      "body": "",
-      "src": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPMENpMXRycTRVcXJuREtpYzZFQmdES3Q1d2JrSjZ4YVJxN0xjZVJoYXpMZXN6WENYNWdfcmRQQy1KdHNhQVdockhjd2licW1CNUVIN1VaY09jN0pIZ2dPUGt6cEN0bG94LTlMSm1QUlUxZHk4Q3BaOWkzMExjTDlReUdfYVRkaDhVWEswQm9tNi1BT1VCTkx2VTMxQlV2dXpodVBtejl3ZkJlNDJxYW5NbGs5Y2FINTZJZnA2TU51V2wzczcyRFRhTFBvZWRRVy15bDhreFFWM3FXaXE3UzkyMjlqay01cXJqRjJRMHZ1RjNUXzRQMXdkMnlWZlNZRGV5dHFDMXpmN2xoSlVsdVNjM2VDX0NsMVlIb1VPLVZFaHMyb0dtM0R0VlJoNGI3V2RHdkE?oc=5",
-      "time": "12/27 17:39"
-    },
-    {
-      "tag": "BBC Business",
-      "group": "國際",
-      "title": "Record rush to court before no-fault evictions ended",
-      "body": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
-      "src": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
-      "time": "12/27 16:03"
-    },
-    {
-      "tag": "風傳媒",
-      "group": "台灣",
-      "title": "黃仁勳又有大麻煩？輝達驚爆「遭國際毒梟盯上」 傳砸330萬收買高層換晶片 | 蔣季容 | 新聞",
-      "body": "",
-      "src": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44eUlfd2FCdnRKYUZ2WUFLaEsyeG9rZmJGRkhrOFhKaGs4TlhyUXpZNURNdEo1NGlNcXlvSk5iRm0zbEtKOEZHTUt0eXNKQQ?oc=5",
-      "time": "12/27 15:44"
-    },
-    {
-      "tag": "三立新聞",
-      "group": "台灣",
-      "title": "黃仁勳100%回歸後報喜 CPO出貨帶動16強",
-      "body": "",
-      "src": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5YUlprYkJtbGQxV0pPR3ZKMEZ0YW83d1JxQ1lTQXdsX1p5dS1mdUp2MFZFMVFlenc3M2pnLTRVWDdXSEJ1eVQ2a1hYWQ?oc=5",
-      "time": "12/27 14:05"
-    },
-    {
-      "tag": "CNBC",
-      "group": "美國",
-      "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
-      "body": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
-      "src": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
-      "time": "12/27 14:00",
-      "title_zh": "中國的山寨車正迫使西方汽車製造商在兩條戰線上應戰",
-      "body_zh": "比亞迪 (BYD) 正在挑戰路虎 Defender 的英國設計權，而奇瑞 (Chery) 的 Jaecoo 7 與 Evoque 相似，已登上英國新車排行榜榜首。"
-    },
-    {
-      "tag": "華爾街日報國際",
-      "group": "國際",
-      "title": "See How China’s Navy Is Advancing in the Pacific",
-      "body": "An analysis of more than a decade of ship movements shows how Chinese ships are extending their reach.",
-      "src": "https://www.wsj.com/world/asia/see-how-chinas-navy-is-advancing-in-the-pacific-30807f7d?mod=rss_worldnews",
-      "time": "12/27 11:00",
-      "title_zh": "瞭解中國海軍如何在太平洋地區擴張勢力",
-      "body_zh": "對超過十年的船舶航行情況進行分析後發現，中國船舶的航行範圍正在擴大。"
-    },
-    {
-      "tag": "華爾街日報國際",
-      "group": "國際",
-      "title": "Trump’s Right-Wing Allies in South America Hit a Wall of Discontent",
-      "body": "Plunging polls, protests and election setbacks threaten to erode a coalition Washington relies on for trade, migration and countering China.",
-      "src": "https://www.wsj.com/world/americas/trumps-right-wing-allies-in-south-america-hit-a-wall-of-discontent-b3628be4?mod=rss_worldnews",
-      "time": "12/27 11:00",
-      "title_zh": "川普在南美的右翼盟友遭遇不滿情緒的阻礙",
-      "body_zh": "民調大幅下滑、抗議活動和選舉失利，都可能削弱華盛頓在貿易、移民和對抗中國方面所依賴的聯盟。"
-    },
-    {
-      "tag": "華爾街日報市場",
-      "group": "美國",
-      "title": "Your Home Insurance Claim Was Denied. Here’s What to Do Next.",
-      "body": "Homeowners and insurance experts share strategies on how to get claims paid—and at a sum commensurate with the damage.",
-      "src": "https://www.wsj.com/finance/your-home-insurance-claim-was-denied-heres-what-to-do-next-9dd5ce40?mod=rss_markets_main",
-      "time": "12/27 10:00",
-      "title_zh": "您的住家保險理賠申請遭拒。以下是接下來該做的事。",
-      "body_zh": "屋主和保險專家分享如何獲得理賠的策略，以及如何獲得與損失相符的理賠金額。"
     }
   ],
   "technical": [
@@ -3534,2229 +3572,2229 @@
     "https://living.taronews.tw/2026/12/18/1212873/",
     "https://www.cna.com.tw/news/afe/202612180287.aspx"
   ],
-  "newsUpdated": "2026-12-28 10:47（台北時間）",
+  "newsUpdated": "2026-12-28 19:13（台北時間）",
   "quotes": {
     "000001.SS": {
-      "p": 3559.8232,
-      "c": 0.06,
-      "w": -1.78,
-      "v": 1592422416,
+      "p": 3553.6697,
+      "c": -0.11,
+      "w": -1.95,
+      "v": 3641309132,
       "av": 460520,
       "hi": 4258.863,
       "lo": 3455.036,
       "cur": "CNY",
-      "t": 1798425125
+      "t": 1798441219
     },
     "000063.SZ": {
-      "p": 26.92,
-      "c": 0.04,
-      "w": -5.04,
-      "v": 13638640,
+      "p": 26.66,
+      "c": -0.93,
+      "w": -5.96,
+      "v": 29313901,
       "av": 53749868,
       "hi": 43.0,
       "lo": 25.43,
       "cur": "CNY",
-      "t": 1798425123
+      "t": 1798441488
     },
     "000100.KS": {
-      "p": 75500.0,
-      "c": 2.31,
-      "w": 0.94,
-      "v": 77102,
+      "p": 74500.0,
+      "c": 0.95,
+      "w": -0.4,
+      "v": 147225,
       "av": 225482,
       "hi": 115900.0,
       "lo": 65000.0,
       "cur": "KRW",
-      "t": 1798424818
+      "t": 1798439430
     },
     "000270.KS": {
-      "p": 109900.0,
-      "c": -1.44,
-      "w": 14.12,
-      "v": 229305,
+      "p": 108900.0,
+      "c": -2.33,
+      "w": 13.08,
+      "v": 574306,
       "av": 953241,
       "hi": 212500.0,
       "lo": 83800.0,
       "cur": "KRW",
-      "t": 1798424824
+      "t": 1798439427
     },
     "000333.SZ": {
-      "p": 94.74,
-      "c": -1.0,
-      "w": 2.87,
-      "v": 9588745,
+      "p": 95.24,
+      "c": -0.48,
+      "w": 3.41,
+      "v": 22583734,
       "av": 27557816,
       "hi": 96.6,
       "lo": 71.77,
       "cur": "CNY",
-      "t": 1798425123
+      "t": 1798441449
     },
     "000538.SZ": {
-      "p": 57.8,
-      "c": -1.26,
-      "w": 1.58,
-      "v": 3887680,
+      "p": 58.28,
+      "c": -0.44,
+      "w": 2.43,
+      "v": 8303938,
       "av": 10422291,
       "hi": 59.74,
       "lo": 46.29,
       "cur": "CNY",
-      "t": 1798425123
+      "t": 1798441476
     },
     "000651.SZ": {
-      "p": 39.29,
-      "c": -0.73,
-      "w": 0.1,
-      "v": 15066000,
+      "p": 39.35,
+      "c": -0.58,
+      "w": 0.25,
+      "v": 34401347,
       "av": 41881406,
       "hi": 42.48,
       "lo": 36.01,
       "cur": "CNY",
-      "t": 1798425123
+      "t": 1798441455
     },
     "000660.KS": {
-      "p": 1147000.0,
-      "c": -2.63,
-      "w": -6.37,
-      "v": 701703,
+      "p": 1134000.0,
+      "c": -3.73,
+      "w": -7.43,
+      "v": 3089643,
       "av": 3362531,
       "hi": 2987000.0,
       "lo": 625000.0,
       "cur": "KRW",
-      "t": 1798424824
+      "t": 1798439417
     },
     "000810.KS": {
       "p": 603000.0,
       "c": 0.84,
       "w": 5.79,
-      "v": 15099,
+      "v": 49866,
       "av": 111053,
       "hi": 757000.0,
       "lo": 419000.0,
       "cur": "KRW",
-      "t": 1798424817
+      "t": 1798439425
     },
     "000858.SZ": {
-      "p": 74.59,
-      "c": -1.44,
-      "w": -0.71,
-      "v": 9595506,
+      "p": 74.97,
+      "c": -0.94,
+      "w": -0.2,
+      "v": 17815669,
       "av": 27781116,
       "hi": 110.78,
       "lo": 68.68,
       "cur": "CNY",
-      "t": 1798425123
+      "t": 1798441488
     },
     "002415.SZ": {
-      "p": 36.41,
-      "c": -0.95,
-      "w": 1.39,
-      "v": 16761152,
+      "p": 36.55,
+      "c": -0.57,
+      "w": 1.78,
+      "v": 38808028,
       "av": 42340520,
       "hi": 39.18,
       "lo": 29.46,
       "cur": "CNY",
-      "t": 1798425123
+      "t": 1798441440
     },
     "004170.KS": {
-      "p": 283000.0,
-      "c": -0.88,
-      "w": 11.86,
-      "v": 13573,
+      "p": 278500.0,
+      "c": -2.45,
+      "w": 10.08,
+      "v": 41249,
       "av": 78160,
       "hi": 792000.0,
       "lo": 226500.0,
       "cur": "KRW",
-      "t": 1798424824
+      "t": 1798439421
     },
     "005380.KS": {
-      "p": 313500.0,
-      "c": -3.98,
-      "w": 15.05,
-      "v": 535599,
+      "p": 311000.0,
+      "c": -4.75,
+      "w": 14.13,
+      "v": 961746,
       "av": 720840,
       "hi": 783000.0,
       "lo": 240500.0,
       "cur": "KRW",
-      "t": 1798424825
+      "t": 1798439402
     },
     "005490.KS": {
-      "p": 281000.0,
-      "c": 1.08,
-      "w": 2.55,
-      "v": 74012,
+      "p": 277000.0,
+      "c": -0.36,
+      "w": 1.09,
+      "v": 186962,
       "av": 230843,
       "hi": 542000.0,
       "lo": 239500.0,
       "cur": "KRW",
-      "t": 1798424824
+      "t": 1798439416
     },
     "005930.KS": {
-      "p": 180900.0,
-      "c": -1.52,
-      "w": 1.57,
-      "v": 5433336,
+      "p": 178700.0,
+      "c": -2.72,
+      "w": 0.34,
+      "v": 21568325,
       "av": 17490689,
       "hi": 374500.0,
       "lo": 118200.0,
       "cur": "KRW",
-      "t": 1798424824
+      "t": 1798439414
     },
     "006280.KS": {
-      "p": 124800.0,
-      "c": 1.63,
-      "w": 2.72,
-      "v": 7245,
+      "p": 122700.0,
+      "c": -0.08,
+      "w": 0.99,
+      "v": 17527,
       "av": 20006,
       "hi": 183800.0,
       "lo": 105900.0,
       "cur": "KRW",
-      "t": 1798424770
+      "t": 1798439430
     },
     "006400.KS": {
-      "p": 429500.0,
-      "c": 0.47,
-      "w": -8.62,
-      "v": 169559,
+      "p": 420500.0,
+      "c": -1.64,
+      "w": -10.53,
+      "v": 411958,
       "av": 494196,
       "hi": 723000.0,
       "lo": 259000.0,
       "cur": "KRW",
-      "t": 1798424824
+      "t": 1798439420
     },
     "009150.KS": {
-      "p": 914000.0,
-      "c": -2.77,
-      "w": -6.45,
-      "v": 172832,
+      "p": 917000.0,
+      "c": -2.45,
+      "w": -6.14,
+      "v": 514205,
       "av": 702266,
       "hi": 2417000.0,
       "lo": 251000.0,
       "cur": "KRW",
-      "t": 1798424824
+      "t": 1798439411
     },
     "009540.KS": {
-      "p": 270500.0,
-      "c": -0.37,
-      "w": 7.13,
-      "v": 29786,
+      "p": 267000.0,
+      "c": -1.66,
+      "w": 5.74,
+      "v": 107056,
       "av": 185678,
       "hi": 488000.0,
       "lo": 212000.0,
       "cur": "KRW",
-      "t": 1798424820
+      "t": 1798439414
     },
     "010130.KS": {
-      "p": 982000.0,
-      "c": 0.1,
-      "w": 0.51,
-      "v": 8227,
+      "p": 986000.0,
+      "c": 0.51,
+      "w": 0.92,
+      "v": 29552,
       "av": 21066,
       "hi": 2188000.0,
       "lo": 712000.0,
       "cur": "KRW",
-      "t": 1798424821
+      "t": 1798439410
     },
     "010950.KS": {
-      "p": 95500.0,
-      "c": 0.21,
-      "w": 2.47,
-      "v": 41805,
+      "p": 96300.0,
+      "c": 1.05,
+      "w": 3.33,
+      "v": 142816,
       "av": 286635,
       "hi": 177100.0,
       "lo": 79500.0,
       "cur": "KRW",
-      "t": 1798424819
+      "t": 1798439414
     },
     "012330.KS": {
-      "p": 455000.0,
-      "c": -1.19,
-      "w": 10.44,
-      "v": 175701,
+      "p": 450500.0,
+      "c": -2.17,
+      "w": 9.34,
+      "v": 320244,
       "av": 422749,
       "hi": 822000.0,
       "lo": 307000.0,
       "cur": "KRW",
-      "t": 1798424824
+      "t": 1798439407
     },
     "012450.KS": {
-      "p": 741000.0,
-      "c": 0.54,
-      "w": 18.18,
-      "v": 23516,
+      "p": 735000.0,
+      "c": -0.27,
+      "w": 17.22,
+      "v": 92486,
       "av": 142326,
       "hi": 1655000.0,
       "lo": 567000.0,
       "cur": "KRW",
-      "t": 1798424822
+      "t": 1798439408
     },
     "015760.KS": {
-      "p": 27650.0,
-      "c": 1.47,
-      "w": 5.74,
-      "v": 363847,
+      "p": 27300.0,
+      "c": 0.18,
+      "w": 4.4,
+      "v": 953464,
       "av": 1766087,
       "hi": 69500.0,
       "lo": 24200.0,
       "cur": "KRW",
-      "t": 1798424824
+      "t": 1798439420
     },
     "0175.HK": {
-      "p": 14.31,
-      "c": -2.72,
-      "w": 4.22,
-      "v": 7804021,
+      "p": 14.1,
+      "c": -4.15,
+      "w": 2.69,
+      "v": 29836031,
       "av": 50897046,
       "hi": 25.62,
       "lo": 11.76,
       "cur": "HKD",
-      "t": 1798425083
+      "t": 1798445283
     },
     "018260.KS": {
-      "p": 305000.0,
-      "c": -0.33,
-      "w": 7.21,
-      "v": 189296,
+      "p": 303500.0,
+      "c": -0.82,
+      "w": 6.68,
+      "v": 386917,
       "av": 640288,
       "hi": 388500.0,
       "lo": 146100.0,
       "cur": "KRW",
-      "t": 1798424825
+      "t": 1798439417
     },
     "024110.KS": {
-      "p": 18770.0,
-      "c": -0.16,
-      "w": 5.63,
-      "v": 198579,
+      "p": 18600.0,
+      "c": -1.06,
+      "w": 4.67,
+      "v": 673411,
       "av": 1184312,
       "hi": 29550.0,
       "lo": 17150.0,
       "cur": "KRW",
-      "t": 1798424824
+      "t": 1798439416
     },
     "032830.KS": {
-      "p": 272500.0,
-      "c": -1.98,
-      "w": 3.02,
-      "v": 73261,
+      "p": 274500.0,
+      "c": -1.26,
+      "w": 3.78,
+      "v": 209747,
       "av": 297738,
       "hi": 516500.0,
       "lo": 151300.0,
       "cur": "KRW",
-      "t": 1798424824
+      "t": 1798439428
     },
     "033780.KS": {
-      "p": 159600.0,
-      "c": 0.25,
-      "w": -1.12,
-      "v": 28516,
+      "p": 159400.0,
+      "c": 0.13,
+      "w": -1.24,
+      "v": 128994,
       "av": 304331,
       "hi": 201000.0,
       "lo": 139500.0,
       "cur": "KRW",
-      "t": 1798424823
+      "t": 1798439423
     },
     "034020.KS": {
-      "p": 54300.0,
-      "c": -1.09,
-      "w": 7.74,
-      "v": 702715,
+      "p": 53300.0,
+      "c": -2.91,
+      "w": 5.75,
+      "v": 1761779,
       "av": 2656696,
       "hi": 139200.0,
       "lo": 38400.0,
       "cur": "KRW",
-      "t": 1798424825
+      "t": 1798439422
     },
     "034220.KS": {
-      "p": 6990.0,
-      "c": -0.43,
-      "w": -0.99,
-      "v": 388414,
+      "p": 6890.0,
+      "c": -1.85,
+      "w": -2.41,
+      "v": 1137474,
       "av": 1855185,
       "hi": 17950.0,
       "lo": 6380.0,
       "cur": "KRW",
-      "t": 1798424824
+      "t": 1798439424
     },
     "035250.KS": {
-      "p": 13510.0,
-      "c": -0.07,
-      "w": 1.89,
-      "v": 59257,
+      "p": 13370.0,
+      "c": -1.11,
+      "w": 0.83,
+      "v": 245789,
       "av": 555285,
       "hi": 19590.0,
       "lo": 13100.0,
       "cur": "KRW",
-      "t": 1798424820
+      "t": 1798439418
     },
     "035420.KS": {
-      "p": 157600.0,
-      "c": -0.57,
-      "w": 4.44,
-      "v": 206399,
+      "p": 154600.0,
+      "c": -2.46,
+      "w": 2.45,
+      "v": 531250,
       "av": 708747,
       "hi": 304000.0,
       "lo": 144900.0,
       "cur": "KRW",
-      "t": 1798424825
+      "t": 1798439403
     },
     "035720.KS": {
-      "p": 31250.0,
-      "c": 1.14,
-      "w": 6.84,
-      "v": 525329,
+      "p": 30750.0,
+      "c": -0.48,
+      "w": 5.13,
+      "v": 1269902,
       "av": 1462680,
       "hi": 64500.0,
       "lo": 28300.0,
       "cur": "KRW",
-      "t": 1798424825
+      "t": 1798439414
     },
     "0388.HK": {
-      "p": 356.0,
-      "c": -0.67,
-      "w": 1.25,
-      "v": 307335,
+      "p": 355.0,
+      "c": -0.95,
+      "w": 0.97,
+      "v": 1680275,
       "av": 3622037,
       "hi": 444.8,
       "lo": 345.2,
       "cur": "HKD",
-      "t": 1798425103
+      "t": 1798445283
     },
     "051900.KS": {
-      "p": 237000.0,
-      "c": -0.21,
-      "w": -0.63,
-      "v": 5364,
+      "p": 233500.0,
+      "c": -1.68,
+      "w": -2.1,
+      "v": 23436,
       "av": 42602,
       "hi": 335500.0,
       "lo": 210000.0,
       "cur": "KRW",
-      "t": 1798424823
+      "t": 1798439425
     },
     "051910.KS": {
-      "p": 273500.0,
-      "c": 4.39,
-      "w": 2.43,
-      "v": 69093,
+      "p": 268000.0,
+      "c": 2.29,
+      "w": 0.37,
+      "v": 157038,
       "av": 195405,
       "hi": 437500.0,
       "lo": 187800.0,
       "cur": "KRW",
-      "t": 1798424823
+      "t": 1798439430
     },
     "055550.KS": {
-      "p": 86900.0,
-      "c": 1.04,
-      "w": 5.21,
-      "v": 186808,
+      "p": 86100.0,
+      "c": 0.12,
+      "w": 4.24,
+      "v": 615531,
       "av": 1076622,
       "hi": 116500.0,
       "lo": 74600.0,
       "cur": "KRW",
-      "t": 1798424824
+      "t": 1798439407
     },
     "066570.KS": {
-      "p": 173300.0,
-      "c": -2.53,
-      "w": 7.17,
-      "v": 363197,
+      "p": 170000.0,
+      "c": -4.39,
+      "w": 5.13,
+      "v": 718428,
       "av": 805553,
       "hi": 438000.0,
       "lo": 86600.0,
       "cur": "KRW",
-      "t": 1798424824
+      "t": 1798439408
     },
     "068270.KS": {
-      "p": 223500.0,
-      "c": 5.41,
-      "w": 5.67,
-      "v": 386202,
+      "p": 222000.0,
+      "c": 4.72,
+      "w": 4.96,
+      "v": 816583,
       "av": 479427,
       "hi": 239047.62,
       "lo": 158500.0,
       "cur": "KRW",
-      "t": 1798424824
+      "t": 1798439418
     },
     "069620.KS": {
-      "p": 101300.0,
-      "c": 2.53,
-      "w": 7.2,
-      "v": 11673,
+      "p": 99400.0,
+      "c": 0.61,
+      "w": 5.19,
+      "v": 28369,
       "av": 30750,
       "hi": 198500.0,
       "lo": 90400.0,
       "cur": "KRW",
-      "t": 1798424825
+      "t": 1798439430
     },
     "0700.HK": {
-      "p": 355.2,
-      "c": -1.06,
-      "w": 4.16,
-      "v": 5102917,
+      "p": 351.8,
+      "c": -2.01,
+      "w": 3.17,
+      "v": 15667231,
       "av": 20803258,
       "hi": 639.0,
       "lo": 333.0,
       "cur": "HKD",
-      "t": 1798425125
+      "t": 1798445283
     },
     "071050.KS": {
-      "p": 148600.0,
-      "c": -0.4,
-      "w": 7.29,
-      "v": 49712,
+      "p": 146500.0,
+      "c": -1.81,
+      "w": 5.78,
+      "v": 162193,
       "av": 274350,
       "hi": 300500.0,
       "lo": 114000.0,
       "cur": "KRW",
-      "t": 1798424825
+      "t": 1798439408
     },
     "086790.KS": {
-      "p": 113900.0,
-      "c": 0.26,
-      "w": 3.92,
-      "v": 141767,
+      "p": 113000.0,
+      "c": -0.53,
+      "w": 3.1,
+      "v": 428467,
       "av": 987052,
       "hi": 142500.0,
       "lo": 91000.0,
       "cur": "KRW",
-      "t": 1798424824
+      "t": 1798439426
     },
     "0883.HK": {
-      "p": 22.0,
-      "c": 1.01,
-      "w": 1.57,
-      "v": 18084017,
+      "p": 22.08,
+      "c": 1.38,
+      "w": 1.94,
+      "v": 50270621,
       "av": 49189940,
       "hi": 30.98,
       "lo": 19.92,
       "cur": "HKD",
-      "t": 1798425094
+      "t": 1798445283
     },
     "090430.KS": {
-      "p": 134700.0,
-      "c": -0.07,
-      "w": -1.68,
-      "v": 25527,
+      "p": 132900.0,
+      "c": -1.41,
+      "w": -2.99,
+      "v": 83976,
       "av": 169922,
       "hi": 169000.0,
       "lo": 94000.0,
       "cur": "KRW",
-      "t": 1798424825
+      "t": 1798439412
     },
     "096770.KS": {
-      "p": 92800.0,
-      "c": 0.54,
-      "w": 0.87,
-      "v": 78390,
+      "p": 91900.0,
+      "c": -0.43,
+      "w": -0.11,
+      "v": 188459,
       "av": 412387,
       "hi": 165400.0,
       "lo": 87700.0,
       "cur": "KRW",
-      "t": 1798424826
+      "t": 1798439407
     },
     "097950.KS": {
-      "p": 186400.0,
-      "c": 0.59,
-      "w": 2.98,
-      "v": 9590,
+      "p": 185000.0,
+      "c": -0.16,
+      "w": 2.21,
+      "v": 21156,
       "av": 43697,
       "hi": 252000.0,
       "lo": 168600.0,
       "cur": "KRW",
-      "t": 1798424664
+      "t": 1798439430
     },
     "0981.HK": {
-      "p": 42.3,
-      "c": -4.0,
-      "w": -15.57,
-      "v": 53816573,
+      "p": 41.58,
+      "c": -5.63,
+      "w": -17.01,
+      "v": 121560690,
       "av": 75360776,
       "hi": 93.0,
       "lo": 41.06,
       "cur": "HKD",
-      "t": 1798425125
+      "t": 1798445283
     },
     "105560.KS": {
-      "p": 144600.0,
-      "c": 0.77,
-      "w": 5.16,
-      "v": 158650,
+      "p": 143500.0,
+      "c": 0.0,
+      "w": 4.36,
+      "v": 639603,
       "av": 925811,
       "hi": 194500.0,
       "lo": 121400.0,
       "cur": "KRW",
-      "t": 1798424824
+      "t": 1798439414
     },
     "1101.TW": {
-      "p": 24.4,
-      "c": 0.62,
-      "w": 3.39,
-      "v": 5709632,
+      "p": 24.1,
+      "c": -0.62,
+      "w": 2.12,
+      "v": 13293291,
       "av": 17296304,
       "hi": 28.8,
       "lo": 22.35,
       "cur": "TWD",
-      "t": 1798424803
+      "t": 1798435830
     },
     "1102.TW": {
-      "p": 31.9,
-      "c": 0.16,
-      "w": -1.24,
-      "v": 1110593,
+      "p": 31.85,
+      "c": 0.0,
+      "w": -1.39,
+      "v": 3822444,
       "av": 6387291,
       "hi": 38.7,
       "lo": 31.6,
       "cur": "TWD",
-      "t": 1798424723
+      "t": 1798435808
     },
     "1177.HK": {
-      "p": 6.195,
-      "c": -1.59,
-      "w": -0.08,
-      "v": 8220000,
+      "p": 6.08,
+      "c": -3.42,
+      "w": -1.94,
+      "v": 57195228,
       "av": 88921720,
       "hi": 7.29,
       "lo": 4.19,
       "cur": "HKD",
-      "t": 1798425118
+      "t": 1798445283
     },
     "1211.HK": {
-      "p": 55.35,
-      "c": -2.98,
-      "w": 0.73,
-      "v": 5619277,
+      "p": 55.0,
+      "c": -3.59,
+      "w": 0.09,
+      "v": 18356238,
       "av": 30775009,
       "hi": 113.4,
       "lo": 52.45,
       "cur": "HKD",
-      "t": 1798425125
+      "t": 1798445283
     },
     "128940.KS": {
-      "p": 454500.0,
-      "c": 2.48,
-      "w": -1.41,
-      "v": 17981,
+      "p": 446500.0,
+      "c": 0.68,
+      "w": -3.15,
+      "v": 38921,
       "av": 72037,
       "hi": 647000.0,
       "lo": 302000.0,
       "cur": "KRW",
-      "t": 1798424822
+      "t": 1798439424
     },
     "1301.TW": {
-      "p": 58.9,
-      "c": -0.17,
-      "w": 2.08,
-      "v": 4920248,
+      "p": 58.3,
+      "c": -1.19,
+      "w": 1.04,
+      "v": 7500183,
       "av": 29657000,
       "hi": 89.4,
       "lo": 37.9,
       "cur": "TWD",
-      "t": 1798424825
+      "t": 1798435823
     },
     "1303.TW": {
-      "p": 183.0,
-      "c": -0.27,
-      "w": -7.11,
-      "v": 29950800,
+      "p": 180.5,
+      "c": -1.64,
+      "w": -8.38,
+      "v": 49393699,
       "av": 83508354,
       "hi": 350.5,
       "lo": 55.1,
       "cur": "TWD",
-      "t": 1798424825
+      "t": 1798435801
     },
     "1326.TW": {
-      "p": 59.9,
-      "c": -0.33,
-      "w": 3.81,
-      "v": 4099475,
+      "p": 59.6,
+      "c": -0.83,
+      "w": 3.29,
+      "v": 6835012,
       "av": 13154261,
       "hi": 86.1,
       "lo": 30.3,
       "cur": "TWD",
-      "t": 1798424825
+      "t": 1798435816
     },
     "138040.KS": {
       "p": 134300.0,
       "c": 0.6,
       "w": 6.17,
-      "v": 42971,
+      "v": 119744,
       "av": 217505,
       "hi": 149800.0,
       "lo": 98000.0,
       "cur": "KRW",
-      "t": 1798424826
+      "t": 1798439427
     },
     "1605.T": {
-      "p": 3388.0,
-      "c": 0.06,
-      "w": 1.93,
-      "v": 1774400,
+      "p": 3395.0,
+      "c": 0.27,
+      "w": 2.14,
+      "v": 4115600,
       "av": 4063920,
       "hi": 4955.0,
       "lo": 3020.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "1723.TW": {
-      "p": 69.7,
-      "c": -0.29,
-      "w": 1.46,
-      "v": 36410,
+      "p": 69.9,
+      "c": 0.0,
+      "w": 1.75,
+      "v": 143721,
       "av": 595331,
       "hi": 93.9,
       "lo": 62.8,
       "cur": "TWD",
-      "t": 1798423365
+      "t": 1798435837
     },
     "1762.TW": {
-      "p": 30.1,
-      "c": 4.15,
-      "w": 12.1,
-      "v": 188381,
+      "p": 29.5,
+      "c": 2.08,
+      "w": 9.87,
+      "v": 273578,
       "av": 38158,
       "hi": 44.75,
       "lo": 24.2,
       "cur": "TWD",
-      "t": 1798424555
+      "t": 1798435821
     },
     "1795.TW": {
-      "p": 179.0,
-      "c": -2.45,
-      "w": 1.42,
-      "v": 8064771,
+      "p": 168.0,
+      "c": -8.45,
+      "w": -4.82,
+      "v": 10689149,
       "av": 4330087,
       "hi": 364.756,
       "lo": 94.8,
       "cur": "TWD",
-      "t": 1798424799
+      "t": 1798435829
     },
     "1801.HK": {
-      "p": 81.9,
-      "c": -4.04,
-      "w": -4.99,
-      "v": 4153450,
+      "p": 80.85,
+      "c": -5.27,
+      "w": -6.21,
+      "v": 12805252,
       "av": 9386195,
       "hi": 112.7,
       "lo": 69.55,
       "cur": "HKD",
-      "t": 1798425125
+      "t": 1798445283
     },
     "1802.TW": {
-      "p": 48.85,
-      "c": -2.3,
-      "w": -9.7,
-      "v": 48650681,
+      "p": 49.65,
+      "c": -0.7,
+      "w": -8.23,
+      "v": 90286215,
       "av": 168269733,
       "hi": 89.5,
       "lo": 33.4,
       "cur": "TWD",
-      "t": 1798424824
+      "t": 1798435803
     },
     "1810.HK": {
-      "p": 24.0,
-      "c": -5.06,
-      "w": -0.91,
-      "v": 67377021,
+      "p": 23.94,
+      "c": -5.3,
+      "w": -1.16,
+      "v": 153756347,
       "av": 141231915,
       "hi": 40.6,
       "lo": 21.3,
       "cur": "HKD",
-      "t": 1798425125
+      "t": 1798445283
     },
     "185750.KS": {
-      "p": 65000.0,
-      "c": 1.56,
-      "w": 0.46,
-      "v": 4918,
+      "p": 64500.0,
+      "c": 0.78,
+      "w": -0.31,
+      "v": 12769,
       "av": 21870,
       "hi": 98100.0,
       "lo": 56100.0,
       "cur": "KRW",
-      "t": 1798424771
+      "t": 1798439430
     },
     "196170.KQ": {
-      "p": 176600.0,
-      "c": 0.17,
-      "w": -3.18,
-      "v": 128496,
+      "p": 173900.0,
+      "c": -1.36,
+      "w": -4.66,
+      "v": 397150,
       "av": 351349,
       "hi": 406923.06,
       "lo": 152500.0,
       "cur": "KRW",
-      "t": 1798424815
+      "t": 1798439415
     },
     "2002.TW": {
-      "p": 17.3,
-      "c": -0.29,
-      "w": -1.14,
-      "v": 4187370,
+      "p": 17.15,
+      "c": -1.15,
+      "w": -2.0,
+      "v": 12834873,
       "av": 24406515,
       "hi": 21.6,
       "lo": 16.7,
       "cur": "TWD",
-      "t": 1798424822
+      "t": 1798435801
     },
     "2015.HK": {
-      "p": 47.46,
-      "c": -2.79,
-      "w": 6.75,
-      "v": 2198800,
+      "p": 46.98,
+      "c": -3.77,
+      "w": 5.67,
+      "v": 6253334,
       "av": 16175280,
       "hi": 78.9,
       "lo": 40.08,
       "cur": "HKD",
-      "t": 1798425123
+      "t": 1798445283
     },
     "2020.HK": {
-      "p": 78.5,
-      "c": -1.63,
-      "w": -0.13,
-      "v": 1116000,
+      "p": 78.7,
+      "c": -1.38,
+      "w": 0.13,
+      "v": 4239670,
       "av": 7095004,
       "hi": 88.8,
       "lo": 66.85,
       "cur": "HKD",
-      "t": 1798425107
+      "t": 1798445283
     },
     "2027.TW": {
-      "p": 46.6,
-      "c": -0.53,
-      "w": -1.17,
-      "v": 1566635,
+      "p": 46.15,
+      "c": -1.49,
+      "w": -2.12,
+      "v": 6417440,
       "av": 10830699,
       "hi": 52.3,
       "lo": 34.9,
       "cur": "TWD",
-      "t": 1798424816
+      "t": 1798435835
     },
     "207940.KS": {
-      "p": 1476000.0,
-      "c": 3.51,
-      "w": 7.19,
-      "v": 24765,
+      "p": 1464000.0,
+      "c": 2.67,
+      "w": 6.32,
+      "v": 50971,
       "av": 65651,
       "hi": 1987000.0,
       "lo": 1150000.0,
       "cur": "KRW",
-      "t": 1798424822
+      "t": 1798439406
     },
     "2269.HK": {
-      "p": 51.65,
-      "c": -1.62,
-      "w": 8.14,
-      "v": 8820164,
+      "p": 50.8,
+      "c": -3.24,
+      "w": 6.37,
+      "v": 27773369,
       "av": 28656739,
       "hi": 58.0,
       "lo": 28.48,
       "cur": "HKD",
-      "t": 1798425125
+      "t": 1798445283
     },
     "2303.TW": {
-      "p": 81.3,
-      "c": -1.21,
-      "w": -5.47,
-      "v": 17194952,
+      "p": 81.6,
+      "c": -0.85,
+      "w": -5.12,
+      "v": 35770972,
       "av": 91022233,
       "hi": 185.5,
       "lo": 48.1,
       "cur": "TWD",
-      "t": 1798424821
+      "t": 1798435802
     },
     "2308.TW": {
       "p": 1045.0,
       "c": 0.97,
       "w": -0.48,
-      "v": 4676409,
+      "v": 9209582,
       "av": 14869689,
       "hi": 2585.0,
       "lo": 864.0,
       "cur": "TWD",
-      "t": 1798424815
+      "t": 1798435807
     },
     "2317.TW": {
       "p": 223.0,
       "c": -0.89,
       "w": 0.22,
-      "v": 5391306,
+      "v": 12588271,
       "av": 32464855,
       "hi": 314.0,
       "lo": 187.5,
       "cur": "TWD",
-      "t": 1798424821
+      "t": 1798435806
     },
     "2330.TW": {
       "p": 2120.0,
       "c": 0.0,
       "w": -0.24,
-      "v": 7298407,
+      "v": 18421774,
       "av": 30703763,
       "hi": 2590.0,
       "lo": 1510.0,
       "cur": "TWD",
-      "t": 1798424825
+      "t": 1798435807
     },
     "2344.TW": {
-      "p": 97.4,
-      "c": -0.71,
-      "w": -4.04,
-      "v": 26401119,
+      "p": 96.5,
+      "c": -1.63,
+      "w": -4.93,
+      "v": 44177530,
       "av": 73918585,
       "hi": 233.5,
       "lo": 75.6,
       "cur": "TWD",
-      "t": 1798424823
+      "t": 1798435801
     },
     "2382.TW": {
-      "p": 288.0,
-      "c": -2.7,
-      "w": 2.49,
-      "v": 3793595,
+      "p": 295.5,
+      "c": -0.17,
+      "w": 5.16,
+      "v": 13362745,
       "av": 13603496,
       "hi": 438.0,
       "lo": 247.5,
       "cur": "TWD",
-      "t": 1798424824
+      "t": 1798435815
     },
     "2408.TW": {
-      "p": 269.0,
-      "c": -0.37,
-      "w": -6.92,
-      "v": 15197403,
+      "p": 270.0,
+      "c": 0.0,
+      "w": -6.57,
+      "v": 23441700,
       "av": 44751873,
       "hi": 569.0,
       "lo": 184.5,
       "cur": "TWD",
-      "t": 1798424824
+      "t": 1798435802
     },
     "2449.TW": {
-      "p": 161.0,
-      "c": -0.62,
-      "w": -5.85,
-      "v": 6705612,
+      "p": 160.5,
+      "c": -0.93,
+      "w": -6.14,
+      "v": 11447545,
       "av": 23558269,
       "hi": 350.0,
       "lo": 137.0,
       "cur": "TWD",
-      "t": 1798424823
+      "t": 1798435807
     },
     "2454.TW": {
-      "p": 3505.0,
-      "c": -0.28,
-      "w": -3.44,
-      "v": 3441100,
+      "p": 3475.0,
+      "c": -1.14,
+      "w": -4.27,
+      "v": 5640482,
       "av": 8954363,
       "hi": 5480.0,
       "lo": 1380.0,
       "cur": "TWD",
-      "t": 1798424811
+      "t": 1798435804
     },
     "2603.TW": {
-      "p": 256.5,
-      "c": 0.2,
-      "w": 1.99,
-      "v": 1332926,
+      "p": 255.5,
+      "c": -0.2,
+      "w": 1.59,
+      "v": 4918356,
       "av": 13109156,
       "hi": 274.5,
       "lo": 180.5,
       "cur": "TWD",
-      "t": 1798424822
+      "t": 1798435821
     },
     "2606.TW": {
-      "p": 67.4,
-      "c": -0.44,
-      "w": 3.06,
-      "v": 668147,
+      "p": 67.0,
+      "c": -1.03,
+      "w": 2.45,
+      "v": 2695951,
       "av": 2523579,
       "hi": 81.7,
       "lo": 56.6,
       "cur": "TWD",
-      "t": 1798424814
+      "t": 1798435833
     },
     "2609.TW": {
-      "p": 60.4,
-      "c": 0.0,
-      "w": 2.9,
-      "v": 2742829,
+      "p": 59.9,
+      "c": -0.83,
+      "w": 2.04,
+      "v": 8324227,
       "av": 10842669,
       "hi": 69.9,
       "lo": 47.25,
       "cur": "TWD",
-      "t": 1798424825
+      "t": 1798435826
     },
     "2610.TW": {
-      "p": 20.95,
-      "c": 0.0,
-      "w": -1.64,
-      "v": 8249784,
+      "p": 20.75,
+      "c": -0.95,
+      "w": -2.58,
+      "v": 18285765,
       "av": 31565184,
       "hi": 24.75,
       "lo": 17.7,
       "cur": "TWD",
-      "t": 1798424820
+      "t": 1798435827
     },
     "2615.TW": {
-      "p": 104.0,
-      "c": 0.97,
-      "w": 5.58,
-      "v": 1634851,
+      "p": 103.5,
+      "c": 0.48,
+      "w": 5.08,
+      "v": 3075266,
       "av": 17746861,
       "hi": 134.5,
       "lo": 73.1,
       "cur": "TWD",
-      "t": 1798424824
+      "t": 1798435813
     },
     "2618.TW": {
-      "p": 45.6,
-      "c": 0.0,
-      "w": 1.22,
-      "v": 5082562,
+      "p": 45.9,
+      "c": 0.66,
+      "w": 1.89,
+      "v": 28145594,
       "av": 48218468,
       "hi": 49.95,
       "lo": 32.15,
       "cur": "TWD",
-      "t": 1798424821
+      "t": 1798435805
     },
     "2633.TW": {
-      "p": 25.0,
-      "c": 0.0,
-      "w": -0.99,
-      "v": 690169,
+      "p": 24.85,
+      "c": -0.6,
+      "w": -1.58,
+      "v": 3612083,
       "av": 4688919,
       "hi": 28.15,
       "lo": 24.75,
       "cur": "TWD",
-      "t": 1798424806
+      "t": 1798435814
     },
     "2637.TW": {
-      "p": 88.4,
-      "c": 0.23,
-      "w": 0.11,
-      "v": 351323,
+      "p": 86.9,
+      "c": -1.47,
+      "w": -1.59,
+      "v": 1249458,
       "av": 1381284,
       "hi": 108.0,
       "lo": 65.8,
       "cur": "TWD",
-      "t": 1798424787
+      "t": 1798435807
     },
     "2646.TW": {
-      "p": 16.9,
-      "c": -1.46,
-      "w": -3.43,
-      "v": 1535876,
+      "p": 16.85,
+      "c": -1.75,
+      "w": -3.71,
+      "v": 2781674,
       "av": 3635448,
       "hi": 24.2,
       "lo": 16.8,
       "cur": "TWD",
-      "t": 1798424811
+      "t": 1798435827
     },
     "2707.TW": {
-      "p": 164.0,
-      "c": 0.0,
-      "w": 0.92,
-      "v": 20370,
+      "p": 163.0,
+      "c": -0.61,
+      "w": 0.31,
+      "v": 96325,
       "av": 132574,
       "hi": 202.0,
       "lo": 160.5,
       "cur": "TWD",
-      "t": 1798424664
+      "t": 1798435813
     },
     "282330.KS": {
-      "p": 141700.0,
-      "c": 2.02,
-      "w": 4.65,
-      "v": 7272,
+      "p": 139300.0,
+      "c": 0.29,
+      "w": 2.88,
+      "v": 23117,
       "av": 43997,
       "hi": 156600.0,
       "lo": 101200.0,
       "cur": "KRW",
-      "t": 1798424813
+      "t": 1798439430
     },
     "2880.TW": {
-      "p": 35.45,
-      "c": -3.27,
-      "w": -4.19,
-      "v": 14790671,
+      "p": 35.9,
+      "c": -2.05,
+      "w": -2.97,
+      "v": 44930540,
       "av": 62106209,
       "hi": 52.5,
       "lo": 29.307,
       "cur": "TWD",
-      "t": 1798424823
+      "t": 1798435808
     },
     "2881.TW": {
-      "p": 121.5,
-      "c": -2.41,
-      "w": -5.45,
-      "v": 7152863,
+      "p": 122.5,
+      "c": -1.61,
+      "w": -4.67,
+      "v": 23903698,
       "av": 25118329,
       "hi": 164.5,
       "lo": 83.5,
       "cur": "TWD",
-      "t": 1798424817
+      "t": 1798435808
     },
     "2882.TW": {
-      "p": 94.3,
-      "c": -1.26,
-      "w": 0.11,
-      "v": 5407779,
+      "p": 92.9,
+      "c": -2.72,
+      "w": -1.38,
+      "v": 20186117,
       "av": 36606259,
       "hi": 118.0,
       "lo": 67.3,
       "cur": "TWD",
-      "t": 1798424817
+      "t": 1798435811
     },
     "2884.TW": {
-      "p": 35.95,
-      "c": -2.04,
-      "w": -5.39,
-      "v": 7205103,
+      "p": 36.2,
+      "c": -1.36,
+      "w": -4.74,
+      "v": 19812487,
       "av": 36444235,
       "hi": 50.1,
       "lo": 30.65,
       "cur": "TWD",
-      "t": 1798424815
+      "t": 1798435819
     },
     "2885.TW": {
-      "p": 57.5,
-      "c": -1.03,
-      "w": -1.54,
-      "v": 2910268,
+      "p": 57.4,
+      "c": -1.21,
+      "w": -1.71,
+      "v": 8985687,
       "av": 23448758,
       "hi": 74.2,
       "lo": 37.5,
       "cur": "TWD",
-      "t": 1798424820
+      "t": 1798435832
     },
     "2886.TW": {
-      "p": 42.05,
-      "c": -1.52,
-      "w": -6.03,
-      "v": 13179765,
+      "p": 42.3,
+      "c": -0.94,
+      "w": -5.47,
+      "v": 44239595,
       "av": 64364281,
       "hi": 56.5,
       "lo": 37.85,
       "cur": "TWD",
-      "t": 1798424825
+      "t": 1798435805
     },
     "2887.TW": {
-      "p": 31.0,
-      "c": -3.43,
-      "w": 1.47,
-      "v": 14365641,
+      "p": 31.35,
+      "c": -2.34,
+      "w": 2.62,
+      "v": 51237037,
       "av": 74066665,
       "hi": 44.8,
       "lo": 20.0,
       "cur": "TWD",
-      "t": 1798424821
+      "t": 1798435812
     },
     "2890.TW": {
-      "p": 32.15,
-      "c": -1.53,
-      "w": -6.81,
-      "v": 12847743,
+      "p": 32.2,
+      "c": -1.38,
+      "w": -6.67,
+      "v": 24646840,
       "av": 64031289,
       "hi": 47.5,
       "lo": 27.598,
       "cur": "TWD",
-      "t": 1798424822
+      "t": 1798435814
     },
     "2891.TW": {
-      "p": 55.8,
-      "c": -1.06,
-      "w": 5.68,
-      "v": 24074743,
+      "p": 55.7,
+      "c": -1.24,
+      "w": 5.49,
+      "v": 140475069,
       "av": 122836037,
       "hi": 80.6,
       "lo": 49.1,
       "cur": "TWD",
-      "t": 1798424825
+      "t": 1798435805
     },
     "2892.TW": {
-      "p": 32.3,
-      "c": -0.77,
-      "w": -5.83,
-      "v": 3914486,
+      "p": 32.2,
+      "c": -1.07,
+      "w": -6.12,
+      "v": 15084289,
       "av": 48985201,
       "hi": 44.8,
       "lo": 27.2,
       "cur": "TWD",
-      "t": 1798424824
+      "t": 1798435819
     },
     "2914.T": {
-      "p": 6113.0,
-      "c": -0.49,
-      "w": 1.87,
-      "v": 2031500,
+      "p": 6130.0,
+      "c": -0.21,
+      "w": 2.15,
+      "v": 4182600,
       "av": 5478435,
       "hi": 7769.0,
       "lo": 5200.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "300015.SZ": {
-      "p": 8.88,
-      "c": -0.45,
-      "w": 0.11,
-      "v": 22583787,
+      "p": 8.92,
+      "c": 0.0,
+      "w": 0.56,
+      "v": 48701356,
       "av": 80874118,
       "hi": 12.15,
       "lo": 7.67,
       "cur": "CNY",
-      "t": 1798425124
+      "t": 1798441456
     },
     "300750.SZ": {
-      "p": 206.92,
-      "c": 0.25,
-      "w": -0.9,
-      "v": 14069571,
+      "p": 208.88,
+      "c": 1.2,
+      "w": 0.04,
+      "v": 34322094,
       "av": 42040055,
       "hi": 468.75,
       "lo": 197.66,
       "cur": "CNY",
-      "t": 1798425124
+      "t": 1798441444
     },
     "300760.SZ": {
-      "p": 179.98,
-      "c": -1.15,
-      "w": -1.11,
-      "v": 2173098,
+      "p": 183.08,
+      "c": 0.55,
+      "w": 0.59,
+      "v": 6034078,
       "av": 7939752,
       "hi": 214.12,
       "lo": 130.66,
       "cur": "CNY",
-      "t": 1798425124
+      "t": 1798441453
     },
     "302440.KS": {
-      "p": 37700.0,
-      "c": 2.03,
-      "w": 2.03,
-      "v": 31344,
+      "p": 37250.0,
+      "c": 0.81,
+      "w": 0.81,
+      "v": 51490,
       "av": 68755,
       "hi": 52400.0,
       "lo": 31500.0,
       "cur": "KRW",
-      "t": 1798424824
+      "t": 1798439415
     },
     "316140.KS": {
-      "p": 30300.0,
-      "c": 0.33,
-      "w": 4.66,
-      "v": 305580,
+      "p": 30200.0,
+      "c": 0.0,
+      "w": 4.32,
+      "v": 980945,
       "av": 2041052,
       "hi": 41500.0,
       "lo": 27000.0,
       "cur": "KRW",
-      "t": 1798424825
+      "t": 1798439427
     },
     "323410.KS": {
-      "p": 22100.0,
-      "c": 1.37,
-      "w": 3.27,
-      "v": 100673,
+      "p": 21700.0,
+      "c": -0.46,
+      "w": 1.4,
+      "v": 329810,
       "av": 622601,
       "hi": 29500.0,
       "lo": 19020.0,
       "cur": "KRW",
-      "t": 1798424824
+      "t": 1798439405
     },
     "326030.KS": {
-      "p": 89100.0,
-      "c": 4.57,
-      "w": 3.97,
-      "v": 78055,
+      "p": 87800.0,
+      "c": 3.05,
+      "w": 2.45,
+      "v": 143542,
       "av": 134192,
       "hi": 127900.0,
       "lo": 67800.0,
       "cur": "KRW",
-      "t": 1798424815
+      "t": 1798439410
     },
     "329180.KS": {
-      "p": 275500.0,
-      "c": -1.08,
-      "w": 0.18,
-      "v": 41015,
+      "p": 271500.0,
+      "c": -2.51,
+      "w": -1.27,
+      "v": 125789,
       "av": 213633,
       "hi": 765000.0,
       "lo": 235500.0,
       "cur": "KRW",
-      "t": 1798424826
+      "t": 1798439414
     },
     "3382.T": {
-      "p": 2263.5,
-      "c": -0.07,
-      "w": 3.21,
-      "v": 1472500,
+      "p": 2274.5,
+      "c": 0.42,
+      "w": 3.72,
+      "v": 4118200,
       "av": 8270025,
       "hi": 2417.0,
       "lo": 1811.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "3407.T": {
-      "p": 1639.5,
-      "c": 1.11,
-      "w": 1.77,
-      "v": 1158500,
+      "p": 1648.0,
+      "c": 1.63,
+      "w": 2.3,
+      "v": 3125500,
       "av": 4573655,
       "hi": 1906.0,
       "lo": 1378.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "3690.HK": {
-      "p": 69.35,
-      "c": -2.8,
-      "w": 2.97,
-      "v": 6203639,
+      "p": 69.8,
+      "c": -2.17,
+      "w": 3.64,
+      "v": 21450935,
       "av": 39252863,
       "hi": 108.0,
       "lo": 61.05,
       "cur": "HKD",
-      "t": 1798425124
+      "t": 1798445283
     },
     "3711.TW": {
-      "p": 499.0,
-      "c": -1.77,
-      "w": -5.13,
-      "v": 5895499,
+      "p": 498.0,
+      "c": -1.97,
+      "w": -5.32,
+      "v": 13732689,
       "av": 19317804,
       "hi": 765.0,
       "lo": 240.0,
       "cur": "TWD",
-      "t": 1798424825
+      "t": 1798435803
     },
     "373220.KS": {
-      "p": 346000.0,
-      "c": 2.21,
-      "w": -1.84,
-      "v": 88586,
+      "p": 342000.0,
+      "c": 1.03,
+      "w": -2.98,
+      "v": 175902,
       "av": 270400,
       "hi": 497500.0,
       "lo": 286000.0,
       "cur": "KRW",
-      "t": 1798424826
+      "t": 1798439422
     },
     "399001.SZ": {
-      "p": 10335.707,
-      "c": 0.25,
-      "w": -4.59,
-      "v": 2468597710,
+      "p": 10274.878,
+      "c": -0.34,
+      "w": -5.15,
+      "v": 948848163,
       "av": 1755635,
       "hi": 16374.02,
       "lo": 9979.06,
       "cur": "CNY",
-      "t": 1798425124
+      "t": 1798446574
     },
     "4063.T": {
-      "p": 5502.0,
-      "c": 0.35,
-      "w": -2.5,
-      "v": 818400,
+      "p": 5508.0,
+      "c": 0.46,
+      "w": -2.39,
+      "v": 2324000,
       "av": 5509440,
       "hi": 7930.0,
       "lo": 4812.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "4104.TW": {
-      "p": 69.7,
-      "c": 0.0,
-      "w": 0.72,
-      "v": 24159,
+      "p": 70.0,
+      "c": 0.43,
+      "w": 1.16,
+      "v": 59379,
       "av": 97519,
       "hi": 82.3,
       "lo": 67.3,
       "cur": "TWD",
-      "t": 1798424609
+      "t": 1798435818
     },
     "4105.TW": {
-      "p": 91.3,
-      "c": -0.76,
-      "w": 2.93,
-      "v": 860498,
+      "p": 91.9,
+      "c": -0.11,
+      "w": 3.61,
+      "v": 1326801,
       "av": 1335546,
       "hi": 93.3,
       "lo": 71.6,
       "cur": "TWD",
-      "t": 1798424790
+      "t": 1798435818
     },
     "4452.T": {
-      "p": 4092.0,
-      "c": -0.17,
-      "w": 0.0,
-      "v": 873400,
+      "p": 4090.0,
+      "c": -0.22,
+      "w": -0.05,
+      "v": 2021700,
       "av": 2870875,
       "hi": 4262.0,
       "lo": 2880.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "4502.T": {
-      "p": 6969.0,
-      "c": 0.1,
-      "w": 1.57,
-      "v": 763700,
+      "p": 7011.0,
+      "c": 0.7,
+      "w": 2.19,
+      "v": 1942200,
       "av": 5090825,
       "hi": 7499.0,
       "lo": 4710.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "4503.T": {
-      "p": 2682.0,
-      "c": -0.35,
-      "w": 0.54,
-      "v": 803500,
+      "p": 2692.5,
+      "c": 0.04,
+      "w": 0.94,
+      "v": 2415600,
       "av": 6994970,
       "hi": 3035.0,
       "lo": 2041.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "4507.T": {
-      "p": 3306.0,
-      "c": -0.45,
-      "w": 2.99,
-      "v": 320900,
+      "p": 3315.0,
+      "c": -0.18,
+      "w": 3.27,
+      "v": 1027000,
       "av": 3181195,
       "hi": 3758.0,
       "lo": 2649.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "4519.T": {
-      "p": 7256.0,
-      "c": -0.23,
-      "w": 1.61,
-      "v": 341400,
+      "p": 7274.0,
+      "c": 0.01,
+      "w": 1.86,
+      "v": 1063500,
       "av": 2254195,
       "hi": 10700.0,
       "lo": 5974.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "4523.T": {
-      "p": 5201.0,
-      "c": -0.23,
-      "w": 1.19,
-      "v": 229100,
+      "p": 5225.0,
+      "c": 0.23,
+      "w": 1.65,
+      "v": 598600,
       "av": 1099240,
       "hi": 5728.0,
       "lo": 3660.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "4543.T": {
-      "p": 2759.0,
-      "c": -0.67,
-      "w": 5.77,
-      "v": 979400,
+      "p": 2763.0,
+      "c": -0.52,
+      "w": 5.92,
+      "v": 2654100,
       "av": 5487430,
       "hi": 2787.5,
       "lo": 1900.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "4568.T": {
-      "p": 3029.0,
-      "c": 0.13,
-      "w": 3.33,
-      "v": 936000,
+      "p": 3053.0,
+      "c": 0.93,
+      "w": 4.14,
+      "v": 2805400,
       "av": 6352975,
       "hi": 3625.0,
       "lo": 2390.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "4578.T": {
-      "p": 12200.0,
-      "c": -0.65,
-      "w": 0.49,
-      "v": 411000,
+      "p": 12270.0,
+      "c": -0.08,
+      "w": 1.07,
+      "v": 841800,
       "av": 1059775,
       "hi": 13630.0,
       "lo": 8671.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "4743.TW": {
-      "p": 46.65,
-      "c": -0.53,
-      "w": 0.65,
-      "v": 779658,
+      "p": 45.75,
+      "c": -2.45,
+      "w": -1.29,
+      "v": 1417596,
       "av": 2464888,
       "hi": 76.7,
       "lo": 33.4,
       "cur": "TWD",
-      "t": 1798424763
+      "t": 1798435832
     },
     "4911.TW": {
-      "p": 25.0,
-      "c": 0.0,
-      "w": -2.72,
-      "v": 60,
-      "av": 6905,
+      "p": 25.1,
+      "c": 0.4,
+      "w": -2.33,
+      "v": 1100,
+      "av": 7331,
       "hi": 41.389,
       "lo": 22.0,
       "cur": "TWD",
-      "t": 1798088097
+      "t": 1798435828
     },
     "5020.T": {
-      "p": 1218.5,
-      "c": -0.2,
-      "w": 1.12,
-      "v": 1190000,
+      "p": 1221.0,
+      "c": 0.0,
+      "w": 1.33,
+      "v": 4150600,
       "av": 8852905,
       "hi": 1552.5,
       "lo": 1099.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "5401.T": {
-      "p": 711.5,
-      "c": -0.08,
-      "w": 3.99,
-      "v": 10275700,
+      "p": 715.3,
+      "c": 0.45,
+      "w": 4.55,
+      "v": 21779100,
       "av": 25983915,
       "hi": 718.5,
       "lo": 530.5,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "5411.T": {
-      "p": 1922.0,
-      "c": -0.08,
-      "w": 4.74,
-      "v": 868400,
+      "p": 1931.0,
+      "c": 0.39,
+      "w": 5.23,
+      "v": 2508500,
       "av": 3494535,
       "hi": 2359.0,
       "lo": 1535.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "5713.T": {
-      "p": 6081.0,
-      "c": -1.11,
-      "w": -1.63,
-      "v": 575800,
+      "p": 6113.0,
+      "c": -0.58,
+      "w": -1.12,
+      "v": 1343700,
       "av": 2427410,
       "hi": 13300.0,
       "lo": 5198.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "600019.SS": {
-      "p": 5.92,
-      "c": 1.2,
-      "w": -2.15,
-      "v": 47556397,
+      "p": 6.03,
+      "c": 3.08,
+      "w": -0.33,
+      "v": 129091915,
       "av": 78819921,
       "hi": 7.54,
       "lo": 5.3,
       "cur": "CNY",
-      "t": 1798425125
+      "t": 1798441202
     },
     "600028.SS": {
-      "p": 5.84,
-      "c": 0.34,
-      "w": 1.74,
-      "v": 59401420,
+      "p": 5.88,
+      "c": 1.03,
+      "w": 2.44,
+      "v": 134099510,
       "av": 202039063,
       "hi": 8.11,
       "lo": 4.43,
       "cur": "CNY",
-      "t": 1798425125
+      "t": 1798441202
     },
     "600030.SS": {
-      "p": 25.31,
-      "c": -0.28,
-      "w": 0.52,
-      "v": 26198777,
+      "p": 25.47,
+      "c": 0.35,
+      "w": 1.15,
+      "v": 70044155,
       "av": 67701707,
       "hi": 30.25,
       "lo": 23.77,
       "cur": "CNY",
-      "t": 1798425125
+      "t": 1798441202
     },
     "600036.SS": {
-      "p": 43.91,
-      "c": -0.41,
-      "w": 3.27,
-      "v": 28681904,
+      "p": 44.22,
+      "c": 0.29,
+      "w": 4.0,
+      "v": 79395431,
       "av": 88732143,
       "hi": 44.27,
       "lo": 35.28,
       "cur": "CNY",
-      "t": 1798425126
+      "t": 1798441202
     },
     "600276.SS": {
-      "p": 42.87,
-      "c": -0.81,
-      "w": -5.09,
-      "v": 16685811,
+      "p": 42.99,
+      "c": -0.53,
+      "w": -4.83,
+      "v": 40514245,
       "av": 42880093,
       "hi": 65.83,
       "lo": 41.89,
       "cur": "CNY",
-      "t": 1798425124
+      "t": 1798441201
     },
     "600309.SS": {
-      "p": 66.37,
-      "c": -0.42,
-      "w": -3.15,
-      "v": 8245025,
+      "p": 66.72,
+      "c": 0.1,
+      "w": -2.64,
+      "v": 17046708,
       "av": 20133663,
       "hi": 97.0,
       "lo": 64.2,
       "cur": "CNY",
-      "t": 1798425124
+      "t": 1798441201
     },
     "600519.SS": {
-      "p": 1521.67,
-      "c": -0.64,
-      "w": 1.38,
-      "v": 1427148,
+      "p": 1528.0,
+      "c": -0.23,
+      "w": 1.8,
+      "v": 2772712,
       "av": 3476818,
       "hi": 1568.0,
       "lo": 1151.01,
       "cur": "CNY",
-      "t": 1798425124
+      "t": 1798441201
     },
     "600887.SS": {
-      "p": 33.79,
-      "c": -1.08,
-      "w": 0.3,
-      "v": 16514243,
+      "p": 34.03,
+      "c": -0.38,
+      "w": 1.01,
+      "v": 40407027,
       "av": 60193689,
       "hi": 35.43,
       "lo": 23.76,
       "cur": "CNY",
-      "t": 1798425127
+      "t": 1798441200
     },
     "600900.SS": {
-      "p": 30.93,
-      "c": 0.07,
-      "w": 2.86,
-      "v": 30691624,
+      "p": 31.12,
+      "c": 0.68,
+      "w": 3.49,
+      "v": 64146101,
       "av": 108847584,
       "hi": 32.25,
       "lo": 25.38,
       "cur": "CNY",
-      "t": 1798425127
+      "t": 1798441200
     },
     "601088.SS": {
-      "p": 51.79,
-      "c": 0.31,
-      "w": 3.27,
-      "v": 8489896,
+      "p": 51.73,
+      "c": 0.19,
+      "w": 3.15,
+      "v": 20241364,
       "av": 31293833,
       "hi": 53.0,
       "lo": 38.73,
       "cur": "CNY",
-      "t": 1798425124
+      "t": 1798441201
     },
     "601166.SS": {
-      "p": 19.87,
-      "c": -0.1,
-      "w": 2.79,
-      "v": 21193242,
+      "p": 20.01,
+      "c": 0.6,
+      "w": 3.52,
+      "v": 53971864,
       "av": 88952626,
       "hi": 21.58,
       "lo": 16.44,
       "cur": "CNY",
-      "t": 1798425124
+      "t": 1798441201
     },
     "601288.SS": {
-      "p": 7.59,
-      "c": -1.3,
-      "w": 4.12,
-      "v": 132749000,
+      "p": 7.63,
+      "c": -0.78,
+      "w": 4.66,
+      "v": 263166042,
       "av": 346655054,
       "hi": 8.06,
       "lo": 5.79,
       "cur": "CNY",
-      "t": 1798425124
+      "t": 1798441201
     },
     "601318.SS": {
-      "p": 54.88,
-      "c": -0.09,
-      "w": 1.99,
-      "v": 14914297,
+      "p": 55.1,
+      "c": 0.31,
+      "w": 2.4,
+      "v": 35880157,
       "av": 50734008,
       "hi": 74.88,
       "lo": 46.9,
       "cur": "CNY",
-      "t": 1798425124
+      "t": 1798441201
     },
     "601398.SS": {
-      "p": 8.85,
-      "c": -1.23,
-      "w": 2.67,
-      "v": 139990985,
+      "p": 8.9,
+      "c": -0.67,
+      "w": 3.25,
+      "v": 261858430,
       "av": 389036704,
       "hi": 9.49,
       "lo": 6.85,
       "cur": "CNY",
-      "t": 1798425124
+      "t": 1798441201
     },
     "601600.SS": {
-      "p": 7.5,
-      "c": 0.0,
-      "w": -2.98,
-      "v": 37531181,
+      "p": 7.49,
+      "c": -0.13,
+      "w": -3.1,
+      "v": 93457947,
       "av": 122298785,
       "hi": 15.85,
       "lo": 7.39,
       "cur": "CNY",
-      "t": 1798425122
+      "t": 1798441202
     },
     "601628.SS": {
-      "p": 34.38,
-      "c": -0.92,
-      "w": -0.17,
-      "v": 5969000,
+      "p": 34.26,
+      "c": -1.27,
+      "w": -0.52,
+      "v": 15206677,
       "av": 15690082,
       "hi": 51.92,
       "lo": 32.32,
       "cur": "CNY",
-      "t": 1798425125
+      "t": 1798441202
     },
     "601857.SS": {
-      "p": 12.75,
-      "c": 0.71,
-      "w": 3.74,
-      "v": 31730079,
+      "p": 12.89,
+      "c": 1.82,
+      "w": 4.88,
+      "v": 77545338,
       "av": 118502751,
       "hi": 14.07,
       "lo": 8.59,
       "cur": "CNY",
-      "t": 1798425125
+      "t": 1798441202
     },
     "601899.SS": {
-      "p": 24.48,
-      "c": -1.53,
-      "w": -1.21,
-      "v": 67483481,
+      "p": 24.58,
+      "c": -1.13,
+      "w": -0.81,
+      "v": 142950358,
       "av": 167370528,
       "hi": 44.94,
       "lo": 22.56,
       "cur": "CNY",
-      "t": 1798425125
+      "t": 1798441202
     },
     "601939.SS": {
-      "p": 11.62,
-      "c": -0.77,
-      "w": 1.84,
-      "v": 45451737,
+      "p": 11.72,
+      "c": 0.09,
+      "w": 2.72,
+      "v": 104198311,
       "av": 167469640,
       "hi": 12.78,
       "lo": 8.52,
       "cur": "CNY",
-      "t": 1798425125
+      "t": 1798441202
     },
     "601988.SS": {
-      "p": 6.9,
-      "c": -1.15,
-      "w": 2.22,
-      "v": 97765558,
+      "p": 6.94,
+      "c": -0.57,
+      "w": 2.81,
+      "v": 199069838,
       "av": 261013559,
       "hi": 7.57,
       "lo": 5.23,
       "cur": "CNY",
-      "t": 1798425125
+      "t": 1798441202
     },
     "603259.SS": {
-      "p": 154.74,
-      "c": 0.15,
-      "w": -1.24,
-      "v": 10803405,
+      "p": 155.0,
+      "c": 0.32,
+      "w": -1.07,
+      "v": 19290504,
       "av": 27131674,
       "hi": 173.6,
       "lo": 87.09,
       "cur": "CNY",
-      "t": 1798425126
+      "t": 1798441200
     },
     "603993.SS": {
-      "p": 12.3,
-      "c": 0.0,
-      "w": -2.07,
-      "v": 49956235,
+      "p": 12.15,
+      "c": -1.22,
+      "w": -3.26,
+      "v": 133006727,
       "av": 127948122,
       "hi": 28.78,
       "lo": 11.26,
       "cur": "CNY",
-      "t": 1798425126
+      "t": 1798441200
     },
     "6098.T": {
-      "p": 16080.0,
-      "c": -1.74,
-      "w": -3.02,
-      "v": 476300,
+      "p": 16100.0,
+      "c": -1.62,
+      "w": -2.9,
+      "v": 1510300,
       "av": 3470605,
       "hi": 19560.0,
       "lo": 6040.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "6146.T": {
-      "p": 45590.0,
-      "c": -0.09,
-      "w": -4.2,
-      "v": 733300,
+      "p": 45740.0,
+      "c": 0.24,
+      "w": -3.89,
+      "v": 1367400,
       "av": 2128570,
       "hi": 91680.0,
       "lo": 37210.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "6160.HK": {
-      "p": 270.0,
-      "c": -1.32,
-      "w": -1.39,
-      "v": 328100,
+      "p": 267.4,
+      "c": -2.27,
+      "w": -2.34,
+      "v": 1668347,
       "av": 4067339,
       "hi": 278.2,
       "lo": 153.0,
       "cur": "HKD",
-      "t": 1798425077
+      "t": 1798445283
     },
     "6446.TW": {
-      "p": 1410.0,
-      "c": -2.08,
-      "w": 15.1,
-      "v": 1845428,
+      "p": 1445.0,
+      "c": 0.35,
+      "w": 17.96,
+      "v": 3628520,
       "av": 2904622,
       "hi": 1645.0,
       "lo": 420.995,
       "cur": "TWD",
-      "t": 1798424792
+      "t": 1798435818
     },
     "6469.TW": {
-      "p": 51.4,
-      "c": -0.58,
-      "w": -5.51,
-      "v": 99701,
+      "p": 51.8,
+      "c": 0.19,
+      "w": -4.78,
+      "v": 185284,
       "av": 263579,
       "hi": 103.0,
       "lo": 49.1,
       "cur": "TWD",
-      "t": 1798424597
+      "t": 1798435807
     },
     "6472.TW": {
-      "p": 372.5,
-      "c": -2.1,
-      "w": 11.86,
-      "v": 1131616,
+      "p": 372.0,
+      "c": -2.23,
+      "w": 11.71,
+      "v": 1962187,
       "av": 1322623,
       "hi": 633.0,
       "lo": 255.0,
       "cur": "TWD",
-      "t": 1798424825
+      "t": 1798435819
     },
     "6491.TW": {
-      "p": 372.0,
-      "c": -2.88,
-      "w": -0.27,
-      "v": 67371,
+      "p": 368.0,
+      "c": -3.92,
+      "w": -1.34,
+      "v": 160982,
       "av": 160613,
       "hi": 437.0,
       "lo": 270.5,
       "cur": "TWD",
-      "t": 1798424754
+      "t": 1798435812
     },
     "6501.T": {
-      "p": 5854.0,
-      "c": -0.73,
-      "w": -0.76,
-      "v": 1369800,
+      "p": 5882.0,
+      "c": -0.25,
+      "w": -0.29,
+      "v": 4361200,
       "av": 11187505,
       "hi": 6039.0,
       "lo": 4301.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "6505.TW": {
-      "p": 74.6,
-      "c": -2.61,
-      "w": 3.18,
-      "v": 5705148,
+      "p": 73.3,
+      "c": -4.31,
+      "w": 1.38,
+      "v": 11696073,
       "av": 21619114,
       "hi": 129.0,
       "lo": 45.75,
       "cur": "TWD",
-      "t": 1798424820
+      "t": 1798435809
     },
     "6702.T": {
-      "p": 4116.0,
-      "c": -1.88,
-      "w": -0.19,
-      "v": 1770400,
+      "p": 4148.0,
+      "c": -1.12,
+      "w": 0.58,
+      "v": 3613600,
       "av": 7999170,
       "hi": 4668.0,
       "lo": 3016.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "6723.T": {
-      "p": 2490.0,
-      "c": -1.37,
-      "w": -2.68,
-      "v": 3288300,
+      "p": 2484.0,
+      "c": -1.6,
+      "w": -2.91,
+      "v": 8239200,
       "av": 13822065,
       "hi": 5284.0,
       "lo": 2130.5,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "6758.T": {
-      "p": 4223.0,
-      "c": -0.89,
-      "w": 0.55,
-      "v": 1831500,
+      "p": 4233.0,
+      "c": -0.66,
+      "w": 0.79,
+      "v": 6001400,
       "av": 15184990,
       "hi": 4563.0,
       "lo": 3043.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "6857.T": {
-      "p": 26440.0,
-      "c": -0.69,
-      "w": -11.79,
-      "v": 6916100,
+      "p": 26340.0,
+      "c": -1.07,
+      "w": -12.13,
+      "v": 10869600,
       "av": 19157250,
       "hi": 41990.0,
       "lo": 19540.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "6861.T": {
-      "p": 15545.0,
-      "c": 0.42,
-      "w": -0.38,
-      "v": 287700,
+      "p": 15565.0,
+      "c": 0.55,
+      "w": -0.26,
+      "v": 943200,
       "av": 2378895,
       "hi": 17584.0,
       "lo": 10310.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "6902.T": {
-      "p": 2047.5,
-      "c": -1.7,
-      "w": 3.1,
-      "v": 2983100,
+      "p": 2055.5,
+      "c": -1.32,
+      "w": 3.5,
+      "v": 6784200,
       "av": 8039860,
       "hi": 2309.5,
       "lo": 1767.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "6981.T": {
-      "p": 5256.0,
-      "c": 0.71,
-      "w": -6.28,
-      "v": 4656200,
+      "p": 5190.0,
+      "c": -0.56,
+      "w": -7.45,
+      "v": 8767900,
       "av": 17094115,
       "hi": 12895.0,
       "lo": 2821.5,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "7203.T": {
-      "p": 3521.0,
-      "c": -0.54,
-      "w": 2.35,
-      "v": 4078200,
+      "p": 3551.0,
+      "c": 0.31,
+      "w": 3.23,
+      "v": 10412600,
       "av": 19466180,
       "hi": 4000.0,
       "lo": 2686.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "7267.T": {
-      "p": 1881.5,
-      "c": 0.61,
-      "w": 1.81,
-      "v": 3414100,
+      "p": 1885.0,
+      "c": 0.8,
+      "w": 2.0,
+      "v": 8172700,
       "av": 14207390,
       "hi": 1966.0,
       "lo": 1238.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "7269.T": {
-      "p": 2183.0,
-      "c": -1.2,
-      "w": 1.53,
-      "v": 872900,
+      "p": 2185.0,
+      "c": -1.11,
+      "w": 1.63,
+      "v": 2909900,
       "av": 6498565,
       "hi": 2439.0,
       "lo": 1670.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "7733.T": {
-      "p": 1983.0,
-      "c": -0.73,
-      "w": -0.25,
-      "v": 370700,
+      "p": 1992.0,
+      "c": -0.28,
+      "w": 0.2,
+      "v": 1493800,
       "av": 3847110,
       "hi": 2210.5,
       "lo": 1302.5,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "7741.T": {
-      "p": 24730.0,
-      "c": -0.78,
-      "w": -1.79,
-      "v": 102200,
+      "p": 24745.0,
+      "c": -0.72,
+      "w": -1.73,
+      "v": 324100,
       "av": 835870,
       "hi": 30400.0,
       "lo": 21575.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "7974.T": {
-      "p": 9391.0,
-      "c": -0.65,
-      "w": 1.41,
-      "v": 2601600,
+      "p": 9406.0,
+      "c": -0.49,
+      "w": 1.58,
+      "v": 4657900,
       "av": 10235295,
       "hi": 10890.0,
       "lo": 6544.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "8001.T": {
-      "p": 2331.0,
-      "c": 0.02,
-      "w": -0.49,
-      "v": 1741300,
+      "p": 2353.5,
+      "c": 0.99,
+      "w": 0.47,
+      "v": 5756700,
       "av": 12647685,
       "hi": 2435.5,
       "lo": 1802.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "8031.T": {
-      "p": 4767.0,
-      "c": 0.08,
-      "w": -0.08,
-      "v": 1188700,
+      "p": 4811.0,
+      "c": 1.01,
+      "w": 0.84,
+      "v": 3337300,
       "av": 6421385,
       "hi": 6675.0,
       "lo": 4407.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "8035.T": {
-      "p": 7990.0,
-      "c": -0.4,
-      "w": -6.5,
-      "v": 5161400,
+      "p": 7987.0,
+      "c": -0.44,
+      "w": -6.53,
+      "v": 9901100,
       "av": 19652220,
       "hi": 16252.0,
       "lo": 6752.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "8058.T": {
-      "p": 5051.0,
-      "c": 0.02,
-      "w": -0.9,
-      "v": 1729900,
+      "p": 5120.0,
+      "c": 1.39,
+      "w": 0.45,
+      "v": 4528100,
       "av": 8063630,
       "hi": 6012.0,
       "lo": 3536.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "8306.T": {
-      "p": 3040.0,
-      "c": 0.0,
-      "w": -0.2,
-      "v": 13475600,
+      "p": 3070.0,
+      "c": 0.99,
+      "w": 0.79,
+      "v": 25886900,
       "av": 34689925,
       "hi": 3813.0,
       "lo": 2473.5,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "8316.T": {
-      "p": 2957.5,
-      "c": 0.42,
-      "w": 0.54,
-      "v": 9951300,
+      "p": 2977.0,
+      "c": 1.09,
+      "w": 1.21,
+      "v": 19879100,
       "av": 20785580,
       "hi": 3630.0,
       "lo": 2463.5,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "8411.T": {
-      "p": 7504.0,
-      "c": 0.36,
-      "w": -0.95,
-      "v": 3071300,
+      "p": 7561.0,
+      "c": 1.12,
+      "w": -0.2,
+      "v": 5909200,
       "av": 8907495,
       "hi": 8903.0,
       "lo": 5632.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "8591.T": {
-      "p": 5337.0,
-      "c": -0.58,
-      "w": 0.47,
-      "v": 657600,
+      "p": 5372.0,
+      "c": 0.07,
+      "w": 1.13,
+      "v": 2115700,
       "av": 3344005,
       "hi": 6680.0,
       "lo": 4528.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "8601.T": {
-      "p": 1698.5,
-      "c": 0.03,
-      "w": 0.09,
-      "v": 713300,
+      "p": 1706.0,
+      "c": 0.47,
+      "w": 0.53,
+      "v": 2215000,
       "av": 5085585,
       "hi": 1898.0,
       "lo": 1368.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "8604.T": {
-      "p": 1413.0,
-      "c": -0.53,
-      "w": 0.0,
-      "v": 1255700,
+      "p": 1422.5,
+      "c": 0.14,
+      "w": 0.67,
+      "v": 3939300,
       "av": 9620630,
       "hi": 1688.0,
       "lo": 1145.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "8630.T": {
-      "p": 7113.0,
-      "c": -0.53,
-      "w": 0.84,
-      "v": 527000,
+      "p": 7211.0,
+      "c": 0.84,
+      "w": 2.23,
+      "v": 1477000,
       "av": 2456240,
       "hi": 7420.0,
       "lo": 5149.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "8725.T": {
-      "p": 5204.0,
-      "c": -0.88,
-      "w": 1.38,
-      "v": 656500,
+      "p": 5270.0,
+      "c": 0.38,
+      "w": 2.67,
+      "v": 1816000,
       "av": 4700060,
       "hi": 5565.0,
       "lo": 3621.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "8750.T": {
-      "p": 1774.0,
-      "c": 0.14,
-      "w": 1.9,
-      "v": 1410500,
+      "p": 1793.5,
+      "c": 1.24,
+      "w": 3.02,
+      "v": 4174500,
       "av": 8585340,
       "hi": 1959.0,
       "lo": 1291.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "8766.T": {
-      "p": 578.2,
-      "c": -0.81,
-      "w": 1.21,
-      "v": 16214100,
+      "p": 586.1,
+      "c": 0.55,
+      "w": 2.59,
+      "v": 40057800,
       "av": 83659200,
       "hi": 616.5,
       "lo": 368.6,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "9618.HK": {
-      "p": 107.9,
-      "c": 0.65,
-      "w": 4.15,
-      "v": 1527196,
+      "p": 108.0,
+      "c": 0.75,
+      "w": 4.25,
+      "v": 8807577,
       "av": 9927010,
       "hi": 132.5,
       "lo": 95.25,
       "cur": "HKD",
-      "t": 1798425111
+      "t": 1798445283
     },
     "9888.HK": {
-      "p": 60.65,
-      "c": -2.26,
-      "w": 0.75,
-      "v": 1581087,
+      "p": 59.45,
+      "c": -4.19,
+      "w": -1.25,
+      "v": 9618936,
       "av": 18204770,
       "hi": 161.2,
       "lo": 59.0,
       "cur": "HKD",
-      "t": 1798425127
+      "t": 1798445283
     },
     "9926.HK": {
-      "p": 79.7,
-      "c": -2.98,
-      "w": -6.4,
-      "v": 2614360,
+      "p": 76.55,
+      "c": -6.82,
+      "w": -10.1,
+      "v": 9028552,
       "av": 14807836,
       "hi": 156.0,
       "lo": 52.9,
       "cur": "HKD",
-      "t": 1798425111
+      "t": 1798445283
     },
     "9983.T": {
-      "p": 75360.0,
-      "c": -1.39,
-      "w": -2.86,
-      "v": 200700,
+      "p": 75420.0,
+      "c": -1.31,
+      "w": -2.78,
+      "v": 498800,
       "av": 1066355,
       "hi": 88690.0,
       "lo": 56220.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "9984.T": {
-      "p": 4469.0,
-      "c": 0.68,
-      "w": -1.13,
-      "v": 39291900,
+      "p": 4335.0,
+      "c": -2.34,
+      "w": -4.09,
+      "v": 85511700,
       "av": 96982890,
       "hi": 9074.0,
       "lo": 2652.0,
       "cur": "JPY",
-      "t": 1798425000
+      "t": 1798439400
     },
     "9988.HK": {
-      "p": 82.3,
-      "c": -1.73,
-      "w": 1.04,
-      "v": 12099400,
+      "p": 81.2,
+      "c": -3.04,
+      "w": -0.31,
+      "v": 49837438,
       "av": 61906137,
       "hi": 174.2,
       "lo": 79.5,
       "cur": "HKD",
-      "t": 1798425124
+      "t": 1798445283
     },
     "9992.HK": {
-      "p": 139.5,
-      "c": -1.27,
-      "w": 1.82,
-      "v": 1770087,
+      "p": 138.2,
+      "c": -2.19,
+      "w": 0.88,
+      "v": 6233870,
       "av": 5738467,
       "hi": 274.2,
       "lo": 123.8,
       "cur": "HKD",
-      "t": 1798425123
+      "t": 1798445283
     },
     "AAL.L": {
       "p": 3194.0,
@@ -5792,48 +5830,48 @@
       "t": 1798135202
     },
     "ABI.BR": {
-      "p": 70.44,
-      "c": -0.4,
-      "w": 1.32,
-      "v": 210225,
-      "av": 1661962,
+      "p": 70.3,
+      "c": -0.2,
+      "w": 0.2,
+      "v": 62308,
+      "av": 1563793,
       "hi": 77.82,
       "lo": 53.3,
       "cur": "EUR",
-      "t": 1798117224
+      "t": 1798455417
     },
     "ADYEN.AS": {
-      "p": 846.4,
-      "c": 0.21,
-      "w": 5.21,
-      "v": 44548,
-      "av": 118350,
+      "p": 850.3,
+      "c": 0.46,
+      "w": 4.06,
+      "v": 18895,
+      "av": 116597,
       "hi": 1485.0,
       "lo": 772.4,
       "cur": "EUR",
-      "t": 1798117227
+      "t": 1798455467
     },
     "AI.PA": {
-      "p": 186.0,
-      "c": 0.61,
-      "w": 2.51,
-      "v": 123795,
-      "av": 1026789,
+      "p": 186.3,
+      "c": 0.16,
+      "w": 2.26,
+      "v": 65060,
+      "av": 1005554,
       "hi": 196.2,
       "lo": 140.782,
       "cur": "EUR",
-      "t": 1798117411
+      "t": 1798455468
     },
     "ALV.DE": {
-      "p": 482.6,
-      "c": 1.58,
-      "w": 7.22,
-      "v": 526256,
-      "av": 606316,
+      "p": 482.9,
+      "c": 0.06,
+      "w": 6.37,
+      "v": 61038,
+      "av": 621963,
       "hi": 485.0,
       "lo": 338.8,
       "cur": "EUR",
-      "t": 1798043766
+      "t": 1798455470
     },
     "AMD": {
       "p": 481.1,
@@ -5880,26 +5918,26 @@
       "t": 1798135202
     },
     "ARGX.BR": {
-      "p": 1088.5,
-      "c": 0.69,
-      "w": 2.3,
-      "v": 20668,
-      "av": 125412,
+      "p": 1085.0,
+      "c": -0.32,
+      "w": 2.41,
+      "v": 5509,
+      "av": 126662,
       "hi": 1122.0,
       "lo": 568.4,
       "cur": "EUR",
-      "t": 1798117227
+      "t": 1798455439
     },
     "ASML.AS": {
-      "p": 1271.8,
-      "c": 0.76,
-      "w": -2.09,
-      "v": 105873,
-      "av": 821614,
+      "p": 1258.8,
+      "c": -1.02,
+      "w": -4.82,
+      "v": 89699,
+      "av": 811205,
       "hi": 1741.0,
       "lo": 899.5,
       "cur": "EUR",
-      "t": 1798117207
+      "t": 1798455486
     },
     "AVGO": {
       "p": 398.38,
@@ -5946,26 +5984,26 @@
       "t": 1798135202
     },
     "BAS.DE": {
-      "p": 50.15,
-      "c": 0.42,
-      "w": 2.5,
-      "v": 1383235,
-      "av": 1861831,
+      "p": 50.6,
+      "c": 0.9,
+      "w": 3.29,
+      "v": 121364,
+      "av": 1893393,
       "hi": 56.56,
       "lo": 43.33,
       "cur": "EUR",
-      "t": 1798043939
+      "t": 1798455372
     },
     "BAYN.DE": {
-      "p": 55.84,
-      "c": 0.72,
-      "w": 1.42,
-      "v": 1431384,
-      "av": 2653769,
+      "p": 55.64,
+      "c": -0.36,
+      "w": 2.73,
+      "v": 230989,
+      "av": 2605331,
       "hi": 58.58,
       "lo": 32.96,
       "cur": "EUR",
-      "t": 1798043996
+      "t": 1798455426
     },
     "BLK": {
       "p": 1142.03,
@@ -5979,26 +6017,26 @@
       "t": 1798135202
     },
     "BMW.DE": {
-      "p": 62.7,
-      "c": 2.28,
-      "w": 6.92,
-      "v": 1034447,
-      "av": 1756731,
+      "p": 61.98,
+      "c": -1.15,
+      "w": 6.39,
+      "v": 154683,
+      "av": 1746678,
       "hi": 97.3,
       "lo": 51.98,
       "cur": "EUR",
-      "t": 1798043977
+      "t": 1798455452
     },
     "BNP.PA": {
-      "p": 95.51,
-      "c": 0.22,
-      "w": 5.05,
-      "v": 393383,
-      "av": 2131907,
+      "p": 96.16,
+      "c": 0.68,
+      "w": 4.19,
+      "v": 142799,
+      "av": 2071396,
       "hi": 113.82,
       "lo": 78.83,
       "cur": "EUR",
-      "t": 1798117446
+      "t": 1798455460
     },
     "BP.L": {
       "p": 561.7,
@@ -6023,37 +6061,37 @@
       "t": 1798135288
     },
     "BZ=F": {
-      "p": 88.45,
-      "c": 0.26,
-      "w": -1.74,
-      "v": 1950,
-      "av": 23444,
+      "p": 88.28,
+      "c": 0.07,
+      "w": -1.93,
+      "v": 9563,
+      "av": 24100,
       "hi": 126.1,
       "lo": 59.45,
       "cur": "USD",
-      "t": 1798425422
+      "t": 1798455787
     },
     "CL=F": {
-      "p": 81.18,
-      "c": 0.31,
-      "w": -0.09,
-      "v": 11375,
-      "av": 199037,
+      "p": 80.86,
+      "c": -0.09,
+      "w": -0.48,
+      "v": 42379,
+      "av": 194877,
       "hi": 119.48,
       "lo": 55.76,
       "cur": "USD",
-      "t": 1798425426
+      "t": 1798455787
     },
     "CNY=X": {
-      "p": 6.683,
-      "c": 0.18,
-      "w": -0.33,
+      "p": 6.6718,
+      "c": 0.01,
+      "w": -0.5,
       "v": 0,
       "av": null,
       "hi": 7.028,
       "lo": 6.648,
       "cur": "CNY",
-      "t": 1798426023
+      "t": 1798456359
     },
     "COP": {
       "p": 136.24,
@@ -6067,15 +6105,15 @@
       "t": 1798135202
     },
     "CS.PA": {
-      "p": 48.73,
-      "c": 0.47,
-      "w": 5.04,
-      "v": 391189,
-      "av": 3240902,
-      "hi": 48.75,
+      "p": 48.82,
+      "c": 0.18,
+      "w": 3.85,
+      "v": 286537,
+      "av": 3187942,
+      "hi": 48.92,
       "lo": 36.55,
       "cur": "EUR",
-      "t": 1798117214
+      "t": 1798455438
     },
     "CVX": {
       "p": 209.73,
@@ -6089,15 +6127,15 @@
       "t": 1798135357
     },
     "DSY.PA": {
-      "p": 23.47,
-      "c": 0.04,
-      "w": 2.27,
-      "v": 300181,
-      "av": 2307343,
+      "p": 23.51,
+      "c": 0.17,
+      "w": 0.34,
+      "v": 84232,
+      "av": 2059048,
       "hi": 26.39,
       "lo": 15.825,
       "cur": "EUR",
-      "t": 1798117224
+      "t": 1798455435
     },
     "ECL": {
       "p": 306.82,
@@ -6111,26 +6149,26 @@
       "t": 1798135202
     },
     "EL.PA": {
-      "p": 158.75,
-      "c": 0.03,
-      "w": -0.38,
-      "v": 114645,
-      "av": 794958,
+      "p": 158.2,
+      "c": -0.35,
+      "w": 0.51,
+      "v": 68421,
+      "av": 796265,
       "hi": 286.1,
       "lo": 138.3,
       "cur": "EUR",
-      "t": 1798117227
+      "t": 1798455415
     },
     "ENI.MI": {
-      "p": 24.47,
-      "c": -0.24,
-      "w": 9.0,
-      "v": 5709981,
-      "av": 7706691,
+      "p": 24.68,
+      "c": 0.86,
+      "w": 6.38,
+      "v": 1080937,
+      "av": 7945919,
       "hi": 27.76,
       "lo": 15.664,
       "cur": "EUR",
-      "t": 1798043710
+      "t": 1798455473
     },
     "EOG": {
       "p": 147.72,
@@ -6144,26 +6182,26 @@
       "t": 1798135202
     },
     "EQNR.OL": {
-      "p": 384.1,
-      "c": -0.95,
-      "w": 6.96,
-      "v": 1703613,
-      "av": 2696127,
+      "p": 388.5,
+      "c": 1.15,
+      "w": 5.57,
+      "v": 411426,
+      "av": 2704717,
       "hi": 454.6,
       "lo": 229.9,
       "cur": "NOK",
-      "t": 1798039794
+      "t": 1798455456
     },
     "EURUSD=X": {
-      "p": 1.0691,
-      "c": -0.13,
-      "w": -0.37,
+      "p": 1.0687,
+      "c": -0.16,
+      "w": -0.41,
       "v": 0,
       "av": null,
       "hi": 1.2024,
       "lo": 1.0665,
       "cur": "USD",
-      "t": 1798426001
+      "t": 1798456362
     },
     "FCX": {
       "p": 51.18,
@@ -6177,15 +6215,15 @@
       "t": 1798135318
     },
     "GC=F": {
-      "p": 3614.6,
-      "c": -0.88,
-      "w": -1.72,
-      "v": 15112,
-      "av": 135299,
+      "p": 3616.0,
+      "c": -0.84,
+      "w": -1.68,
+      "v": 39762,
+      "av": 130089,
       "hi": 5586.2,
       "lo": 3425.2,
       "cur": "USD",
-      "t": 1798425425
+      "t": 1798455784
     },
     "GLEN.L": {
       "p": 483.1,
@@ -6243,26 +6281,26 @@
       "t": 1798116488
     },
     "IFX.DE": {
-      "p": 49.22,
-      "c": 1.12,
-      "w": 8.92,
-      "v": 3170760,
-      "av": 4503707,
+      "p": 49.07,
+      "c": -0.3,
+      "w": 2.31,
+      "v": 448203,
+      "av": 4317827,
       "hi": 88.83,
       "lo": 35.78,
       "cur": "EUR",
-      "t": 1798043763
+      "t": 1798455453
     },
     "ISP.MI": {
-      "p": 5.785,
-      "c": 1.4,
-      "w": 6.64,
-      "v": 27719101,
-      "av": 51950817,
+      "p": 5.805,
+      "c": 0.35,
+      "w": 4.69,
+      "v": 6409870,
+      "av": 51630812,
       "hi": 6.937,
       "lo": 4.813,
       "cur": "EUR",
-      "t": 1798043833
+      "t": 1798455451
     },
     "ISRG": {
       "p": 438.28,
@@ -6276,15 +6314,15 @@
       "t": 1798135201
     },
     "ITX.MC": {
-      "p": 59.7,
-      "c": 0.44,
-      "w": 2.51,
-      "v": 0,
-      "av": 1792609,
+      "p": 59.34,
+      "c": -0.6,
+      "w": 0.3,
+      "v": 111923,
+      "av": 1794057,
       "hi": 60.8,
-      "lo": 0.0,
+      "lo": 48.29,
       "cur": "EUR",
-      "t": 1798117378
+      "t": 1798455324
     },
     "JNJ": {
       "p": 257.76,
@@ -6309,15 +6347,15 @@
       "t": 1798135202
     },
     "JPY=X": {
-      "p": 162.099,
-      "c": 0.18,
-      "w": 0.37,
+      "p": 162.71,
+      "c": 0.56,
+      "w": 0.75,
       "v": 0,
       "av": null,
       "hi": 163.979,
       "lo": 152.278,
       "cur": "JPY",
-      "t": 1798426026
+      "t": 1798456389
     },
     "KMI": {
       "p": 34.06,
@@ -6331,15 +6369,15 @@
       "t": 1798135202
     },
     "KRW=X": {
-      "p": 1334.08,
-      "c": 0.1,
-      "w": -0.35,
+      "p": 1339.22,
+      "c": 0.48,
+      "w": 0.03,
       "v": 0,
       "av": null,
       "hi": 1587.7,
       "lo": 1308.56,
       "cur": "KRW",
-      "t": 1798426026
+      "t": 1798456382
     },
     "LIN": {
       "p": 508.25,
@@ -6364,15 +6402,15 @@
       "t": 1798135244
     },
     "LONN.SW": {
-      "p": 715.0,
-      "c": 0.96,
-      "w": 1.74,
-      "v": 82105,
-      "av": 141128,
+      "p": 720.6,
+      "c": 0.78,
+      "w": 2.59,
+      "v": 16498,
+      "av": 138991,
       "hi": 722.4,
       "lo": 454.6,
       "cur": "CHF",
-      "t": 1798043504
+      "t": 1798455465
     },
     "MA": {
       "p": 685.49,
@@ -6386,26 +6424,26 @@
       "t": 1798135202
     },
     "MBG.DE": {
-      "p": 39.78,
-      "c": 1.96,
-      "w": 8.66,
-      "v": 2448600,
-      "av": 2948872,
+      "p": 39.475,
+      "c": -0.77,
+      "w": 8.4,
+      "v": 480473,
+      "av": 2900490,
       "hi": 62.34,
       "lo": 35.915,
       "cur": "EUR",
-      "t": 1798043711
+      "t": 1798455485
     },
     "MC.PA": {
-      "p": 373.2,
-      "c": 0.24,
-      "w": 2.82,
-      "v": 129851,
-      "av": 593838,
+      "p": 374.6,
+      "c": 0.38,
+      "w": 1.78,
+      "v": 54718,
+      "av": 591846,
       "hi": 654.3,
       "lo": 357.15,
       "cur": "EUR",
-      "t": 1798117353
+      "t": 1798455478
     },
     "META": {
       "p": 736.89,
@@ -6496,15 +6534,15 @@
       "t": 1798135201
     },
     "MUV2.DE": {
-      "p": 595.8,
-      "c": 0.98,
-      "w": 4.27,
-      "v": 184450,
-      "av": 255304,
+      "p": 597.4,
+      "c": 0.27,
+      "w": 5.07,
+      "v": 21699,
+      "av": 260860,
       "hi": 602.8,
       "lo": 437.4,
       "cur": "EUR",
-      "t": 1798043723
+      "t": 1798455437
     },
     "NEM": {
       "p": 108.69,
@@ -6518,48 +6556,48 @@
       "t": 1798135202
     },
     "NESN.SW": {
-      "p": 86.81,
-      "c": 1.05,
-      "w": 0.54,
-      "v": 1989259,
-      "av": 3357036,
+      "p": 87.13,
+      "c": 0.37,
+      "w": 3.11,
+      "v": 459476,
+      "av": 3352165,
       "hi": 89.0,
       "lo": 70.29,
       "cur": "CHF",
-      "t": 1798043504
+      "t": 1798455484
     },
     "NOKIA.HE": {
-      "p": 7.746,
-      "c": 1.76,
-      "w": 9.69,
-      "v": 5262774,
-      "av": 13290624,
+      "p": 7.67,
+      "c": -0.98,
+      "w": 1.24,
+      "v": 962147,
+      "av": 13161321,
       "hi": 14.995,
       "lo": 5.122,
       "cur": "EUR",
-      "t": 1798043373
+      "t": 1798456369
     },
     "NOVN.SW": {
-      "p": 130.76,
-      "c": 0.9,
-      "w": 0.79,
-      "v": 1587911,
-      "av": 3172882,
+      "p": 131.62,
+      "c": 0.66,
+      "w": 1.78,
+      "v": 391039,
+      "av": 3261881,
       "hi": 137.0,
       "lo": 107.68,
       "cur": "CHF",
-      "t": 1798043504
+      "t": 1798455453
     },
     "NOVO-B.CO": {
-      "p": 273.95,
-      "c": 0.18,
-      "w": -1.46,
-      "v": 3560467,
-      "av": 5225057,
+      "p": 279.4,
+      "c": 1.99,
+      "w": 0.07,
+      "v": 1249716,
+      "av": 5476395,
       "hi": 409.95,
       "lo": 224.25,
       "cur": "DKK",
-      "t": 1798041577
+      "t": 1798456382
     },
     "NUE": {
       "p": 275.76,
@@ -6595,15 +6633,15 @@
       "t": 1798135202
     },
     "OR.PA": {
-      "p": 456.0,
-      "c": 0.5,
-      "w": 1.97,
-      "v": 34535,
-      "av": 354670,
+      "p": 455.25,
+      "c": -0.16,
+      "w": 0.8,
+      "v": 14027,
+      "av": 347915,
       "hi": 469.55,
       "lo": 338.85,
       "cur": "EUR",
-      "t": 1798117217
+      "t": 1798455446
     },
     "ORCL": {
       "p": 120.04,
@@ -6639,15 +6677,15 @@
       "t": 1798135295
     },
     "PRX.AS": {
-      "p": 34.63,
-      "c": 0.57,
-      "w": 7.26,
-      "v": 654014,
-      "av": 4162457,
+      "p": 34.18,
+      "c": -1.3,
+      "w": 4.73,
+      "v": 331072,
+      "av": 3962979,
       "hi": 56.18,
       "lo": 29.045,
       "cur": "EUR",
-      "t": 1798117212
+      "t": 1798455464
     },
     "PSX": {
       "p": 252.81,
@@ -6661,15 +6699,15 @@
       "t": 1798135202
     },
     "RACE.MI": {
-      "p": 385.35,
-      "c": 0.38,
-      "w": 6.17,
-      "v": 258067,
-      "av": 450803,
+      "p": 385.6,
+      "c": 0.07,
+      "w": 6.12,
+      "v": 37031,
+      "av": 457495,
       "hi": 390.7,
       "lo": 269.0,
       "cur": "EUR",
-      "t": 1798043924
+      "t": 1798455400
     },
     "RIO.L": {
       "p": 6072.0,
@@ -6683,48 +6721,48 @@
       "t": 1798115795
     },
     "RMS.PA": {
-      "p": 1207.0,
-      "c": 1.13,
-      "w": 3.69,
-      "v": 17595,
-      "av": 94567,
+      "p": 1211.5,
+      "c": 0.37,
+      "w": 3.37,
+      "v": 10811,
+      "av": 94530,
       "hi": 2300.0,
       "lo": 1154.5,
       "cur": "EUR",
-      "t": 1798117229
+      "t": 1798455461
     },
     "SAN.MC": {
-      "p": 10.74,
-      "c": 1.0,
-      "w": 5.6,
-      "v": 0,
-      "av": 24461939,
+      "p": 10.696,
+      "c": -0.41,
+      "w": 4.33,
+      "v": 2365588,
+      "av": 23530183,
       "hi": 13.12,
-      "lo": 0.0,
+      "lo": 8.938,
       "cur": "EUR",
-      "t": 1798117438
+      "t": 1798455487
     },
     "SAN.PA": {
-      "p": 100.8,
-      "c": 0.14,
-      "w": 4.52,
-      "v": 364998,
-      "av": 2729277,
+      "p": 101.2,
+      "c": 0.4,
+      "w": 4.42,
+      "v": 181447,
+      "av": 2513630,
       "hi": 102.36,
       "lo": 69.75,
       "cur": "EUR",
-      "t": 1798117448
+      "t": 1798455482
     },
     "SAP.DE": {
-      "p": 189.72,
-      "c": 1.2,
-      "w": 5.94,
-      "v": 1562353,
-      "av": 2358779,
+      "p": 190.66,
+      "c": 0.49,
+      "w": 3.99,
+      "v": 173325,
+      "av": 2403186,
       "hi": 219.65,
       "lo": 127.5,
       "cur": "EUR",
-      "t": 1798043729
+      "t": 1798455427
     },
     "SCCO": {
       "p": 142.69,
@@ -6761,14 +6799,14 @@
     },
     "SIE.DE": {
       "p": 263.55,
-      "c": 1.48,
-      "w": 7.33,
-      "v": 899170,
-      "av": 1023868,
+      "c": 0.0,
+      "w": 3.49,
+      "v": 100426,
+      "av": 1055126,
       "hi": 291.7,
       "lo": 198.0,
       "cur": "EUR",
-      "t": 1798043809
+      "t": 1798455461
     },
     "SLB": {
       "p": 47.03,
@@ -6782,70 +6820,70 @@
       "t": 1798135202
     },
     "STMPA.PA": {
-      "p": 42.475,
-      "c": 1.32,
-      "w": -0.86,
-      "v": 313653,
-      "av": 2420949,
+      "p": 41.875,
+      "c": -1.41,
+      "w": -3.51,
+      "v": 274023,
+      "av": 2334391,
       "hi": 70.85,
       "lo": 22.035,
       "cur": "EUR",
-      "t": 1798117217
+      "t": 1798455452
     },
     "SU.PA": {
-      "p": 235.85,
-      "c": 0.0,
-      "w": 2.7,
-      "v": 212903,
-      "av": 1089371,
+      "p": 235.9,
+      "c": 0.02,
+      "w": 2.21,
+      "v": 51960,
+      "av": 1050806,
       "hi": 312.3,
       "lo": 215.5,
       "cur": "EUR",
-      "t": 1798117203
+      "t": 1798455486
     },
     "TTE.PA": {
-      "p": 78.89,
-      "c": -0.18,
-      "w": 4.75,
-      "v": 543944,
-      "av": 3617757,
+      "p": 79.63,
+      "c": 0.94,
+      "w": 4.0,
+      "v": 422676,
+      "av": 3625522,
       "hi": 85.94,
       "lo": 53.29,
       "cur": "EUR",
-      "t": 1798117215
+      "t": 1798455474
     },
     "TWD=X": {
-      "p": 33.045,
-      "c": 0.19,
-      "w": -0.16,
+      "p": 33.056,
+      "c": 0.22,
+      "w": -0.13,
       "v": 0,
       "av": null,
       "hi": 33.299,
       "lo": 31.1187,
       "cur": "TWD",
-      "t": 1798426027
+      "t": 1798456389
     },
     "UBSG.SW": {
-      "p": 37.8,
-      "c": 0.75,
-      "w": 4.91,
-      "v": 4163958,
-      "av": 5878208,
+      "p": 38.07,
+      "c": 0.71,
+      "w": 2.67,
+      "v": 610186,
+      "av": 5938014,
       "hi": 45.04,
       "lo": 28.25,
       "cur": "CHF",
-      "t": 1798043504
+      "t": 1798455397
     },
     "UCG.MI": {
-      "p": 81.77,
-      "c": 1.64,
-      "w": 7.61,
-      "v": 3183071,
-      "av": 6424649,
+      "p": 82.01,
+      "c": 0.29,
+      "w": 4.78,
+      "v": 576218,
+      "av": 6374863,
       "hi": 86.42,
       "lo": 57.36,
       "cur": "EUR",
-      "t": 1798043833
+      "t": 1798455439
     },
     "ULVR.L": {
       "p": 5111.0,
@@ -6925,15 +6963,15 @@
       "t": 1798135360
     },
     "ZURN.SW": {
-      "p": 694.6,
-      "c": 1.43,
-      "w": 5.18,
-      "v": 208069,
-      "av": 307146,
-      "hi": 697.8,
+      "p": 698.0,
+      "c": 0.49,
+      "w": 5.03,
+      "v": 33315,
+      "av": 307588,
+      "hi": 699.0,
       "lo": 521.0,
       "cur": "CHF",
-      "t": 1798043504
+      "t": 1798455489
     },
     "^DJI": {
       "p": 50539.15,
@@ -6947,15 +6985,15 @@
       "t": 1798138251
     },
     "^FCHI": {
-      "p": 8382.2,
-      "c": 0.32,
-      "w": 3.81,
+      "p": 8392.28,
+      "c": 0.12,
+      "w": 2.92,
       "v": 0,
-      "av": 70419040,
+      "av": 72640822,
       "hi": 8755.03,
-      "lo": 0.0,
+      "lo": 7505.27,
       "cur": "EUR",
-      "t": 1798131902
+      "t": 1798455480
     },
     "^FTSE": {
       "p": 10938.0,
@@ -6969,15 +7007,15 @@
       "t": 1798129681
     },
     "^GDAXI": {
-      "p": 26305.62,
-      "c": 1.41,
-      "w": 5.97,
+      "p": 26335.14,
+      "c": 0.11,
+      "w": 4.61,
       "v": 0,
-      "av": 60876585,
+      "av": 62430800,
       "hi": 27001.67,
       "lo": 21863.81,
       "cur": "EUR",
-      "t": 1798045200
+      "t": 1798455490
     },
     "^GSPC": {
       "p": 7430.93,
@@ -6991,15 +7029,15 @@
       "t": 1798137666
     },
     "^HSI": {
-      "p": 22505.67,
-      "c": -0.84,
-      "w": 2.27,
+      "p": 22383.55,
+      "c": -1.38,
+      "w": 1.71,
       "v": 0,
       "av": 2878261111,
       "hi": 28056.1,
       "lo": 21714.37,
       "cur": "HKD",
-      "t": 1798425126
+      "t": 1798445308
     },
     "^IXIC": {
       "p": 25187.15,
@@ -7013,37 +7051,37 @@
       "t": 1798139759
     },
     "^KS11": {
-      "p": 5191.3,
-      "c": -1.05,
-      "w": 0.79,
-      "v": 82154,
+      "p": 5139.09,
+      "c": -2.05,
+      "w": -0.22,
+      "v": 175205,
       "av": 225479,
       "hi": 9385.59,
       "lo": 4146.48,
       "cur": "KRW",
-      "t": 1798424820
+      "t": 1798439530
     },
     "^N225": {
-      "p": 60009.59,
-      "c": -0.39,
-      "w": -2.33,
+      "p": 59947.27,
+      "c": -0.49,
+      "w": -2.43,
       "v": 0,
       "av": 187826316,
       "hi": 72831.73,
       "lo": 50198.97,
       "cur": "JPY",
-      "t": 1798425001
+      "t": 1798440303
     },
     "^STOXX": {
-      "p": 658.61,
-      "c": 1.24,
-      "w": 3.47,
+      "p": 659.15,
+      "c": 0.08,
+      "w": 3.55,
       "v": 0,
-      "av": 175584575,
+      "av": 180958959,
       "hi": 666.58,
-      "lo": 0.0,
+      "lo": 559.05,
       "cur": "EUR",
-      "t": 1798131600
+      "t": 1798455480
     },
     "^TNX": {
       "p": 5.028,
@@ -7057,27 +7095,27 @@
       "t": 1798142394
     },
     "^TWII": {
-      "p": 37891.01,
-      "c": -0.39,
-      "w": -1.42,
+      "p": 37870.34,
+      "c": -0.45,
+      "w": -1.48,
       "v": 0,
       "av": 3850106,
       "hi": 49968.92,
       "lo": 28553.64,
       "cur": "TWD",
-      "t": 1798424825
+      "t": 1798435995
     },
     "RO.SW": {
-      "p": 418.6,
-      "c": 0.82,
-      "w": 4.39,
-      "v": 20226,
-      "av": 38172,
+      "p": 421.0,
+      "c": 0.57,
+      "w": 3.59,
+      "v": 2790,
+      "av": 39601,
       "hi": 427.6,
       "lo": 301.2,
       "cur": "CHF",
-      "t": 1798043504
+      "t": 1798455049
     }
   },
-  "pricesUpdated": "2026-12-28 10:47（台北時間）"
+  "pricesUpdated": "2026-12-28 19:13（台北時間）"
 }
