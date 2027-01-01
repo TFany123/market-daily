@@ -71,7 +71,7 @@
       "region": "中國",
       "name": "上證綜指",
       "value": 3610.97,
-      "chg": 0.76,
+      "chg": 0.77,
       "note": "",
       "src": "https://edgeconsultancykw.com/asia-market-wrap-18-december-2026/",
       "sym": "000001.SS"
@@ -181,11 +181,11 @@
     },
     {
       "pair": "美元 / 日圓",
-      "value": 162.864,
+      "value": 162.55,
       "note": "盤中報價；日銀升息後日圓仍弱",
       "src": "https://edgeconsultancykw.com/asia-market-wrap-18-december-2026/",
       "sym": "JPY=X",
-      "chg": 0.07
+      "chg": -0.12
     },
     {
       "pair": "美元 / 韓元",
@@ -377,42 +377,308 @@
     {
       "tag": "自由財經",
       "group": "台灣",
-      "title": "台積電注意！「這大廠」鬆口不排除自建晶圓廠",
-      "body": "〔財經頻道／綜合報導〕美國國際貿易署（ITA）資料，台灣占全球最先進晶片製造逾90%，而外媒報導，OpenAI硬體副總裁Richard Ho日前受訪表示，隨著人工智慧（AI）設計晶片與優化資料中...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5689644",
-      "time": "01/01 11:37"
+      "title": "多聽鳥叫比加薪更開心？住家多14種鳥 幸福感竟不輸收入增10％",
+      "body": "〔財經頻道／綜合報導〕德國一項涵蓋歐洲26國、約2.6萬人的研究發現，居住環境中的鳥類物種越豐富，人們的生活滿意度就越高。住家周遭若多出14種鳥類，幸福感至少相當於家庭收入增加10％。另一項研究...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5689951",
+      "time": "01/01 20:27"
+    },
+    {
+      "tag": "MarketWatch",
+      "group": "美國",
+      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "body": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+      "src": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+      "time": "01/01 20:16",
+      "title_zh": "我的財務顧問的目標是在我 60 多歲時實現兩位數的回報。我該懷疑嗎？",
+      "body_zh": "“他根據客戶投資組合的規模收取 0.75% 到 1% 的費用。”"
+    },
+    {
+      "tag": "MarketWatch",
+      "group": "美國",
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "body": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "src": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "time": "01/01 20:15",
+      "title_zh": "今年最受歡迎的金錢主義信件來自一位 70 多歲的沃爾瑪員工",
+      "body_zh": "其他受歡迎的信件涉及社會安全的未來以及關於 8,000 美元意大利旅行的婚姻糾紛。"
     },
     {
       "tag": "自由財經",
       "group": "台灣",
-      "title": "美國卡中國晶片、美光也可能受傷？分析師示警「這件事」",
-      "body": "〔財經頻道／綜合報導〕美國收緊先進晶片出口管制，市場開始關注中國需求減少可能對記憶體產業造成的影響。外媒報導，Wedbush分析師布萊森（Matt Bryson）警告，如果美國買家無法彌補流失的...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5689512",
-      "time": "01/01 11:35"
+      "title": "Plaud AI文字轉錄被駭 AWS雲儲空間遭未授權存取",
+      "body": "AI（人工智慧）錄音裝置業者Plaud爆發資安事件，服務所使用的AWS（亞馬遜雲端運算服務）雲端儲存空間，部分遭未經授權存取，涉及部分客戶的錄音、逐字稿及AI摘要，已有台...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5689955",
+      "time": "01/01 19:58"
+    },
+    {
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "川普海湖俱樂部跨年冠蓋雲集 韓媒：台灣金寶董事長出席",
+      "body": "（中央社邁阿密1日綜合外電報導）美國總統川普（Donald Trump）私人宅邸海湖俱樂部（Mar-a-Lago）跨年慶祝活動連續舉辦多年，昨晚的派對冠蓋雲集，韓國媒體指出，台灣金寶電子董事長許介立也參與盛宴。",
+      "src": "https://www.cna.com.tw/news/aopl/202701010203.aspx",
+      "time": "01/01 19:30"
+    },
+    {
+      "tag": "MarketWatch",
+      "group": "美國",
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "body": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+      "src": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "time": "01/01 19:30",
+      "title_zh": "退休人員擔心他們的 401(k) 計劃會耗盡。那麼為什麼我們其他人會將我們的薪水視為無限呢？",
+      "body_zh": "「靠一大筆錢過活比懷疑自己是否能賺到那筆錢要容易得多。」"
     },
     {
       "tag": "自由財經",
       "group": "台灣",
-      "title": "孫子回家過年變惡夢！75歲阿嬤累到崩潰 揭最怕「這件事」",
-      "body": "〔財經頻道／綜合報導〕「我很高興見到他們，但是……說實話，真是累壞了。」日本1名75歲母親佐伯良子（化名）趁新年假期迎接兒子和3名孫子女返家，原本期待一家團聚，沒想到短短幾天，卻讓她身心俱疲。不...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5689610",
-      "time": "01/01 11:09"
+      "title": "快上車？外媒看好3檔AI股 美光潛在漲幅89％超驚人",
+      "body": "〔財經頻道／綜合報導〕AI晶片股歷經大幅修正，2027年是否迎來反攻機會？美媒《The Motley Fool》點名看好美光、輝達及超微（AMD）3檔AI股，報導引用的華爾街分析師共識目標價，以...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5689938",
+      "time": "01/01 19:12"
+    },
+    {
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "開雲執行長言論趕跑Gucci富裕熟客及一般買家 精品業更艱困",
+      "body": "（中央社羅馬1日綜合外電報導）義大利時尚精品品牌Gucci母公司執行長近日爆出在內部會議稱會花大錢買精品的人是瘋子，引發一些財力雄厚的忠實客戶反彈，也恐怕令精品品牌對一般消費者的吸引力更降低。",
+      "src": "https://www.cna.com.tw/news/aopl/202701010197.aspx",
+      "time": "01/01 18:54"
+    },
+    {
+      "tag": "CNBC",
+      "group": "美國",
+      "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
+      "body": "A broader push abroad by Chinese automakers is intensifying competition in international markets, while rising trade barriers threaten a key source of growth.",
+      "src": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
+      "time": "01/01 18:53",
+      "title_zh": "隨著競爭加劇，中國比亞迪的銷售成長創下六年來新低",
+      "body_zh": "中國汽車製造商在海外的更廣泛拓展加劇了國際市場的競爭，而貿易壁壘的增加則威脅到一個關鍵的成長來源。"
     },
     {
       "tag": "自由財經",
       "group": "台灣",
-      "title": "全球500大富豪財富連4年成長！馬斯克是最大贏家 黃仁勳身價跌400億美元",
-      "body": "〔財經頻道／綜合報導〕2026年，全球500大富豪總資產增加了6170億美元（約新台幣20.46兆元），雖然這一數字和2025年創紀錄的2兆美元（約新台幣66.35兆元）以上成長相比相形見絀，但...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5689516",
-      "time": "01/01 11:04"
+      "title": "中國晶片自主之路卡關 2大致命瓶頸短期無解",
+      "body": "〔財經頻道／綜合報導〕隨著美國持續收緊晶片出口管制，中國半導體自主化進程在2027年迎來關鍵階段。港媒披露，儘管國產替代帶動中國本土晶片訂單增加，但先進晶圓代工產能不足及高頻寬記憶體（HBM）短...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5689926",
+      "time": "01/01 18:46"
+    },
+    {
+      "tag": "BBC Business",
+      "group": "國際",
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "body": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+      "src": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "time": "01/01 18:43",
+      "title_zh": "由於價格上限上漲 26%，數百萬人的能源帳單金額增加。",
+      "body_zh": "隨著天氣轉冷，瓦斯和電費上漲，但有 2,000 萬戶家庭將獲得 100 英鎊的補助。"
+    },
+    {
+      "tag": "華爾街日報市場",
+      "group": "美國",
+      "title": "Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO",
+      "body": "Once coveted for its celebrity-like status, the top job at many regional and community banks is losing candidates to more glamorous areas of finance.",
+      "src": "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_markets_main",
+      "time": "01/01 18:30",
+      "title_zh": "美國各地的在地銀行正苦於尋找下一任執行長",
+      "body_zh": "許多區域銀行與社區銀行的最高職位曾因其明星般的地位而備受青睞，但現在卻正逐漸失去人才，這些人才紛紛轉向更具吸引力的金融領域。"
+    },
+    {
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "跨年夜全台行動上網流量倍增 追劇影音觀看時長增長",
+      "body": "（中央社記者張建中台北1日電）2027年來臨，民眾紛紛發送祝福訊息予親朋好友，電信業者今天表示，跨年夜全台行動上網流量較平日倍數增長，且跨年帶動追劇熱，影音內容觀看時長也較去年同期增長。",
+      "src": "https://www.cna.com.tw/news/ahel/202701010193.aspx",
+      "time": "01/01 18:29"
+    },
+    {
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "總統指示遷移水庫光電 經部：正研議移至更合適場域",
+      "body": "（中央社記者曾筠庭台北1日電）總統賴清德今天表示，已指示行政院應研究將水庫上的光電板移到滯洪池或適合的地方，讓民眾安心。經濟部表示，光電長期成為特定炒作與假訊息標靶，即便政府已公開歷年檢測數據並呼籲理性討論，沒有科學證據的不實抹黑仍大量流傳，徒增民眾憂心，經濟部正著手研議將水庫型光電板移至更合適場域。",
+      "src": "https://www.cna.com.tw/news/afe/202701010192.aspx",
+      "time": "01/01 18:26"
     },
     {
       "tag": "自由財經",
       "group": "台灣",
-      "title": "輝達晶片偷跑中國！台灣恐有麻煩 外媒一文全說了",
-      "body": "〔財經頻道／綜合報導〕美國持續限制中國取得輝達（NVIDIA）高階AI晶片，但先進晶片仍可能透過第三國轉運等方式流入中國。外媒指出，由於輝達AI硬體有很大一部分在台灣製造與組裝，相關轉運漏洞不僅...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5689636",
-      "time": "01/01 11:03"
+      "title": "不妙？中國比亞迪驚爆震撼彈 27年老臣被抓了",
+      "body": "〔財經頻道／綜合報導〕中國電動車巨頭比亞迪在2026年最後一天驚爆震撼彈！旗下香港上市子公司比亞迪電子12月31日發布公告，證實執行董事江向榮遭中國警方刑事拘留，董事會已立即暫停其所有行政及執行...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5689911",
+      "time": "01/01 18:21"
+    },
+    {
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "馬政府仿日推水庫光電今屢遭炒作！賴總統指示遷移、經部研議中",
+      "body": "總統賴清德元旦談話提及水庫光電淪為政治攻防，且影響選舉，並指示行政院將水庫光電移到滯洪池等適合的地方。經濟部今（1日）也回應，台灣自馬政府時期效仿日本、新加坡等國推動水面...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5689910",
+      "time": "01/01 18:15"
+    },
+    {
+      "tag": "紐約時報商業",
+      "group": "美國",
+      "title": "Trump’s Ban on Payments to Somalia May Backfire",
+      "body": "Squelching legal channels only drives money transfers underground, potentially strengthening terrorist groups rather than weakening them, aid experts say.",
+      "src": "https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html",
+      "time": "01/01 18:02",
+      "title_zh": "川普禁止向索馬利亞匯款的禁令可能會適得其反",
+      "body_zh": "援助專家表示，封鎖合法管道只會導致資金轉移轉入地下，這可能會壯大恐怖組織的勢力，而非削弱其力量。"
+    },
+    {
+      "tag": "紐約時報商業",
+      "group": "美國",
+      "title": "Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.",
+      "body": "Superhero sequels, breakout originals and demand for premium screenings lifted North American ticket sales 20 percent in 2026, to $10.6 billion.",
+      "src": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
+      "time": "01/01 18:01",
+      "title_zh": "電影票銷售額創 7 年新高。但慶祝的時光可能很短暫。",
+      "body_zh": "超級英雄續集、大受歡迎的原創電影以及對頂級放映的需求，在 2026 年將北美票房收入推高了 20%，達到 106 億美元。"
+    },
+    {
+      "tag": "紐約時報商業",
+      "group": "美國",
+      "title": "The Coming Collision Between Congress’s Wish List and Social Security",
+      "body": "Incoming Democrats have lots of ambitious ideas for expanding health care. Enacting them will be tough without squeezing the elderly.",
+      "src": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
+      "time": "01/01 18:00",
+      "title_zh": "國會的願望清單與社會保障之間的衝突即將發生",
+      "body_zh": "即將上任的民主黨人對擴大醫療保健有許多雄心勃勃的構想。若不犧牲老年人的利益，要實施這些計畫將會很困難。"
+    },
+    {
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "全球富裕排行榜曝光！台灣大贏日韓 日網友嘆：日本已非亞洲富國代表",
+      "body": "〔財經頻道／綜合報導〕全球富裕版圖引發關注！社群平台X近日流傳一張根據國際貨幣基金（IMF）2026年預估數據製作的全球富裕排行榜，以購買力平價（PPP）計算人均GDP，台灣以10萬3743美元...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5689846",
+      "time": "01/01 17:44"
+    },
+    {
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "不愛去中國了？越南赴中旅遊要道客流量雪崩9成 背後原因很現實",
+      "body": "〔財經頻道／綜合報導〕中國對越南遊客的吸引力似乎正在減弱。越南老街國際口岸1月1日上午僅錄得約300人次出境前往中國，主要為參加雲南旅遊團的遊客，相較先前連假高峰日逾3000人次，僅剩約十分之一...…",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5689865",
+      "time": "01/01 17:21"
+    },
+    {
+      "tag": "Yahoo股市",
+      "group": "台灣",
+      "title": "0056抱7年股息領逾2.1萬「已超過本金」！網曝持有56張喊：0成本",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPYUZRSlVmbERNNnFEck5QTHdoMWhzY0xwc256NGVMdWVFbFlCOFZIZW93MzlvaEo5RWdBTzE4d3BUd3lWNE5zUk1oZXNxTWhoQ2poNW8wVVI0WUhMUGwxQTNZczhFWVYzV3ozSVZGNEpYSGxDclRSOGV6TGF3UGlEdDNCenhJX2cxelpMNUhkdjZ2M1dxSlFKMXprb2E1a1RkRG5UdGVvX1ZqUXIxRGdpVVFua2JzMHpmV1FnUTlaQzlDdXd2SHVZMkFaTWN0akdEVUhaV2tpMG00NENjVWVPak5yTEVHVHZUclliekpXQTl4WEd3T05ZM1FnTlJyQ0xIa3c5cVk2RWNCSl9BcjZQSEt3XzlneEdvVnlWdWZzUEt3UlR6TmhlejF5Mjd1a19mSjNMMDJOS3JVUTdtcTNrbWdiZHUwMWpkNDJKMUZlY0Fzc3p3WUlLcElzQmd5dw?oc=5",
+      "time": "01/01 17:20"
+    },
+    {
+      "tag": "Yahoo股市",
+      "group": "台灣",
+      "title": "2026台股每戶帳面賺222萬？葉育碩從高點試算揭驚人數據：全民大賺變全民套牢",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMizwNBVV95cUxNal91M0xvZGRueXVXd0pTaURWMzNMSmlRempZYjViVWk4OUdrdmpiWDN5VzVWQ1hfMFh0azZqT1VIQ1NhcU8zUWlMTGNyWHJCVGFKaUhqNGoxSGVsNlo5NTZVaUZ4QWNlbUd3cGc1UU5NaFlxRmhDZnJzMjJRd3pHNUNfVUJUcHpMTTJqNGpjTkg4a2dqQ01Ha0Jyd2FFUGgtcFJmMUo0akkwMVM3a2Z3RFhQNWJoNlhLb2M3SUp5Xy1ybUhQN2RQQ05KN0tXV2xGWjFGSnlkSHlVaVlTQmtEVnJWcFl1a0YtS0xsM3k0TTlibENJRDJJSFNUQWxsM2tpc3NLOVg0d3FHNlhSeTlQYmNtVXB2TWpKdWZNWXZYd09hVFBLeWJtUzl0eE1JY1JrUUs0Wmx5UlQzRHhnREJRXzRDX0hWLWR3T0c3N0lKU0ZhbGJLWExXT25kTVFOWHJrR2tFYy1IZG5BMG5faWdEZkN3X1VSeXdtNnBlU21FSjBvOS0zd2Y4d3FoRnR0cllKNWNIR1FfVmZzdHpYM0lfX3JMV095bmtKNVk2b05wLThBNFVrNlpSaXZSV0VSdjQ2WWI5YWg0c3hwVUNuNHVv?oc=5",
+      "time": "01/01 17:05"
+    },
+    {
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "探針卡廠Technoprobe入股景美科技 取10%股權",
+      "body": "（中央社記者鍾榮峰台北1日電）半導體測試介面結構件供應商景美科技今天宣布，與全球探針卡廠義大利特諾本（Technoprobe）簽署投資協議，Technoprobe將以每股新台幣253元，透過私募認購景美科技新發行普通股308.8萬股，總金額約新台幣7.81億元。",
+      "src": "https://www.cna.com.tw/news/afe/202701010160.aspx",
+      "time": "01/01 16:33"
+    },
+    {
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "中油1月桶裝瓦斯價格不調整 去年累計吸收逾184億元",
+      "body": "（中央社記者曾筠庭台北1日電）台灣中油公司今天宣布，自明天凌晨零時起，1月液化石油氣（桶裝瓦斯）、工業用丙烷、丁烷、混合丙丁烷及車用液化石油氣價格皆不調整，價差由中油自行吸收。中油115年液化石油氣產品累計吸收金額預估逾新台幣184億元。",
+      "src": "https://www.cna.com.tw/news/ahel/202701010158.aspx",
+      "time": "01/01 16:25"
+    },
+    {
+      "tag": "CNBC",
+      "group": "美國",
+      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+      "body": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+      "src": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+      "time": "01/01 16:05",
+      "title_zh": "伊朗戰爭會在 2027 年結束嗎？專家為何認為僵局將持續下去",
+      "body_zh": "6 月的協議破局。美國與伊朗在制裁和海上封鎖問題上存在分歧，分析師對 2027 年停火前景的看法也各不相同。"
+    },
+    {
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "金融時報：2027不至爆AI失業潮 估值修正方為隱憂",
+      "body": "（中央社倫敦31日綜合外電報導）英國「金融時報」最新的年度經濟學家訪查顯示，多數經濟學家認為全球主要經濟體2027年能抵禦AI帶來的衝擊，不至出現大規模失業潮，AI相關投資與資產價格的修正才是隱憂。",
+      "src": "https://www.cna.com.tw/news/aopl/202701010148.aspx",
+      "time": "01/01 15:34"
+    },
+    {
+      "tag": "Yahoo股市",
+      "group": "台灣",
+      "title": "渣打銀行最新公告！資產不到50萬不用繳錢了 3大理財客群仍列收費名單",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMivgNBVV95cUxPdDBhSEYtQm42VEYyRVduY04zUDExZ0V1eUZGOW9OTFFjeUtyLWd0WGVDbHNHdG5VQnpKVTdYdTJmR2lNM0dqeGhpTnkyd2lJSTZDVUpTMFhocWZtbEZxN3FQdDdvNEhaVENrVXYzMnFQeTdaVmdQZDFrbFlHTDdMS0FNMDRpTG53Wm9DcEF6c0h6d0ZVUEtjYlM2OEljaFpjSlF0NktxeVNhS0xvbXVmR0djbGRnbHVmNWQ0LWJPMkhFRW9DQ2pGZDFBd3RzdGNsQ25ZNmhkbklidnB0eXJ3S2dHN0ZQeTdOUTJkZzFROTlYSkRRZGMyUk04OE1YRms4anpWOWlDTURfdk1seE5QQ2E1RWx0Zi1vd3ROQXVvakdRM1pRZ1NZSi16SnZERlR6WjJ3VFAySjJ0ZzhObThyMjdONHVnWlpTdFRITUlTUWdRci0ySmZQbzJrV2Y1ZlI5MlpoSnBPcjYtNVNsZ0U4OVNiM0JCYTBVcTQtYjh3b3hreVdOQ3B0MDBZZ3RUZHBJbTJWYzVKalJSZ0lZN0J2VGtMdEtBVi02Q05ESk1qVmoyQ1pNSVVDMVN1RXVSdw?oc=5",
+      "time": "01/01 15:33"
+    },
+    {
+      "tag": "Yahoo股市",
+      "group": "台灣",
+      "title": "台股去年狂飆34%！阮慕驊點出「股民沒賺錢」3大教訓 2027年5件事必做",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNaWN5cjNXUk9XcFB2UHVoUnFXSENoYzdIaGhxaTlycjE4Z3FsWEY0Z3l3UW1CWXA1Z21lYkFKVWtrX2RRUFVLaTVnZEdnMHM4MURiNXBYTnJQOTd6dzhCSVc5TmJ2NGJhVzIzbU4wNS01V3I1TmpzWjB5dmhIQXpXMXZWU3NMczc2N0thNDhLdmlKTXFoc20yb0xaZ3N4QklqWDI3YUR1MXFPOEZ5VkNDRFBsTEtfcjhnM1NKRkx4dER1dHl6WXRYcEVvN0RjTnZSLVh4SjlGVW5ISm5YcVZhQy1tTWxxY2loYWRMTExvZl9MXzNvdE1BVC1aWWZydmw2SUZETzdTQUNza0RIWXRaRmZRSWtWVkhUV1F1Q3otX09NZ1VVak5ZMVNJNGFONXlPalRyM1RaSHZSbUtqVUw3WXR6c3B2X1A0ZndUdjROaHNQRjFQY3ZxdDktZDl6aWZObEZMZl9sYXpCTGxBbXByVVNZN3VoR1NLRWhhSFlpa0pwTnptbEd6Mmt5MA?oc=5",
+      "time": "01/01 15:12"
+    },
+    {
+      "tag": "中央社財經",
+      "group": "台灣",
+      "title": "全球主權基金縮減對美投資 轉向中國及其他亞洲市場",
+      "body": "（中央社倫敦1日綜合外電報導）一份產業報告今天顯示，全球各國主權投資基金2026年投資美國的金額大幅下滑，轉而大舉增加對中國、其他亞洲市場及人工智慧（AI）領域的投資。",
+      "src": "https://www.cna.com.tw/news/aopl/202701010141.aspx",
+      "time": "01/01 14:51"
+    },
+    {
+      "tag": "CNBC",
+      "group": "美國",
+      "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+      "body": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
+      "src": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+      "time": "01/01 13:01",
+      "title_zh": "數十年來最強的聖嬰現象將在 2027 年推高航運和食品價格",
+      "body_zh": "自 1950 年以來最強的聖嬰現象可能會在 2027 年導致運輸成本和食品價格上漲，因為惡劣天氣會影響農作物生產並使貨運路線變得複雜。"
+    },
+    {
+      "tag": "紐約時報商業",
+      "group": "美國",
+      "title": "Australia’s Economy Is Faltering and Fears of Recession Are Growing",
+      "body": "Persistent inflation, high interest rates and falling property prices are straining Australian businesses and households, with more pain expected.",
+      "src": "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html",
+      "time": "01/01 13:00",
+      "title_zh": "澳洲經濟正在走下坡，對經濟衰退的擔憂與日俱增",
+      "body_zh": "持續的通貨膨脹、高利率和房地產價格下跌正在對澳洲企業和家庭造成壓力，預計將帶來更多困境。"
+    },
+    {
+      "tag": "自由財經",
+      "group": "台灣",
+      "title": "台股2027開盤不妙？台指期夜盤重摔 網看下週走勢好兩極",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42YnpzQWZpQ2VWLW9TU2dXQU9QT1E2NkQ4a2l0TEV0UVBsTkZGNDQyc3VZcGwwRnR5OUh4OEdwWWZ5N3p6TFh4U2RSVE9sZGh4QXpSd3c5TzY5RXVjb3JB0gFkQVVfeXFMUGMxeFpJYXVBN2hVcXVGWWJSNldkREpPaXVhWmJ1UGhjelh5dzRfeWlFVC1FZlE4Q0lTeUplZm1fZjQ3aHExMm1fOVktZ0k2WEZGZGJrMWpLSGlWTW03cE1wMG8tNQ?oc=5",
+      "time": "01/01 12:50"
+    },
+    {
+      "tag": "BBC Business",
+      "group": "國際",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "body": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "src": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "time": "01/01 12:10",
+      "title_zh": "貿易戰升級，川普提高美國對加拿大汽車關稅",
+      "body_zh": "專家表示，這些稅收可能會擾亂北美汽車產業——該產業是僅次於中國的全球第二大汽車產業。"
+    },
+    {
+      "tag": "udn",
+      "group": "台灣",
+      "title": "晶片助攻出口創新高！南韓料躍居全球第四大出口國拉開與台灣差距| 全球財經| 全球",
+      "body": "",
+      "src": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43dWVlMHlTSjVNM2VDTWtjM0x1a1hfWm1zZFY4YnU0em1vOV9CRjJlSUtWZGs0RVZEVnlEQnlnOC1qbS1ONmRzSnF3aHJTeG1H?oc=5",
+      "time": "01/01 11:38"
     },
     {
       "tag": "華爾街日報國際",
@@ -435,46 +701,6 @@
       "body_zh": "此舉引發了加拿大的挑釁反應，增加了另一次破壞性的針鋒相對升級的可能性。"
     },
     {
-      "tag": "自由財經",
-      "group": "台灣",
-      "title": "急抱中國大腿！「這國」卡關台灣貿易協定 習近平背後竟另有盤算",
-      "body": "〔財經頻道／綜合報導〕美國總統川普關稅政策衝擊盟友關係，加拿大與中國關係卻快速升溫，不僅總理卡尼（Mark Carney）近期訪中，與中國國家主席習近平深化經貿合作，連已於2025年3月完成文本...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5689580",
-      "time": "01/01 10:36"
-    },
-    {
-      "tag": "中央社財經",
-      "group": "台灣",
-      "title": "台積電法說會1/14登場 聚焦營運展望與資本支出",
-      "body": "（中央社記者張建中新竹1日電）美國「現代化出口管制法案」即將於1月2日生效，美國第120屆國會也將在美東時間1月3日就任，對AI發展影響備受關注。台積電預計1月14日召開法人說明會，今年營運展望與資本支出將是投資人關注焦點，是研判產業景氣的風向球。",
-      "src": "https://www.cna.com.tw/news/afe/202701010062.aspx",
-      "time": "01/01 10:32"
-    },
-    {
-      "tag": "自由財經",
-      "group": "台灣",
-      "title": "川普封殺中國車15年！豐田、通用成大贏家？全球車廠贏家、輸家1次看",
-      "body": "〔財經頻道／綜合報導〕美國總統川普簽署為期15年的中國汽車禁令，2027年元旦正式生效，不僅中國車企難以進軍美國市場，即使透過美國合作夥伴在當地生產、銷售汽車，也將受到限制。新法上路後，全球車廠...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5689501",
-      "time": "01/01 10:12"
-    },
-    {
-      "tag": "中央社財經",
-      "group": "台灣",
-      "title": "台中精機攜手台廠攻半導體關鍵轉子 新興客戶占比近6成",
-      "body": "（中央社記者曾筠庭台北1日電）台灣工具機產業近年面臨中韓價格競爭與日本高階技術夾擊，業者加速轉型。台中精機董事長黃明和表示，公司3年前開始布局AI散熱、低軌衛星與半導體等新興領域，2026年相關客戶占比已達近6成，預期2027年整體營運有機會成長約1成；同時攜手台穩精密、日揚科技開發半導體真空幫浦關鍵轉子模組，建立自…",
-      "src": "https://www.cna.com.tw/news/afe/202701010057.aspx",
-      "time": "01/01 10:09"
-    },
-    {
-      "tag": "自由財經",
-      "group": "台灣",
-      "title": "輝達目標價多空差167％！2027年AI算力戰大洗牌 台積電握「關鍵王牌」成最大贏家",
-      "body": "〔財經頻道／綜合報導〕2027年AI算力市場戰火升溫，輝達（NVIDIA）儘管仍是AI晶片霸主，華爾街對其股價卻出現巨大分歧，分析師目標價從135美元到360美元，價差高達167%，隨著美國監管...…",
-      "src": "https://ec.ltn.com.tw/article/breakingnews/5689538",
-      "time": "01/01 09:42"
-    },
-    {
       "tag": "紐約時報商業",
       "group": "美國",
       "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
@@ -495,22 +721,6 @@
       "body_zh": "戰爭蔓延的無人區改變了戰地醫學，醫護人員使用無人機和電話遠端執行手術。"
     },
     {
-      "tag": "Yahoo股市",
-      "group": "台灣",
-      "title": "今年Q1記憶體市場恐陷「價撐量縮」！「記憶體模組廠」審慎看待DDR4、DDR5供貨八大公股仍砸約19.6億元加碼",
-      "body": "",
-      "src": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPTTk3ZFYzTGxXVW1taDVlaTJnbEVtZFlVcWhURXkwMnF6OWRzbFpON0lrRVRkaTdEU0MwNnBqNGZoRHl5MEZZX3RLVnhrT1ppeENqc204R2ZIWG9EdENDQ2p4d0lrbmhCc0dwNm0yTk5TUld2dXhwOHpfdFZYYzRheWc5cVV0Yjl5OUp4Y2RXOFJuYUtmUmVvTXJzRzNhM3NjN3h5X29pTTgwN3g5c1h3emw2ejE4UE5oTW9Wd20wbS1IWXU2SURKQjdUdzdhSTJPUF9hYUNaSVRnY1lzdlZaUllKQ2hMOFg1N05IYzFZQTFYVmdSTGZEalR4NURyREQ0R0RQRjRoeUF4NUhGVXlZSzJ0ZnJ6ckdmVG1YTWJmZGw4YzBGVUpvck9PdVo0QWhtbm5RZ2ZNVjB4azBkM2RrMkxCU3VFSGtXRk1HWGM4TzUwd3dXcFFEbU1BRUtjYjFZMHA5R19mYjJPOTFaMmJoc2VnazRQYlNab3puSlM3eE1NNlJIZWVLNkh4Qk1XRldpeUxObzZTcXFZZw?oc=5",
-      "time": "01/01 08:53"
-    },
-    {
-      "tag": "中央社財經",
-      "group": "台灣",
-      "title": "美股2026漲幅不如歐股 AI熱潮與地緣風險成市場焦點",
-      "body": "（中央社紐約31日綜合外電報導）美歐股市在2026年最後交易日表現分歧。受到人工智慧（AI）投資疑慮、貨幣緊縮政策以及中東地緣政治風險升高等拖累，美股3大指數連續4個交易日收低，全年漲幅創2022年以來最小；歐股雖然年終小跌，但泛歐指數全年累漲11.9%，第4年走揚，表現連續兩年優於美股標準普爾500指數。",
-      "src": "https://www.cna.com.tw/news/afe/202701010024.aspx",
-      "time": "01/01 08:13"
-    },
-    {
       "tag": "華爾街日報國際",
       "group": "國際",
       "title": "Before the U.S. Strike, Cuba’s Tourism Industry Was Already in Free Fall",
@@ -521,16 +731,6 @@
       "body_zh": "旅遊業是古巴人的生命線，也是政權的主要現金來源，但與 2018 年的高峰相比，旅遊業已下降了近 90%。"
     },
     {
-      "tag": "BBC Business",
-      "group": "國際",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "body": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "src": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "time": "01/01 07:49",
-      "title_zh": "貿易戰升級，川普提高美國對加拿大汽車關稅",
-      "body_zh": "專家表示，這些稅收可能會擾亂北美汽車產業——該產業是僅次於中國的全球第二大汽車產業。"
-    },
-    {
       "tag": "CNBC",
       "group": "美國",
       "title": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
@@ -539,26 +739,6 @@
       "time": "01/01 07:47",
       "title_zh": "儘管公眾強烈反對，規劃委員會還是批准了川普的華盛頓高爾夫球場項目",
       "body_zh": "除夕投票使川普的提議能夠在新民主黨國會宣誓就職之前向前推進"
-    },
-    {
-      "tag": "MarketWatch",
-      "group": "美國",
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "body": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-      "src": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "time": "01/01 07:45",
-      "title_zh": "退休人員擔心他們的 401(k) 計劃會耗盡。那麼為什麼我們其他人會將我們的薪水視為無限呢？",
-      "body_zh": "「靠一大筆錢過活比懷疑自己是否能賺到那筆錢要容易得多。」"
-    },
-    {
-      "tag": "MarketWatch",
-      "group": "美國",
-      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "body": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-      "src": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "time": "01/01 07:31",
-      "title_zh": "今年最受歡迎的金錢主義信件來自一位 70 多歲的沃爾瑪員工",
-      "body_zh": "其他受歡迎的信件涉及社會安全的未來以及關於 8,000 美元意大利旅行的婚姻糾紛。"
     },
     {
       "tag": "CNBC",
@@ -573,30 +753,12 @@
     {
       "tag": "MarketWatch",
       "group": "美國",
-      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-      "body": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
-      "src": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-      "time": "01/01 07:15",
-      "title_zh": "我的財務顧問的目標是在我 60 多歲時實現兩位數的回報。我該懷疑嗎？",
-      "body_zh": "“他根據客戶投資組合的規模收取 0.75% 到 1% 的費用。”"
-    },
-    {
-      "tag": "MarketWatch",
-      "group": "美國",
       "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
       "body": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how …",
       "src": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
       "time": "01/01 07:07",
       "title_zh": "與同業相比，您的財務狀況如何？我們最常閱讀的金錢故事回答了這個問題，並在 2027 年回答了另外九個值得問的問題。",
       "body_zh": "MarketWatch 今年十大個人理財故事中有四個與購買、出售或擁有房屋有關。最受欢迎的内容为读者提供了一种了解如何……的方法。"
-    },
-    {
-      "tag": "中央社財經",
-      "group": "台灣",
-      "title": "白宮：對加拿大汽車及零組件關稅將提高至35%",
-      "body": "（中央社華盛頓31日綜合外電報導）白宮今天表示，將對進口至美國的加拿大汽車及汽車零組件加徵關稅，稅率從目前的25%調高至35%，象徵美國總統川普對北方鄰國的施壓再度升級。",
-      "src": "https://www.cna.com.tw/news/aopl/202701010019.aspx",
-      "time": "01/01 06:38"
     },
     {
       "tag": "華爾街日報國際",
@@ -635,30 +797,6 @@
       "body": "",
       "src": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YMy1zRjVuX2tJZjdSb0ZRcE5udXRuWjgzWjN6c1JjS1BNR3JadW1jak43aWpHOTVfU0xpOXhUT1luLTZTX0IxYk5lQzlhOVpidlZWTkxfSlROeHFtQWU40gFkQVVfeXFMT2JqemxBUmNjb3Y5Q2hnRjRRMEVXbElOdWZ4NzlsU1NWcjY4Y1RjbHFEYUhadk4xVmVTc04tQzRFSlBsbzhMc2RUVXZ6TXJDS19UbnRnSUx0MVI1NDlFN2VFZVB3Xw?oc=5",
       "time": "01/01 06:02"
-    },
-    {
-      "tag": "Yahoo新聞",
-      "group": "台灣",
-      "title": "台灣科技半世紀翻身仗 鄭崇華、黃崇仁、尹衍樑等5大咖冒險人生",
-      "body": "",
-      "src": "https://news.google.com/rss/articles/CBMikANBVV95cUxPN01HTGZYMmVlMkxkZkZ2T1d2Y1ozRUV5eXdoYUpzMGI5VXRIU0pNN29YZVVCYUVIWGR2XzdGM2pEd3d6UlI5Ung1UXpQV2tDVElubVo2SXB0Q3RkeWZObDF1MVFIMmtRNmo3eUNKbHZoS2I1RlZUOWVwbF84UHdySk9mcGVOQWhnSHozTVRpY2NqdXhET1R0UXVjNHN6eG1MalRPM2F3M2NkTTAyNTB4YktvUnZxN3p4VUhVMHZHd1gxNkpHSk1NYS05RExLSEZqX1ZtakVEamsyZ1NCMVpzNWtVaGNhajRaUl9wRlpyTGpGb2dXMEdmMGhCVzVWY0UtUFBET2pxQW9TUDYtNENLQktTWko5NFhCSUtQeWVidTFWRWw4QVRycTBaU0FYc3Z4dWlMRDYydnlqR3BzQ0VuWEhuM2xVeHJ4bTVMVC1KOUg5aFVFZjBsQnZTQUl5UUFCcHVXa3otY1dBeTJLeG82a3ZNWnc3cEozY01sUUxLUGxGNVNTeTRmYjh2N2dpTEJS?oc=5",
-      "time": "01/01 06:00"
-    },
-    {
-      "tag": "中央社財經",
-      "group": "台灣",
-      "title": "美股封關日收黑 標普500全年漲幅收斂至6%",
-      "body": "（中央社紐約31日綜合外電報導）美股主要指數今天再度收跌。華爾街股市雖在2026年最後一週連4黑，全年仍以上漲作收。標準普爾500指數全年上漲6.1%，但之前3年的漲幅均達兩位數。",
-      "src": "https://www.cna.com.tw/news/afe/202701010018.aspx",
-      "time": "01/01 05:51"
-    },
-    {
-      "tag": "中央社財經",
-      "group": "台灣",
-      "title": "美伊戰爭推升油價 全年漲幅逾40%創2021年以來最大",
-      "body": "（中央社休士頓31日綜合外電報導）美國總統川普的高階國安官員開會討論伊朗戰爭的下一步行動後，國際油價今天大漲。在此之前，葉門叛軍「青年運動」襲擊沙烏地阿拉伯，也為油價帶來上漲壓力。",
-      "src": "https://www.cna.com.tw/news/afe/202701010017.aspx",
-      "time": "01/01 05:34"
     },
     {
       "tag": "CNBC",
@@ -701,14 +839,6 @@
       "body_zh": "投資者正準備迎接新的一年的艱難開局，直到他們在幾個方面得到一些明確的訊息。"
     },
     {
-      "tag": "中時新聞網",
-      "group": "台灣",
-      "title": "2027油市恐大反轉！大陸救了全球一次 這次還會出手？",
-      "body": "",
-      "src": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZOTNWaWRaZmJMQlloQVdsc29lWXFFTlIxOW5TQTR0UU5mWlVqWGJRRTB1UThBSFZ6a3M2WGhLVmdyV3p6QmFsMl9BMjJTZFYtSmhnTjZ3UFh2R3E2a2x0ZXd6MTNlTWlKZmZIUV9B?oc=5",
-      "time": "01/01 05:00"
-    },
-    {
       "tag": "MarketWatch",
       "group": "美國",
       "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
@@ -739,22 +869,14 @@
       "body_zh": "這家晶片製造商一直受到競爭擔憂和國家安全醜聞的困擾，但英偉達最近的舉措可能足以扭轉局勢。"
     },
     {
-      "tag": "CNBC",
-      "group": "美國",
-      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-      "body": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-      "src": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-      "time": "01/01 04:07",
-      "title_zh": "川普考慮重新打擊伊朗，油價錄得五年來最大年度漲幅",
-      "body_zh": "在《紐約時報》報道唐納德·特朗普總統正在考慮對伊朗實施新的重大打擊後，布倫特原油和 WTI 原油期貨上漲。"
-    },
-    {
       "tag": "華爾街日報國際",
       "group": "國際",
       "title": "Afghanistan’s Opium Business Is Back and Spreading Beyond Its Borders",
       "body": "Despite Taliban efforts to ban poppies, farmers are spreading the crop to neighboring Iran and Pakistan.",
       "src": "https://www.wsj.com/world/middle-east/afghanistans-opium-business-is-back-and-spreading-beyond-its-borders-44edfe91?mod=rss_worldnews",
-      "time": "01/01 03:25"
+      "time": "01/01 03:25",
+      "title_zh": "阿富汗的鴉片產業捲土重來，並擴散至境外",
+      "body_zh": "儘管塔利班努力禁止罌粟，但農民仍將這種作物擴散到鄰近的伊朗和巴基斯坦。"
     },
     {
       "tag": "MarketWatch",
@@ -779,56 +901,12 @@
     {
       "tag": "CNBC",
       "group": "美國",
-      "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-      "body": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
-      "src": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
-      "time": "01/01 01:45",
-      "title_zh": "沙烏地阿拉伯軍方表示，胡塞武裝在紅海南部石油阻塞點部署了水雷",
-      "body_zh": "沙烏地阿拉伯領導的打擊胡塞武裝的聯盟發言人在一份聲明中表示，迄今為止，該聯盟已發現並排除了 26 枚水雷。"
-    },
-    {
-      "tag": "中央社財經",
-      "group": "台灣",
-      "title": "歐股收盤漲跌互見 告別2026震盪年",
-      "body": "（中央社倫敦31日綜合外電報導）歐洲主要股市今天收盤走勢不一，為大起大落的2026年畫下句點。這一年，人工智慧（AI）投資蓬勃發展，地緣政治危機接連爆發，全球利率也走高。",
-      "src": "https://www.cna.com.tw/news/afe/202701010010.aspx",
-      "time": "01/01 01:43"
-    },
-    {
-      "tag": "CNBC",
-      "group": "美國",
       "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
       "body": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
       "src": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
       "time": "01/01 01:03",
       "title_zh": "五角大廈稱，中國已演練讓美軍介入台灣衝突",
       "body_zh": "據五角大廈稱，中國在擴大打擊、封鎖或奪取台灣島嶼的選擇範圍之際，已經演練了讓美軍介入台灣衝突的方法。"
-    },
-    {
-      "tag": "CNBC",
-      "group": "美國",
-      "title": "Energy investing outlook for 2027: Four themes to watch",
-      "body": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price tar…",
-      "src": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
-      "time": "01/01 01:02",
-      "title_zh": "2027 年能源投資展望：值得關注的四大主題",
-      "body_zh": "2027 年太陽能、風能、核能和電池儲存股能否吸引買家回歸？股票螢幕顯示所選股票低於分析師中位數價格目標的程度..."
-    },
-    {
-      "tag": "中央社財經",
-      "group": "台灣",
-      "title": "台北101跨年煙火迎2027 五大章節點亮夜空",
-      "body": "（中央社記者何秀玲台北1日電）台北101跨年煙火以「一起點亮未來」為主題，規劃約6分鐘主秀，透過5大章節串聯音樂與煙火，迎接2027年。今年煙火經費維持新台幣3000萬元，由歌手A-Lin擔任音樂總顧問。",
-      "src": "https://www.cna.com.tw/news/ahel/202701010002.aspx",
-      "time": "01/01 00:09"
-    },
-    {
-      "tag": "UDN",
-      "group": "台灣",
-      "title": "股匯封關 台股去年創史上最大漲點",
-      "body": "",
-      "src": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85TjZOUmZ2enhNQmwzeHBqVkJsZExqYzlSTUFiMkRtN1pXZ0hsa2VMTk1KNlBKazZSOHFDTWhLNjYyTWpuUU8zVklWQ19nbDRr0gFWQVVfeXFMTnFHZDZYc2ItUWZTSlpVRkdPdzJLZ0JQR0N4SlFqSmpicjE5cjRtMWl2MENTQ2V5UUxtX2dBMnh5WFJfVUpxYjJoSi16T3pOSng0QVM3Znc?oc=5",
-      "time": "01/01 00:00"
     },
     {
       "tag": "BBC Business",
@@ -847,86 +925,6 @@
       "body": "",
       "src": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tQmNGRU5sTjNaaEFfcGFHOWZYQ3hiMld1N1lfMWNlTVRGVV9JSV9GYUlLVmVhY2NOaDNhTjNQejdTNUU2Rkcyc0pIVndfSlloV1N0QlhxZ1NNc1ZWbGNZ?oc=5",
       "time": "12/31 21:08"
-    },
-    {
-      "tag": "華爾街日報國際",
-      "group": "國際",
-      "title": "Trump Is Considering New Strikes on Iran",
-      "body": "The president and his advisers discussed the move after weeks of frustration over lack of diplomatic progress and continued Iranian attacks in the Strait of Ho…",
-      "src": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews",
-      "time": "12/31 20:47",
-      "title_zh": "川普正在考慮對伊朗發動新的打擊",
-      "body_zh": "總統和他的顧問在因缺乏外交進展和伊朗在胡志明海峽的持續襲擊而感到沮喪數週後討論了這一舉動…"
-    },
-    {
-      "tag": "BBC Business",
-      "group": "國際",
-      "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
-      "body": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
-      "src": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
-      "time": "12/31 20:06",
-      "title_zh": "從 Gucci 到 Lululemon：老闆的錯誤如何傷害企業",
-      "body_zh": "公司領導人的錯誤言論可能引發強烈抵制，而這種抵制需要時間才能消除。"
-    },
-    {
-      "tag": "紐約時報商業",
-      "group": "美國",
-      "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
-      "body": "Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares.",
-      "src": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
-      "time": "12/31 20:00",
-      "title_zh": "美國航空公司要求川普不要對巴西噴射機徵收關稅",
-      "body_zh": "多家航空公司和行業團體表示，擬議對來自巴西的飛機徵收 10% 的關稅可能會擾亂營運並導致票價上漲。"
-    },
-    {
-      "tag": "紐約時報商業",
-      "group": "美國",
-      "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
-      "body": "The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042.",
-      "src": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
-      "time": "12/31 18:33",
-      "title_zh": "川普簽署法案 未來15年禁止中國汽車進入美國",
-      "body_zh": "該措施將導致全球最大汽車出口國中國至少在 2042 年之前無法進入美國市場。"
-    },
-    {
-      "tag": "華爾街日報市場",
-      "group": "美國",
-      "title": "Bitcoin Has Flunked Every Test",
-      "body": "A tough year for the cryptocurrency highlights that it has yet to deliver on its many promises.",
-      "src": "https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee?mod=rss_markets_main",
-      "time": "12/31 18:30",
-      "title_zh": "比特幣未能通過所有測試",
-      "body_zh": "對於加密貨幣來說，這是艱難的一年，突顯出它尚未兌現許多承諾。"
-    },
-    {
-      "tag": "紐約時報商業",
-      "group": "美國",
-      "title": "Ferrari’s Latest Testarossa: A Dream Car for the High-Octane Set",
-      "body": "Forty years after the Testarossa made its TV debut, on “Miami Vice,” the car is back with a turbocharged reboot (just like “Miami Vice ’85” next year).",
-      "src": "https://www.nytimes.com/2026/12/31/business/ferraris-testarossa-miami-vice.html",
-      "time": "12/31 18:00",
-      "title_zh": "法拉利最新 Testarossa：高辛烷值人群的夢想車",
-      "body_zh": "Testarossa 在《邁阿密風雲》中首次亮相電視四十年後，以渦輪增壓方式重新啟動（就像明年的《邁阿密風雲 '85》一樣）。"
-    },
-    {
-      "tag": "BBC Business",
-      "group": "國際",
-      "title": "Household energy bills forecast to fall in spring - but by just 1%",
-      "body": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-      "src": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-      "time": "12/31 17:21",
-      "title_zh": "春季家庭能源費用預計將下降，但僅下降 1%",
-      "body_zh": "能源顧問公司 Cornwall Insight 預測，繼 1 月大幅上漲後，成本仍將維持在高位。"
-    },
-    {
-      "tag": "BBC Business",
-      "group": "國際",
-      "title": "Bet365 boss gets £276m payout but profits fall",
-      "body": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
-      "src": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
-      "time": "12/31 16:11",
-      "title_zh": "Bet365 老闆獲得 2.76 億英鎊賠付，但利潤下降",
-      "body_zh": "2000 年創立該公司的丹尼斯·科茨 (Denise Coates) 支付股息時，利潤下降了約 50%。"
     }
   ],
   "technical": [
@@ -3574,11 +3572,11 @@
     "https://living.taronews.tw/2026/12/18/1212873/",
     "https://www.cna.com.tw/news/afe/202612180287.aspx"
   ],
-  "newsUpdated": "2027-01-01 11:45（台北時間）",
+  "newsUpdated": "2027-01-01 20:39（台北時間）",
   "quotes": {
     "000001.SS": {
-      "p": 3610.9717,
-      "c": 0.76,
+      "p": 3610.972,
+      "c": 0.77,
       "w": 0.76,
       "v": 1970577340,
       "av": 438190,
@@ -3844,7 +3842,7 @@
       "p": 14.66,
       "c": 2.09,
       "w": 1.31,
-      "v": 33797233,
+      "v": 33830233,
       "av": 48646599,
       "hi": 25.62,
       "lo": 11.76,
@@ -3954,7 +3952,7 @@
       "p": 360.6,
       "c": 0.56,
       "w": 0.78,
-      "v": 2159093,
+      "v": 2155593,
       "av": 3461393,
       "hi": 444.8,
       "lo": 345.2,
@@ -4031,7 +4029,7 @@
       "p": 350.6,
       "c": -0.62,
       "w": -2.77,
-      "v": 11392468,
+      "v": 11311768,
       "av": 20161481,
       "hi": 639.0,
       "lo": 333.0,
@@ -4064,7 +4062,7 @@
       "p": 22.24,
       "c": -0.89,
       "w": 0.82,
-      "v": 42943475,
+      "v": 42732475,
       "av": 49395671,
       "hi": 30.98,
       "lo": 19.92,
@@ -4108,7 +4106,7 @@
       "p": 42.6,
       "c": 0.09,
       "w": -4.23,
-      "v": 28729918,
+      "v": 28662418,
       "av": 76906594,
       "hi": 93.0,
       "lo": 41.06,
@@ -4152,7 +4150,7 @@
       "p": 6.245,
       "c": 1.54,
       "w": -1.34,
-      "v": 23568409,
+      "v": 23651409,
       "av": 86307881,
       "hi": 7.29,
       "lo": 4.19,
@@ -4273,7 +4271,7 @@
       "p": 82.9,
       "c": 1.1,
       "w": -2.18,
-      "v": 4906529,
+      "v": 4881529,
       "av": 9734140,
       "hi": 112.7,
       "lo": 69.55,
@@ -4317,7 +4315,7 @@
       "p": 190200.0,
       "c": 0.85,
       "w": 5.37,
-      "v": 436402,
+      "v": 450854,
       "av": 356440,
       "hi": 406923.06,
       "lo": 152500.0,
@@ -4339,7 +4337,7 @@
       "p": 48.5,
       "c": -0.25,
       "w": 0.46,
-      "v": 3921720,
+      "v": 3961820,
       "av": 15101428,
       "hi": 78.9,
       "lo": 40.08,
@@ -4383,7 +4381,7 @@
       "p": 54.65,
       "c": 4.0,
       "w": 7.9,
-      "v": 18066288,
+      "v": 18004788,
       "av": 28952423,
       "hi": 58.0,
       "lo": 28.48,
@@ -4845,7 +4843,7 @@
       "p": 70.05,
       "c": 0.43,
       "w": -1.27,
-      "v": 20229500,
+      "v": 20202600,
       "av": 37271846,
       "hi": 108.0,
       "lo": 61.05,
@@ -5353,7 +5351,7 @@
       "w": 2.72,
       "v": 1140586,
       "av": 3897196,
-      "hi": 280.2,
+      "hi": 280.0,
       "lo": 153.0,
       "cur": "HKD",
       "t": 1798690109
@@ -5791,7 +5789,7 @@
       "p": 143.4,
       "c": 0.0,
       "w": 1.27,
-      "v": 3046782,
+      "v": 3037382,
       "av": 5670129,
       "hi": 274.2,
       "lo": 123.8,
@@ -5801,7 +5799,7 @@
     "AAL.L": {
       "p": 3355.0,
       "c": 4.81,
-      "w": 2.44,
+      "w": 9.03,
       "v": 3043427,
       "av": 4192250,
       "hi": 4643.8,
@@ -5834,7 +5832,7 @@
     "ABI.BR": {
       "p": 69.6,
       "c": -0.49,
-      "w": -1.33,
+      "w": -1.58,
       "v": 719564,
       "av": 1388364,
       "hi": 77.82,
@@ -5845,7 +5843,7 @@
     "ADYEN.AS": {
       "p": 848.6,
       "c": 0.31,
-      "w": -0.53,
+      "w": 0.47,
       "v": 47736,
       "av": 105093,
       "hi": 1485.0,
@@ -5856,7 +5854,7 @@
     "AI.PA": {
       "p": 185.84,
       "c": -0.32,
-      "w": 0.97,
+      "w": 0.52,
       "v": 458415,
       "av": 899921,
       "hi": 196.2,
@@ -5922,7 +5920,7 @@
     "ARGX.BR": {
       "p": 1097.5,
       "c": 0.83,
-      "w": 3.2,
+      "w": 1.53,
       "v": 40061,
       "av": 113117,
       "hi": 1122.0,
@@ -5933,7 +5931,7 @@
     "ASML.AS": {
       "p": 1290.2,
       "c": -0.34,
-      "w": 2.89,
+      "w": 2.22,
       "v": 361001,
       "av": 739230,
       "hi": 1741.0,
@@ -5966,7 +5964,7 @@
     "AZN.L": {
       "p": 13874.0,
       "c": 0.14,
-      "w": 1.43,
+      "w": 1.17,
       "v": 528863,
       "av": 1722861,
       "hi": 15732.0,
@@ -6032,8 +6030,8 @@
     "BNP.PA": {
       "p": 96.64,
       "c": -0.4,
-      "w": 2.82,
-      "v": 643354,
+      "w": 1.41,
+      "v": 644873,
       "av": 1852460,
       "hi": 113.82,
       "lo": 78.83,
@@ -6043,8 +6041,8 @@
     "BP.L": {
       "p": 582.4,
       "c": 1.16,
-      "w": 4.45,
-      "v": 16083765,
+      "w": 2.82,
+      "v": 15948987,
       "av": 33048624,
       "hi": 638.538,
       "lo": 413.3,
@@ -6067,7 +6065,7 @@
       "c": 3.71,
       "w": -0.43,
       "v": null,
-      "av": 21594,
+      "av": 21531,
       "hi": 126.1,
       "lo": 59.45,
       "cur": "USD",
@@ -6078,7 +6076,7 @@
       "c": 5.61,
       "w": -0.8,
       "v": null,
-      "av": 184651,
+      "av": 180636,
       "hi": 119.48,
       "lo": 55.76,
       "cur": "USD",
@@ -6093,7 +6091,7 @@
       "hi": 6.9965,
       "lo": 6.648,
       "cur": "CNY",
-      "t": 1798774548
+      "t": 1798799420
     },
     "COP": {
       "p": 139.42,
@@ -6109,7 +6107,7 @@
     "CS.PA": {
       "p": 49.02,
       "c": -0.12,
-      "w": 2.04,
+      "w": 1.07,
       "v": 940141,
       "av": 2744561,
       "hi": 49.22,
@@ -6131,7 +6129,7 @@
     "DSY.PA": {
       "p": 23.91,
       "c": -0.25,
-      "w": 2.35,
+      "w": 1.92,
       "v": 456797,
       "av": 1612579,
       "hi": 26.39,
@@ -6153,7 +6151,7 @@
     "EL.PA": {
       "p": 156.85,
       "c": -0.51,
-      "w": -0.54,
+      "w": -1.17,
       "v": 145908,
       "av": 678470,
       "hi": 286.1,
@@ -6165,7 +6163,7 @@
       "p": 25.1,
       "c": 0.08,
       "w": 3.98,
-      "v": 4628412,
+      "v": 4628082,
       "av": 7589568,
       "hi": 27.76,
       "lo": 15.664,
@@ -6203,7 +6201,7 @@
       "hi": 1.2024,
       "lo": 1.0551,
       "cur": "USD",
-      "t": 1798774184
+      "t": 1798777785
     },
     "FCX": {
       "p": 56.3,
@@ -6221,7 +6219,7 @@
       "c": 1.56,
       "w": -0.82,
       "v": null,
-      "av": 125008,
+      "av": 123050,
       "hi": 5586.2,
       "lo": 3425.2,
       "cur": "USD",
@@ -6230,7 +6228,7 @@
     "GLEN.L": {
       "p": 517.9,
       "c": 5.42,
-      "w": 8.52,
+      "w": 7.63,
       "v": 23178194,
       "av": 31659886,
       "hi": 707.2,
@@ -6263,7 +6261,7 @@
     "GSK.L": {
       "p": 1917.5,
       "c": -0.26,
-      "w": 2.21,
+      "w": 0.92,
       "v": 1532514,
       "av": 6991662,
       "hi": 2282.0,
@@ -6274,7 +6272,7 @@
     "HSBA.L": {
       "p": 1215.6,
       "c": -0.12,
-      "w": 1.6,
+      "w": 1.22,
       "v": 12478924,
       "av": 19802261,
       "hi": 1610.0,
@@ -6318,7 +6316,7 @@
     "ITX.MC": {
       "p": 59.4,
       "c": -0.5,
-      "w": 0.24,
+      "w": -0.07,
       "v": 673129,
       "av": 1540909,
       "hi": 60.8,
@@ -6349,15 +6347,15 @@
       "t": 1798750803
     },
     "JPY=X": {
-      "p": 162.864,
-      "c": 0.07,
-      "w": 0.65,
+      "p": 162.55,
+      "c": -0.12,
+      "w": 0.46,
       "v": 0,
       "av": null,
       "hi": 163.979,
       "lo": 152.278,
       "cur": "JPY",
-      "t": 1798775123
+      "t": 1798807063
     },
     "KMI": {
       "p": 33.37,
@@ -6379,7 +6377,7 @@
       "hi": 1587.7,
       "lo": 1308.56,
       "cur": "KRW",
-      "t": 1798774548
+      "t": 1798799420
     },
     "LIN": {
       "p": 499.12,
@@ -6439,7 +6437,7 @@
     "MC.PA": {
       "p": 367.45,
       "c": -0.89,
-      "w": -0.01,
+      "w": -1.3,
       "v": 194786,
       "av": 522975,
       "hi": 654.3,
@@ -6594,7 +6592,7 @@
       "p": 283.2,
       "c": 0.41,
       "w": 5.04,
-      "v": 3354545,
+      "v": 3353545,
       "av": 5262632,
       "hi": 409.95,
       "lo": 224.25,
@@ -6637,7 +6635,7 @@
     "OR.PA": {
       "p": 452.5,
       "c": -0.22,
-      "w": 0.52,
+      "w": -0.28,
       "v": 146706,
       "av": 289644,
       "hi": 469.55,
@@ -6681,7 +6679,7 @@
     "PRX.AS": {
       "p": 34.05,
       "c": 0.03,
-      "w": 0.56,
+      "w": -1.12,
       "v": 1169707,
       "av": 3381611,
       "hi": 56.18,
@@ -6704,7 +6702,7 @@
       "p": 388.75,
       "c": 0.66,
       "w": 3.12,
-      "v": 259739,
+      "v": 261734,
       "av": 428943,
       "hi": 390.7,
       "lo": 269.0,
@@ -6714,7 +6712,7 @@
     "RIO.L": {
       "p": 6138.0,
       "c": 1.54,
-      "w": 1.37,
+      "w": 1.94,
       "v": 1241886,
       "av": 2161461,
       "hi": 9117.0,
@@ -6725,7 +6723,7 @@
     "RMS.PA": {
       "p": 1193.5,
       "c": -0.58,
-      "w": 0.89,
+      "w": 0.0,
       "v": 33318,
       "av": 79423,
       "hi": 2300.0,
@@ -6736,7 +6734,7 @@
     "SAN.MC": {
       "p": 10.78,
       "c": -0.17,
-      "w": 2.28,
+      "w": 1.37,
       "v": 7307630,
       "av": 20673992,
       "hi": 13.12,
@@ -6747,7 +6745,7 @@
     "SAN.PA": {
       "p": 100.78,
       "c": 0.22,
-      "w": 1.49,
+      "w": 0.12,
       "v": 1078707,
       "av": 2077242,
       "hi": 102.36,
@@ -6780,7 +6778,7 @@
     "SHEL.L": {
       "p": 3924.0,
       "c": 0.96,
-      "w": 5.41,
+      "w": 2.95,
       "v": 4077813,
       "av": 9101557,
       "hi": 4110.0,
@@ -6824,7 +6822,7 @@
     "STMPA.PA": {
       "p": 41.815,
       "c": -0.69,
-      "w": 0.12,
+      "w": -0.25,
       "v": 985066,
       "av": 2134479,
       "hi": 70.85,
@@ -6835,7 +6833,7 @@
     "SU.PA": {
       "p": 237.75,
       "c": 0.08,
-      "w": 2.63,
+      "w": 0.81,
       "v": 242480,
       "av": 924744,
       "hi": 312.3,
@@ -6846,7 +6844,7 @@
     "TTE.PA": {
       "p": 80.45,
       "c": 0.83,
-      "w": 2.06,
+      "w": 1.8,
       "v": 2288652,
       "av": 3367152,
       "hi": 85.94,
@@ -6890,7 +6888,7 @@
     "ULVR.L": {
       "p": 5074.0,
       "c": -0.7,
-      "w": 1.18,
+      "w": 0.14,
       "v": 1765062,
       "av": 3549346,
       "hi": 5526.0,
@@ -7092,7 +7090,7 @@
       "v": 0,
       "av": null,
       "hi": 5.364,
-      "lo": 3.956,
+      "lo": 0.0,
       "cur": "USD",
       "t": 1798747194
     },
@@ -7119,5 +7117,5 @@
       "t": 1798648229
     }
   },
-  "pricesUpdated": "2027-01-01 11:45（台北時間）"
+  "pricesUpdated": "2027-01-01 20:39（台北時間）"
 }
